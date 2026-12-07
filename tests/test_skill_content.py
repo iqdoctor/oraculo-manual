@@ -10,7 +10,7 @@ import pytest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from scripts.extract_validate import EPUB_SHA256, parse_epub, sha256
+from scripts.extract_validate import EPUB_SHA256, EPUB_URL, parse_epub, sha256
 from scripts.generate_skill_data import generate
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -21,7 +21,7 @@ SKILL = ROOT / "skills" / "oraculo-manual"
 def source_epub(tmp_path_factory: pytest.TempPathFactory) -> Path:
     source = Path(os.environ["ORACULO_EPUB"]) if os.environ.get("ORACULO_EPUB") else tmp_path_factory.mktemp("pinned-epub") / "source.epub"
     if not os.environ.get("ORACULO_EPUB"):
-        urlretrieve("https://www.globalgreyebooks.com/ebooks/baltasar-gracian_art-of-worldly-wisdom.epub", source)
+        urlretrieve(EPUB_URL, source)
     assert sha256(source) == EPUB_SHA256
     return source
 

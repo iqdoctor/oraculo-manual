@@ -41,11 +41,10 @@ def generate(epub: Path, pdf: Path | None = None) -> None:
         raise ValueError("PDF input is required: validate PDF/EPUB equality before generation")
     if sha256(epub) != EPUB_SHA256:
         raise ValueError("Pinned EPUB SHA-256 mismatch")
-    if pdf is not None:
-        with tempfile.TemporaryDirectory(prefix="oraculo-compare-") as temp:
-            report = compare(pdf, epub, Path(temp) / "report.json")
-            if report["matches"] != 300 or not report["normalized_streams_equal"]:
-                raise ValueError("PDF/EPUB comparator did not pass all 300 records")
+    with tempfile.TemporaryDirectory(prefix="oraculo-compare-") as temp:
+        report = compare(pdf, epub, Path(temp) / "report.json")
+        if report["matches"] != 300 or not report["normalized_streams_equal"]:
+            raise ValueError("PDF/EPUB comparator did not pass all 300 records")
     entries = parse_epub(epub)
     if len(entries) != 300 or [x["number"] for x in entries] != list(range(1, 301)):
         raise ValueError("EPUB must contain ordered maxims 1..300")
