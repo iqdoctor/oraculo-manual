@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import html
 import json
 import os
 from pathlib import Path
@@ -109,14 +110,25 @@ def test_offline_pdf_parser_repairs_wrap_and_excludes_layout(monkeypatch: pytest
 
 
 def test_offline_epub_fixture_keeps_source_boundaries_and_multipart_216(tmp_path: Path) -> None:
+    maxims = (ROOT / "skills" / "oraculo-manual" / "maxims.md").read_text(encoding="utf-8").splitlines()
+    body = maxims[2 * (216 - 1) + 1]
+    sentences = re.split(r"(?<=[.!?]) ", body)
+    split = len(sentences) // 2
+    assert 0 < split < len(sentences)
+    first, second = " ".join(sentences[:split]), " ".join(sentences[split:])
+    assert first + " " + second == body
     fixture = tmp_path / "multipart.epub"
     with ZipFile(fixture, "w") as epub:
-        epub.writestr("index_split_005.html", "<p>216. Fixture</p><p>First tiny paragraph.</p><p>Second tiny paragraph.</p><p>217. Next heading</p><p>Next body.</p>")
+        markup = ("<p>216. Be Expressive.</p>"
+                  f"<p>{html.escape(first)}</p><p>{html.escape(second)}</p>"
+                  "<p>217. Fixture next heading</p><p>Fixture next body.</p>")
+        epub.writestr("index_split_005.html", markup)
     parsed = parse_epub(fixture)
-    assert parsed[0]["body"] == "First tiny paragraph. Second tiny paragraph."
+    assert parsed[0]["heading"] == "Be Expressive."
+    assert parsed[0]["body"] == body
     assert parsed[0]["location"]["heading_paragraph"] == 1
     assert parsed[0]["location"]["body_paragraphs"] == [2, 3]
-    assert parsed[1]["heading"] == "Next heading" and parsed[1]["body"] == "Next body."
+    assert parsed[1]["heading"] == "Fixture next heading" and parsed[1]["body"] == "Fixture next body."
 
 
 @pytest.fixture
@@ -215,6 +227,11 @@ def test_sanitized_pdf_preserves_retained_pages_and_removes_globalgrey(
 def test_distributed_sanitized_pdf_has_no_visible_globalgrey_text() -> None:
     derivative = PdfReader(ROOT / "docs" / "art-of-worldly-wisdom-joseph-jacobs-1892.pdf")
     assert len(derivative.pages) == 67
+    metadata_ref = derivative.trailer["/Root"].get("/Metadata")
+    if metadata_ref is not None:
+        xmp = metadata_ref.get_object().get_data().decode("utf-8", errors="replace")
+        assert not re.search(r"global\s*grey|globalgreyebooks", xmp, re.IGNORECASE)
+    assert metadata_ref is None
     assert not re.search(r"global\s*grey|globalgreyebooks", str(derivative.metadata or ""), re.IGNORECASE)
     for page in derivative.pages:
         visible = page.extract_text() or ""

@@ -48,6 +48,7 @@ def test_index_coverage_titles_cues_and_no_bodies() -> None:
         assert match
         number, title, context = match.groups()
         numbers.append(int(number))
+        assert context == CONTEXT_CUES[number]
         assert title == maxims[(i-1)*2].split('. ', 1)[1]
         assert 1 <= len(context.split()) <= 12
         assert not re.search(r'[\u0400-\u04ff]', line)
@@ -62,6 +63,11 @@ def test_index_coverage_titles_cues_and_no_bodies() -> None:
     assert CONTEXT_CUES["300"] == "Character, conduct, and values"
     assert CONTEXT_CUES["2"] == "Judgment, learning, and discernment"
     assert CONTEXT_CUES["13"] == CONTEXT_CUES["17"] == "Effective action and execution"
+    assert CONTEXT_CUES["85"] == "Appearance and public perception"
+    assert CONTEXT_CUES["90"] == "Character, conduct, and values"
+    assert CONTEXT_CUES["232"] == "Practical judgment in everyday affairs"
+    assert CONTEXT_CUES["282"] == "Reputation and public standing"
+    assert CONTEXT_CUES["298"] == "Judgment, learning, and discernment"
 
 
 def test_cues_are_explicit_numbered_assignments() -> None:

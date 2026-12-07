@@ -86,13 +86,13 @@ Context cues are brief navigation metadata, not quotations or substitutes for th
 82. **Drain Nothing to the Dregs, neither Good nor Ill.** — Prudence and careful action
 83. **Allow Yourself some venial Fault.** — Prudence and careful action
 84. **Make use of your Enemies.** — Handling conflict and opposition
-85. **Do not play Manille.** — Effective action and execution
+85. **Do not play Manille.** — Appearance and public perception
 86. **Prevent Scandal.** — Reputation and public standing
 87. **Culture and Elegance.** — Appearance and public perception
 88. **Let your Behaviour be Fine and Noble.** — Appearance and public perception
 89. **Know Yourself** — Judgment, learning, and discernment
-90. **The Secret of Long Life** — Timing and opportunity
-91. **Never set to work at anything if you have any doubts of its Prudence.** — Effective action and execution
+90. **The Secret of Long Life** — Character, conduct, and values
+91. **Never set to work at anything if you have any doubts of its Prudence.** — Prudence and careful action
 92. **Transcendant Wisdom.** — Judgment, learning, and discernment
 93. **Versatility.** — Practical judgment in everyday affairs
 94. **Keep the extent of your Abilities unknown.** — Appearance and public perception
@@ -183,7 +183,7 @@ Context cues are brief navigation metadata, not quotations or substitutes for th
 179. **Reticence is the Seal of Capacity.** — Self-command and personal conduct
 180. **Never guide the Enemy to what he has to do.** — Handling conflict and opposition
 181. **The Truth, but not the whole Truth.** — Speech, silence, and communication
-182. **A Grain of Boldness in Everything.** — Practical judgment in everyday affairs
+182. **A Grain of Boldness in Everything.** — Self-command and personal conduct
 183. **Do not hold your Views too firmly.** — Judgment, learning, and discernment
 184. **Do not be Ceremonious.** — Social relations and community
 185. **Never stake your Credit on a single Cast;** — Reputation and public standing
@@ -233,10 +233,10 @@ Context cues are brief navigation metadata, not quotations or substitutes for th
 229. **Plan out your Life wisely,** — Judgment, learning, and discernment
 230. **Open your Eyes betimes.** — Judgment, learning, and discernment
 231. **Never let Things be seen half-finished.** — Effective action and execution
-232. **Have a Touch of the Trader.** — Power, office, and courtly life
+232. **Have a Touch of the Trader.** — Practical judgment in everyday affairs
 233. **Let not the proffered Morsel be distasteful;** — Self-command and personal conduct
 234. **Never trust your Honour to another, unless you have his in Pledge.** — Social relations and community
-235. **Know how to Ask.** — Judgment, learning, and discernment
+235. **Know how to Ask.** — Speech, silence, and communication
 236. **Make an Obligation beforehand of what would have to be a Reward afterwards.** — Effective action and execution
 237. **Never share the Secrets of your Superiors.** — Speech, silence, and communication
 238. **Know what is wanting in Yourself.** — Judgment, learning, and discernment
@@ -263,7 +263,7 @@ Context cues are brief navigation metadata, not quotations or substitutes for th
 259. **Anticipate Injuries and turn them into Favours.** — Handling conflict and opposition
 260. **We belong to none and none to us, entirely.** — Social relations and community
 261. **Do not follow up a Folly.** — Prudence and careful action
-262. **Be able to Forget.** — Practical judgment in everyday affairs
+262. **Be able to Forget.** — Self-command and personal conduct
 263. **Many things of Taste one should not possess oneself.** — Judgment, learning, and discernment
 264. **Have no careless Days.** — Timing and opportunity
 265. **Set those under you difficult Task,** — Power, office, and courtly life
@@ -273,7 +273,7 @@ Context cues are brief navigation metadata, not quotations or substitutes for th
 269. **Make use of the Novelty of your Position;** — Power, office, and courtly life
 270. **Do not condemn alone that which pleases all.** — Prudence and careful action
 271. **In every Occupation if you know little stick to the safest.** — Judgment, learning, and discernment
-272. **Sell Things by the Tariff of Courtesy.** — Power, office, and courtly life
+272. **Sell Things by the Tariff of Courtesy.** — Practical judgment in everyday affairs
 273. **Comprehend their Dispositions with whom you deal,** — Social relations and community
 274. **Be Attractive.** — Appearance and public perception
 275. **Join in the Game as far as Decency permits.** — Social relations and community
@@ -283,7 +283,7 @@ Context cues are brief navigation metadata, not quotations or substitutes for th
 279. **Do not contradict the Contradicter.** — Handling conflict and opposition
 280. **Be Trustworthy.** — Character, conduct, and values
 281. **Find Favour with Men of Sense.** — Fortune, success, and adversity
-282. **Make use of Absence to make yourself more esteemed or valued.** — Effective action and execution
+282. **Make use of Absence to make yourself more esteemed or valued.** — Reputation and public standing
 283. **Have the Gift of Discovery.** — Judgment, learning, and discernment
 284. **Do not be Importunate,** — Prudence and careful action
 285. **Never die of another’s Ill-luck.** — Fortune, success, and adversity
@@ -293,12 +293,12 @@ Context cues are brief navigation metadata, not quotations or substitutes for th
 289. **Nothing depreciates a Man more than to show he is a Man like other Men.** — Appearance and public perception
 290. **’Tis a piece of good Fortune to combine Men’s Love and Respect.** — Reputation and public standing
 291. **Know how to Test.** — Judgment, learning, and discernment
-292. **Let your personal Qualities surpass those of your Office,** — Power, office, and courtly life
+292. **Let your personal Qualities surpass those of your Office,** — Character, conduct, and values
 293. **Maturity.** — Character, conduct, and values
 294. **Be moderate in your Views.** — Judgment, learning, and discernment
 295. **Do not affect what you have not effected.** — Character, conduct, and values
 296. **Noble Qualities.** — Character, conduct, and values
 297. **Always act as if your Acts were seen.** — Character, conduct, and values
-298. **Three Things go to a Prodigy.** — Effective action and execution
+298. **Three Things go to a Prodigy.** — Judgment, learning, and discernment
 299. **Leave off Hungry.** — Self-command and personal conduct
 300. **In one word, be a Saint.** — Character, conduct, and values
