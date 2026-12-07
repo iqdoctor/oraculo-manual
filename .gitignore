@@ -1,0 +1,18 @@
+# OMX planning/runtime state is local and can contain session-specific context.
+.omx/
+
+# Python and pytest artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local environment and downloaded source inputs; public docs PDFs remain trackable.
+.env
+.env.*
+!.env.example
+source.pdf
+source.epub
+oraculo-manual-globalgrey.pdf
+oraculo-manual-globalgrey.epub

@@ -1,0 +1,6958 @@
+{
+  "sources": {
+    "pdf_url": "https://www.globalgreyebooks.com/ebooks/baltasar-gracian_art-of-worldly-wisdom.pdf",
+    "pdf_sha256": "0dc14e04ac8c7657ebe792d3b334c40d7c81b8d471ead4dc7def53ccdcfe3b5f",
+    "epub_url": "https://www.globalgreyebooks.com/ebooks/baltasar-gracian_art-of-worldly-wisdom.epub",
+    "epub_sha256": "20ad1dc8a5befe655a4eac3a3602af7e8b4b096b09d631a57065e84ed3625ab2"
+  },
+  "tools": {
+    "python": "3.13",
+    "pdfplumber": "0.11.11",
+    "pdfminer.six": "20260107"
+  },
+  "canonicalization": "NFC; NBSP to ASCII space; collapse ASCII space/tab/CR/LF/NBSP runs; trim record boundaries",
+  "pdf_extraction_reconstruction": {
+    "line_wrap_hyphens": "Join a physical line-wrap newline after a lexical hyphen to a lowercase continuation; retain the hyphen.",
+    "exclusions": "Printed page-number-only lines; extractor-only 15F on PDF page 25; standalone 16 Charles V. footer on PDF page 25."
+  },
+  "pdf_stream_chars": 195304,
+  "epub_stream_chars": 195304,
+  "normalized_streams_equal": true,
+  "stream_mismatch": null,
+  "exclusions": [
+    {
+      "page": 17,
+      "line": 1,
+      "text": "13",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 18,
+      "line": 1,
+      "text": "14",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 19,
+      "line": 1,
+      "text": "15",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 20,
+      "line": 1,
+      "text": "16",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 21,
+      "line": 1,
+      "text": "17",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 22,
+      "line": 1,
+      "text": "18",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 23,
+      "line": 1,
+      "text": "19",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 24,
+      "line": 1,
+      "text": "20",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 25,
+      "line": 1,
+      "text": "21",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 25,
+      "line": 33,
+      "text": "15F",
+      "reason": "extractor-only 15F artifact"
+    },
+    {
+      "page": 25,
+      "line": 46,
+      "text": "16 Charles V.",
+      "reason": "standalone source footnote"
+    },
+    {
+      "page": 26,
+      "line": 1,
+      "text": "22",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 27,
+      "line": 1,
+      "text": "23",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 28,
+      "line": 1,
+      "text": "24",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 29,
+      "line": 1,
+      "text": "25",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 30,
+      "line": 1,
+      "text": "26",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 31,
+      "line": 1,
+      "text": "27",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 32,
+      "line": 1,
+      "text": "28",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 33,
+      "line": 1,
+      "text": "29",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 34,
+      "line": 1,
+      "text": "30",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 35,
+      "line": 1,
+      "text": "31",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 36,
+      "line": 1,
+      "text": "32",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 37,
+      "line": 1,
+      "text": "33",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 38,
+      "line": 1,
+      "text": "34",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 39,
+      "line": 1,
+      "text": "35",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 40,
+      "line": 1,
+      "text": "36",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 41,
+      "line": 1,
+      "text": "37",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 42,
+      "line": 1,
+      "text": "38",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 43,
+      "line": 1,
+      "text": "39",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 44,
+      "line": 1,
+      "text": "40",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 45,
+      "line": 1,
+      "text": "41",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 46,
+      "line": 1,
+      "text": "42",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 47,
+      "line": 1,
+      "text": "43",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 48,
+      "line": 1,
+      "text": "44",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 49,
+      "line": 1,
+      "text": "45",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 50,
+      "line": 1,
+      "text": "46",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 51,
+      "line": 1,
+      "text": "47",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 52,
+      "line": 1,
+      "text": "48",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 53,
+      "line": 1,
+      "text": "49",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 54,
+      "line": 1,
+      "text": "50",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 55,
+      "line": 1,
+      "text": "51",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 56,
+      "line": 1,
+      "text": "52",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 57,
+      "line": 1,
+      "text": "53",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 58,
+      "line": 1,
+      "text": "54",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 59,
+      "line": 1,
+      "text": "55",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 60,
+      "line": 1,
+      "text": "56",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 61,
+      "line": 1,
+      "text": "57",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 62,
+      "line": 1,
+      "text": "58",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 63,
+      "line": 1,
+      "text": "59",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 64,
+      "line": 1,
+      "text": "60",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 65,
+      "line": 1,
+      "text": "61",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 66,
+      "line": 1,
+      "text": "62",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 67,
+      "line": 1,
+      "text": "63",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 68,
+      "line": 1,
+      "text": "64",
+      "reason": "printed page-number-only line"
+    },
+    {
+      "page": 69,
+      "line": 1,
+      "text": "65",
+      "reason": "printed page-number-only line"
+    }
+  ],
+  "matches": 300,
+  "entries": [
+    {
+      "number": 1,
+      "heading": "Everything is at its Acme;",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 2,
+        "body_paragraphs": [
+          3
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          16
+        ]
+      },
+      "epub_sha256": "f46bf06e84286225e271b42101de9b2e66f1543957ea1572d8be1ace6bc91cc3",
+      "pdf_sha256": "f46bf06e84286225e271b42101de9b2e66f1543957ea1572d8be1ace6bc91cc3",
+      "epub_chars": 284,
+      "pdf_chars": 284,
+      "mismatch": null
+    },
+    {
+      "number": 2,
+      "heading": "Character and Intellect:",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 4,
+        "body_paragraphs": [
+          5
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          16
+        ]
+      },
+      "epub_sha256": "19e8bc51eb1027f25c85550c632b8209bdc5c8d7622cb2401d37f2c9f73f9994",
+      "pdf_sha256": "19e8bc51eb1027f25c85550c632b8209bdc5c8d7622cb2401d37f2c9f73f9994",
+      "epub_chars": 316,
+      "pdf_chars": 316,
+      "mismatch": null
+    },
+    {
+      "number": 3,
+      "heading": "Keep Matters for a Time in Suspense.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 6,
+        "body_paragraphs": [
+          7
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          16
+        ]
+      },
+      "epub_sha256": "535919d5f05dcc1004a737250c288d043b909d558b9a66f16da653e9cc4929f8",
+      "pdf_sha256": "535919d5f05dcc1004a737250c288d043b909d558b9a66f16da653e9cc4929f8",
+      "epub_chars": 800,
+      "pdf_chars": 800,
+      "mismatch": null
+    },
+    {
+      "number": 4,
+      "heading": "Knowledge and Courage",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 8,
+        "body_paragraphs": [
+          9
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          16
+        ]
+      },
+      "epub_sha256": "5529642d194a5feebaabb643a4b66d42e26005fe7891c7618e69ee2ea06b43b4",
+      "pdf_sha256": "5529642d194a5feebaabb643a4b66d42e26005fe7891c7618e69ee2ea06b43b4",
+      "epub_chars": 284,
+      "pdf_chars": 284,
+      "mismatch": null
+    },
+    {
+      "number": 5,
+      "heading": "Create a Feeling of Dependence.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 10,
+        "body_paragraphs": [
+          11
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          16
+        ]
+      },
+      "epub_sha256": "b2438f1a8ca37656e2b38506ff292c89800a8e677736b79fd43f5a7dcff50040",
+      "pdf_sha256": "b2438f1a8ca37656e2b38506ff292c89800a8e677736b79fd43f5a7dcff50040",
+      "epub_chars": 874,
+      "pdf_chars": 874,
+      "mismatch": null
+    },
+    {
+      "number": 6,
+      "heading": "A Man at his Highest Point.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 12,
+        "body_paragraphs": [
+          13
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          16
+        ]
+      },
+      "epub_sha256": "e5c748c7feacc983909bc231863c65444c1e889a9334a13236d29a3ffff0e5ca",
+      "pdf_sha256": "e5c748c7feacc983909bc231863c65444c1e889a9334a13236d29a3ffff0e5ca",
+      "epub_chars": 582,
+      "pdf_chars": 582,
+      "mismatch": null
+    },
+    {
+      "number": 7,
+      "heading": "Avoid Victories over Superiors.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 14,
+        "body_paragraphs": [
+          15
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          17
+        ]
+      },
+      "epub_sha256": "3f48d60f594321618609528bbee904c307267ea374bdb62c0ee7426ef1857f39",
+      "pdf_sha256": "3f48d60f594321618609528bbee904c307267ea374bdb62c0ee7426ef1857f39",
+      "epub_chars": 916,
+      "pdf_chars": 916,
+      "mismatch": null
+    },
+    {
+      "number": 8,
+      "heading": "To be without Passions.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 16,
+        "body_paragraphs": [
+          17
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          17
+        ]
+      },
+      "epub_sha256": "444f3c172feb8f972d0c12452ceb65a836004a0c2bed73c3eb01ad37b050bcf0",
+      "pdf_sha256": "444f3c172feb8f972d0c12452ceb65a836004a0c2bed73c3eb01ad37b050bcf0",
+      "epub_chars": 437,
+      "pdf_chars": 437,
+      "mismatch": null
+    },
+    {
+      "number": 9,
+      "heading": "Avoid the Faults of your Nation.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 18,
+        "body_paragraphs": [
+          19
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          17
+        ]
+      },
+      "epub_sha256": "98e658e57dc33f850f9baff5fd93b11c76ed688a09836b781410d629b957213b",
+      "pdf_sha256": "98e658e57dc33f850f9baff5fd93b11c76ed688a09836b781410d629b957213b",
+      "epub_chars": 817,
+      "pdf_chars": 817,
+      "mismatch": null
+    },
+    {
+      "number": 10,
+      "heading": "Fortune and Fame.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 20,
+        "body_paragraphs": [
+          21
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          17
+        ]
+      },
+      "epub_sha256": "01fdf6fb8dd1c2a67f5a60a97567a6284a7ce01b74a43efbaa0798e75a8a0d5a",
+      "pdf_sha256": "01fdf6fb8dd1c2a67f5a60a97567a6284a7ce01b74a43efbaa0798e75a8a0d5a",
+      "epub_chars": 371,
+      "pdf_chars": 371,
+      "mismatch": null
+    },
+    {
+      "number": 11,
+      "heading": "Cultivate those who can teach you.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 22,
+        "body_paragraphs": [
+          23
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          17
+        ]
+      },
+      "epub_sha256": "54b0e912d5ec45a2ca12a624cab7624dd34625b98fe732d462091683510faa4b",
+      "pdf_sha256": "54b0e912d5ec45a2ca12a624cab7624dd34625b98fe732d462091683510faa4b",
+      "epub_chars": 854,
+      "pdf_chars": 854,
+      "mismatch": null
+    },
+    {
+      "number": 12,
+      "heading": "Nature and Art:",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 24,
+        "body_paragraphs": [
+          25
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          17
+        ]
+      },
+      "epub_sha256": "8e957d9ea5d0455a0d2b70feb327baf0fb147df0193ce361adf85a03fb5e23f2",
+      "pdf_sha256": "8e957d9ea5d0455a0d2b70feb327baf0fb147df0193ce361adf85a03fb5e23f2",
+      "epub_chars": 521,
+      "pdf_chars": 521,
+      "mismatch": null
+    },
+    {
+      "number": 13,
+      "heading": "Act sometimes on Second Thoughts, sometimes on First Impulse.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 26,
+        "body_paragraphs": [
+          27
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          18
+        ]
+      },
+      "epub_sha256": "47e215b435746b22b267ebfca9b87de61014f53b9e8f00e95233e8abc2df5676",
+      "pdf_sha256": "47e215b435746b22b267ebfca9b87de61014f53b9e8f00e95233e8abc2df5676",
+      "epub_chars": 1242,
+      "pdf_chars": 1242,
+      "mismatch": null
+    },
+    {
+      "number": 14,
+      "heading": "The Thing Itself and the Way it is done.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 28,
+        "body_paragraphs": [
+          29
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          18
+        ]
+      },
+      "epub_sha256": "26fed7daf6c1148df754b0cb3fc0c290f56e32e72c022a847337be81978f1257",
+      "pdf_sha256": "26fed7daf6c1148df754b0cb3fc0c290f56e32e72c022a847337be81978f1257",
+      "epub_chars": 470,
+      "pdf_chars": 470,
+      "mismatch": null
+    },
+    {
+      "number": 15,
+      "heading": "Keep Ministering Spirits.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 30,
+        "body_paragraphs": [
+          31
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          18
+        ]
+      },
+      "epub_sha256": "94912930920637ef9da589ccc4721ab339b5b94a0134a65d841c93c13da0b3cf",
+      "pdf_sha256": "94912930920637ef9da589ccc4721ab339b5b94a0134a65d841c93c13da0b3cf",
+      "epub_chars": 1064,
+      "pdf_chars": 1064,
+      "mismatch": null
+    },
+    {
+      "number": 16,
+      "heading": "Knowledge and Good Intentions",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 32,
+        "body_paragraphs": [
+          33
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          18
+        ]
+      },
+      "epub_sha256": "6adf8895b1898e20590abee9c2435b91f647c375f6e3a35de7077c543c393dda",
+      "pdf_sha256": "6adf8895b1898e20590abee9c2435b91f647c375f6e3a35de7077c543c393dda",
+      "epub_chars": 337,
+      "pdf_chars": 337,
+      "mismatch": null
+    },
+    {
+      "number": 17,
+      "heading": "Vary the Mode of Action;",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 34,
+        "body_paragraphs": [
+          35
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          18
+        ]
+      },
+      "epub_sha256": "f1e2e986e7a547e63ece08bb6bd5a8150453aac82278c9a9636723523534aa75",
+      "pdf_sha256": "f1e2e986e7a547e63ece08bb6bd5a8150453aac82278c9a9636723523534aa75",
+      "epub_chars": 546,
+      "pdf_chars": 546,
+      "mismatch": null
+    },
+    {
+      "number": 18,
+      "heading": "Application and Ability.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 36,
+        "body_paragraphs": [
+          37
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          19
+        ]
+      },
+      "epub_sha256": "5b8eb6a39187753edf97c339c225cf485efb1f48d527d34f4b680428e64accb6",
+      "pdf_sha256": "5b8eb6a39187753edf97c339c225cf485efb1f48d527d34f4b680428e64accb6",
+      "epub_chars": 648,
+      "pdf_chars": 648,
+      "mismatch": null
+    },
+    {
+      "number": 19,
+      "heading": "Arouse no Exaggerated Expectations on entering.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 38,
+        "body_paragraphs": [
+          39
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          19
+        ]
+      },
+      "epub_sha256": "98ed10f490369bbe8871363655a775cfa5c305a467e6bc01ef543664834930d2",
+      "pdf_sha256": "98ed10f490369bbe8871363655a775cfa5c305a467e6bc01ef543664834930d2",
+      "epub_chars": 1070,
+      "pdf_chars": 1070,
+      "mismatch": null
+    },
+    {
+      "number": 20,
+      "heading": "A Man of the Age.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 40,
+        "body_paragraphs": [
+          41
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          19
+        ]
+      },
+      "epub_sha256": "82cc8cea4ab1eeb37ddbaea4b564ee74c22fc10a41a0914dc66ed5dae4c7b095",
+      "pdf_sha256": "82cc8cea4ab1eeb37ddbaea4b564ee74c22fc10a41a0914dc66ed5dae4c7b095",
+      "epub_chars": 439,
+      "pdf_chars": 439,
+      "mismatch": null
+    },
+    {
+      "number": 21,
+      "heading": "The Art of being Lucky.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 42,
+        "body_paragraphs": [
+          43
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          19
+        ]
+      },
+      "epub_sha256": "26550742e6918b002983a29c3571df497e6ef9e89f4216dbc49faff5e42b6c44",
+      "pdf_sha256": "26550742e6918b002983a29c3571df497e6ef9e89f4216dbc49faff5e42b6c44",
+      "epub_chars": 521,
+      "pdf_chars": 521,
+      "mismatch": null
+    },
+    {
+      "number": 22,
+      "heading": "A Man of Knowledge to the Point.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 44,
+        "body_paragraphs": [
+          45
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          19
+        ]
+      },
+      "epub_sha256": "814b63b99846bc045025c5b930718f32237bd3358fd5e75edda04448983228e8",
+      "pdf_sha256": "814b63b99846bc045025c5b930718f32237bd3358fd5e75edda04448983228e8",
+      "epub_chars": 449,
+      "pdf_chars": 449,
+      "mismatch": null
+    },
+    {
+      "number": 23,
+      "heading": "Be Spotless:",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 46,
+        "body_paragraphs": [
+          47
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          20
+        ]
+      },
+      "epub_sha256": "14182afc7e86d1987d8cd5ff585c190a4416ee7493f0fae44c6f94a907ad17e9",
+      "pdf_sha256": "14182afc7e86d1987d8cd5ff585c190a4416ee7493f0fae44c6f94a907ad17e9",
+      "epub_chars": 550,
+      "pdf_chars": 550,
+      "mismatch": null
+    },
+    {
+      "number": 24,
+      "heading": "Keep the Imagination under Control;",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 48,
+        "body_paragraphs": [
+          49
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          20
+        ]
+      },
+      "epub_sha256": "e8b258a90c10e26fd6227e100502da0c0a5b6a2c2c5f42615efea82d5a0ed94c",
+      "pdf_sha256": "e8b258a90c10e26fd6227e100502da0c0a5b6a2c2c5f42615efea82d5a0ed94c",
+      "epub_chars": 659,
+      "pdf_chars": 659,
+      "mismatch": null
+    },
+    {
+      "number": 25,
+      "heading": "Know how to take a Hint.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 50,
+        "body_paragraphs": [
+          51
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          20
+        ]
+      },
+      "epub_sha256": "cb1cf99b8b5cc942a424bd11ae8e095fa4ca0d201725ad77c4b5cbcaf862284f",
+      "pdf_sha256": "cb1cf99b8b5cc942a424bd11ae8e095fa4ca0d201725ad77c4b5cbcaf862284f",
+      "epub_chars": 564,
+      "pdf_chars": 564,
+      "mismatch": null
+    },
+    {
+      "number": 26,
+      "heading": "Find out each Man’s Thumbscrew.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 52,
+        "body_paragraphs": [
+          53
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          20
+        ]
+      },
+      "epub_sha256": "d57e659f6693b5a1525b16da9b18475bc6bc868cba4441fa05ebc6d7380e1f80",
+      "pdf_sha256": "d57e659f6693b5a1525b16da9b18475bc6bc868cba4441fa05ebc6d7380e1f80",
+      "epub_chars": 775,
+      "pdf_chars": 775,
+      "mismatch": null
+    },
+    {
+      "number": 27,
+      "heading": "Prize Intensity more than Extent.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 54,
+        "body_paragraphs": [
+          55
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          20
+        ]
+      },
+      "epub_sha256": "3c33d8ba8e99b1be88a6b579b20b0160fb8e49eb28a637ecb1c029f4c56dad66",
+      "pdf_sha256": "3c33d8ba8e99b1be88a6b579b20b0160fb8e49eb28a637ecb1c029f4c56dad66",
+      "epub_chars": 499,
+      "pdf_chars": 499,
+      "mismatch": null
+    },
+    {
+      "number": 28,
+      "heading": "Common in Nothing.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 56,
+        "body_paragraphs": [
+          57
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          20
+        ]
+      },
+      "epub_sha256": "c702990d4ef5b2e3bfe11fdfe54dd684d9ef7a31b35bcc7960a349d00356bee1",
+      "pdf_sha256": "c702990d4ef5b2e3bfe11fdfe54dd684d9ef7a31b35bcc7960a349d00356bee1",
+      "epub_chars": 474,
+      "pdf_chars": 474,
+      "mismatch": null
+    },
+    {
+      "number": 29,
+      "heading": "A Man of Rectitude",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 58,
+        "body_paragraphs": [
+          59
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          20
+        ]
+      },
+      "epub_sha256": "e59ef5f432c93965ef220309ff3215dc6002421ced107071b72c032c582f7691",
+      "pdf_sha256": "e59ef5f432c93965ef220309ff3215dc6002421ced107071b72c032c582f7691",
+      "epub_chars": 929,
+      "pdf_chars": 929,
+      "mismatch": null
+    },
+    {
+      "number": 30,
+      "heading": "Have naught to do with Occupations of Ill-repute,",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 60,
+        "body_paragraphs": [
+          61
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          21
+        ]
+      },
+      "epub_sha256": "43240b0d4dfa68a584f893a269748dec2aa8dbc7438b602f1596958e7818d533",
+      "pdf_sha256": "43240b0d4dfa68a584f893a269748dec2aa8dbc7438b602f1596958e7818d533",
+      "epub_chars": 600,
+      "pdf_chars": 600,
+      "mismatch": null
+    },
+    {
+      "number": 31,
+      "heading": "Select the Lucky and avoid the Unlucky.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 62,
+        "body_paragraphs": [
+          63
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          21
+        ]
+      },
+      "epub_sha256": "b8cd6be2409738d02e35c490562bc1db0b500eca056318cb090dc4b29c2fd1b3",
+      "pdf_sha256": "b8cd6be2409738d02e35c490562bc1db0b500eca056318cb090dc4b29c2fd1b3",
+      "epub_chars": 485,
+      "pdf_chars": 485,
+      "mismatch": null
+    },
+    {
+      "number": 32,
+      "heading": "Have the Reputation of being Gracious.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 64,
+        "body_paragraphs": [
+          65
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          21
+        ]
+      },
+      "epub_sha256": "0a20704c4d501ced2ee65947b885d1c7a2b18da3ba7876b31b124238eb8b5f06",
+      "pdf_sha256": "0a20704c4d501ced2ee65947b885d1c7a2b18da3ba7876b31b124238eb8b5f06",
+      "epub_chars": 482,
+      "pdf_chars": 482,
+      "mismatch": null
+    },
+    {
+      "number": 33,
+      "heading": "Know how to Withdraw.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 66,
+        "body_paragraphs": [
+          67
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          21
+        ]
+      },
+      "epub_sha256": "38d3633cf7a750a52f9375aeff18b69820746ead8dde6d3167bc5ace1ecd60ce",
+      "pdf_sha256": "38d3633cf7a750a52f9375aeff18b69820746ead8dde6d3167bc5ace1ecd60ce",
+      "epub_chars": 926,
+      "pdf_chars": 926,
+      "mismatch": null
+    },
+    {
+      "number": 34,
+      "heading": "Know your strongest Point—",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 68,
+        "body_paragraphs": [
+          69
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          21
+        ]
+      },
+      "epub_sha256": "0e241d03043a6d11b6df5e23e8dd78b6ee67e613e2cbef146b920a020d9e6351",
+      "pdf_sha256": "0e241d03043a6d11b6df5e23e8dd78b6ee67e613e2cbef146b920a020d9e6351",
+      "epub_chars": 430,
+      "pdf_chars": 430,
+      "mismatch": null
+    },
+    {
+      "number": 35,
+      "heading": "Think over Things, most over the most Important.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 70,
+        "body_paragraphs": [
+          71
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          22
+        ]
+      },
+      "epub_sha256": "2e4d5e768fd35aae6e3d51aa2ce3a766ac68dfad80470d7513c1308d638e783c",
+      "pdf_sha256": "2e4d5e768fd35aae6e3d51aa2ce3a766ac68dfad80470d7513c1308d638e783c",
+      "epub_chars": 757,
+      "pdf_chars": 757,
+      "mismatch": null
+    },
+    {
+      "number": 36,
+      "heading": "In Acting or Refraining, weigh your Luck.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 72,
+        "body_paragraphs": [
+          73
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          22
+        ]
+      },
+      "epub_sha256": "597237766bd65c7b61073a9433deaaccb68c3dff36ca9a4728c90b404cd1ce18",
+      "pdf_sha256": "597237766bd65c7b61073a9433deaaccb68c3dff36ca9a4728c90b404cd1ce18",
+      "epub_chars": 722,
+      "pdf_chars": 722,
+      "mismatch": null
+    },
+    {
+      "number": 37,
+      "heading": "Keep a Store of Sarcasms, and know how to use them.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 74,
+        "body_paragraphs": [
+          75
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          22
+        ]
+      },
+      "epub_sha256": "e152fcdc54d9a25d48644a574ea7113ec3b6eb7f2ae08207458e67262b18c8b9",
+      "pdf_sha256": "e152fcdc54d9a25d48644a574ea7113ec3b6eb7f2ae08207458e67262b18c8b9",
+      "epub_chars": 999,
+      "pdf_chars": 999,
+      "mismatch": null
+    },
+    {
+      "number": 38,
+      "heading": "Leave your Luck while Winning.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 76,
+        "body_paragraphs": [
+          77
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          22
+        ]
+      },
+      "epub_sha256": "284a731b14358f3771e8f5437f255758868e772d48048470271857aaf2d75fe1",
+      "pdf_sha256": "284a731b14358f3771e8f5437f255758868e772d48048470271857aaf2d75fe1",
+      "epub_chars": 568,
+      "pdf_chars": 568,
+      "mismatch": null
+    },
+    {
+      "number": 39,
+      "heading": "Recognise when Things are ripe, and then enjoy them.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 78,
+        "body_paragraphs": [
+          79
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          22
+        ]
+      },
+      "epub_sha256": "53b95a451f6ded0c99e2a774bc65a46272a230413cbe396b35259281d360d497",
+      "pdf_sha256": "53b95a451f6ded0c99e2a774bc65a46272a230413cbe396b35259281d360d497",
+      "epub_chars": 498,
+      "pdf_chars": 498,
+      "mismatch": null
+    },
+    {
+      "number": 40,
+      "heading": "The Goodwill of People.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 80,
+        "body_paragraphs": [
+          81
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          22
+        ]
+      },
+      "epub_sha256": "1a962eaa39948d1b0fcd8ece97abd96b304410c24f09c0bf3cebebb5a83ac0c5",
+      "pdf_sha256": "1a962eaa39948d1b0fcd8ece97abd96b304410c24f09c0bf3cebebb5a83ac0c5",
+      "epub_chars": 639,
+      "pdf_chars": 639,
+      "mismatch": null
+    },
+    {
+      "number": 41,
+      "heading": "Never Exaggerate.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 82,
+        "body_paragraphs": [
+          83
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          23
+        ]
+      },
+      "epub_sha256": "0e3abaeca7cbe52f09100437d68f61ad87d24a56277853e01b408f9b7bc0bbaa",
+      "pdf_sha256": "0e3abaeca7cbe52f09100437d68f61ad87d24a56277853e01b408f9b7bc0bbaa",
+      "epub_chars": 839,
+      "pdf_chars": 839,
+      "mismatch": null
+    },
+    {
+      "number": 42,
+      "heading": "Born to Command.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 84,
+        "body_paragraphs": [
+          85
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          23
+        ]
+      },
+      "epub_sha256": "43e1023b353bf4cb25a215872a77c96e9bb4dbb2ab7f2342aa1bb6c754067f5a",
+      "pdf_sha256": "43e1023b353bf4cb25a215872a77c96e9bb4dbb2ab7f2342aa1bb6c754067f5a",
+      "epub_chars": 523,
+      "pdf_chars": 523,
+      "mismatch": null
+    },
+    {
+      "number": 43,
+      "heading": "Think with the Few and speak with the Many.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 86,
+        "body_paragraphs": [
+          87
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          23
+        ]
+      },
+      "epub_sha256": "77485f76d592aaeb9c24cb53cbeeefc9f2301b407b21ebbe63c89ad32ca584d0",
+      "pdf_sha256": "77485f76d592aaeb9c24cb53cbeeefc9f2301b407b21ebbe63c89ad32ca584d0",
+      "epub_chars": 920,
+      "pdf_chars": 920,
+      "mismatch": null
+    },
+    {
+      "number": 44,
+      "heading": "Sympathy with great Minds.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 88,
+        "body_paragraphs": [
+          89
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          23
+        ]
+      },
+      "epub_sha256": "ea60977c1b95251a67abf9b626f239ea46b05c7e5cd0ef6fbaa550258fb3ed73",
+      "pdf_sha256": "ea60977c1b95251a67abf9b626f239ea46b05c7e5cd0ef6fbaa550258fb3ed73",
+      "epub_chars": 604,
+      "pdf_chars": 604,
+      "mismatch": null
+    },
+    {
+      "number": 45,
+      "heading": "Use, but do not abuse, Cunning.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 90,
+        "body_paragraphs": [
+          91
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          23
+        ]
+      },
+      "epub_sha256": "d3f8ec8253e9ac90423c3a97f2bdd537e7954e05ccaa8da8bb50851189afa590",
+      "pdf_sha256": "d3f8ec8253e9ac90423c3a97f2bdd537e7954e05ccaa8da8bb50851189afa590",
+      "epub_chars": 567,
+      "pdf_chars": 567,
+      "mismatch": null
+    },
+    {
+      "number": 46,
+      "heading": "Master your Antipathies.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 92,
+        "body_paragraphs": [
+          93
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          24
+        ]
+      },
+      "epub_sha256": "f656fbfd709b8ed1d06ca2fa4a2ffe12d88f0d4a9e2a0fa7ae36423972f211e6",
+      "pdf_sha256": "f656fbfd709b8ed1d06ca2fa4a2ffe12d88f0d4a9e2a0fa7ae36423972f211e6",
+      "epub_chars": 387,
+      "pdf_chars": 387,
+      "mismatch": null
+    },
+    {
+      "number": 47,
+      "heading": "Avoid “Affairs of Honour”",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 94,
+        "body_paragraphs": [
+          95
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          24
+        ]
+      },
+      "epub_sha256": "e378afd126a98cba3ca346b58bf719b4cacebd0b7187c79a0dbc837690d7f288",
+      "pdf_sha256": "e378afd126a98cba3ca346b58bf719b4cacebd0b7187c79a0dbc837690d7f288",
+      "epub_chars": 846,
+      "pdf_chars": 846,
+      "mismatch": null
+    },
+    {
+      "number": 48,
+      "heading": "Be Thorough.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 96,
+        "body_paragraphs": [
+          97
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          24
+        ]
+      },
+      "epub_sha256": "6f51d8f170349a9a60cebf3b558939d400453ccc2e806ab72b5cee7095c8044b",
+      "pdf_sha256": "6f51d8f170349a9a60cebf3b558939d400453ccc2e806ab72b5cee7095c8044b",
+      "epub_chars": 685,
+      "pdf_chars": 685,
+      "mismatch": null
+    },
+    {
+      "number": 49,
+      "heading": "Observation and Judgment.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 98,
+        "body_paragraphs": [
+          99
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          24
+        ]
+      },
+      "epub_sha256": "d4b3b6fdac2358648eecdd1700bfb54df0f57a59d4eb0f8e666d2bb0db37f3c8",
+      "pdf_sha256": "d4b3b6fdac2358648eecdd1700bfb54df0f57a59d4eb0f8e666d2bb0db37f3c8",
+      "epub_chars": 432,
+      "pdf_chars": 432,
+      "mismatch": null
+    },
+    {
+      "number": 50,
+      "heading": "Never lose Self-respect,",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 100,
+        "body_paragraphs": [
+          101
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          24
+        ]
+      },
+      "epub_sha256": "e7db68b5e20925d768f929847a07194c489c8732c1c9b24aef3b8a4ac8fa9e4c",
+      "pdf_sha256": "e7db68b5e20925d768f929847a07194c489c8732c1c9b24aef3b8a4ac8fa9e4c",
+      "epub_chars": 391,
+      "pdf_chars": 391,
+      "mismatch": null
+    },
+    {
+      "number": 51,
+      "heading": "Know how to Choose well.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 102,
+        "body_paragraphs": [
+          103
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          24
+        ]
+      },
+      "epub_sha256": "5989b9c1b081d7332ac99286bb5846935641b90c726ed777a35de0bc6557261d",
+      "pdf_sha256": "5989b9c1b081d7332ac99286bb5846935641b90c726ed777a35de0bc6557261d",
+      "epub_chars": 536,
+      "pdf_chars": 536,
+      "mismatch": null
+    },
+    {
+      "number": 52,
+      "heading": "Never be put out.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 104,
+        "body_paragraphs": [
+          105
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          25
+        ]
+      },
+      "epub_sha256": "d6d50fdbf5430fa3f6a486da41bf7ab783b3f8bd2f9778fb254a7e8fb8d04606",
+      "pdf_sha256": "d6d50fdbf5430fa3f6a486da41bf7ab783b3f8bd2f9778fb254a7e8fb8d04606",
+      "epub_chars": 578,
+      "pdf_chars": 578,
+      "mismatch": null
+    },
+    {
+      "number": 53,
+      "heading": "Diligent and Intelligent.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 106,
+        "body_paragraphs": [
+          107
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          25
+        ]
+      },
+      "epub_sha256": "e100972a566f51c9df7cb122429a91db6580a0817c2ba2a029955b9feaffedd7",
+      "pdf_sha256": "e100972a566f51c9df7cb122429a91db6580a0817c2ba2a029955b9feaffedd7",
+      "epub_chars": 468,
+      "pdf_chars": 468,
+      "mismatch": null
+    },
+    {
+      "number": 54,
+      "heading": "Know how to show your Teeth.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 108,
+        "body_paragraphs": [
+          109
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          25
+        ]
+      },
+      "epub_sha256": "58364615368cfb001570f3f0a9949ee643a8b8feb4b303e86f34b581772ce462",
+      "pdf_sha256": "58364615368cfb001570f3f0a9949ee643a8b8feb4b303e86f34b581772ce462",
+      "epub_chars": 704,
+      "pdf_chars": 704,
+      "mismatch": null
+    },
+    {
+      "number": 55,
+      "heading": "Wait.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 110,
+        "body_paragraphs": [
+          111
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          25
+        ]
+      },
+      "epub_sha256": "0dc50d9fdf8c3a99fb15b14daa5736b49ef40cf07341b12158c4fb8e9395a10f",
+      "pdf_sha256": "0dc50d9fdf8c3a99fb15b14daa5736b49ef40cf07341b12158c4fb8e9395a10f",
+      "epub_chars": 553,
+      "pdf_chars": 553,
+      "mismatch": null
+    },
+    {
+      "number": 56,
+      "heading": "Have Presence of Mind.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 112,
+        "body_paragraphs": [
+          113
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          25
+        ]
+      },
+      "epub_sha256": "eaa6fd36df0f3312ca96fd1c2a00cdd48cf20e85b54d2c5e4353d149d24eded1",
+      "pdf_sha256": "eaa6fd36df0f3312ca96fd1c2a00cdd48cf20e85b54d2c5e4353d149d24eded1",
+      "epub_chars": 598,
+      "pdf_chars": 598,
+      "mismatch": null
+    },
+    {
+      "number": 57,
+      "heading": "Slow and Sure.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 114,
+        "body_paragraphs": [
+          115
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          25
+        ]
+      },
+      "epub_sha256": "69e6ce7d0e51bec0bcb7bead15ac82b769a9b4999d39174664ad01e8d972f701",
+      "pdf_sha256": "69e6ce7d0e51bec0bcb7bead15ac82b769a9b4999d39174664ad01e8d972f701",
+      "epub_chars": 302,
+      "pdf_chars": 302,
+      "mismatch": null
+    },
+    {
+      "number": 58,
+      "heading": "Adapt Yourself to your Company.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 116,
+        "body_paragraphs": [
+          117
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          26
+        ]
+      },
+      "epub_sha256": "25646f092f0eacfc6b57c54d02bc3d2ba7fe589bf3d46acfa7240a317e59f292",
+      "pdf_sha256": "25646f092f0eacfc6b57c54d02bc3d2ba7fe589bf3d46acfa7240a317e59f292",
+      "epub_chars": 486,
+      "pdf_chars": 486,
+      "mismatch": null
+    },
+    {
+      "number": 59,
+      "heading": "Finish off well.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 118,
+        "body_paragraphs": [
+          119
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          26
+        ]
+      },
+      "epub_sha256": "6019728f26640f2990ac6ca32ddf676e4996231ccb1868efdc1aa96b754c57d6",
+      "pdf_sha256": "6019728f26640f2990ac6ca32ddf676e4996231ccb1868efdc1aa96b754c57d6",
+      "epub_chars": 624,
+      "pdf_chars": 624,
+      "mismatch": null
+    },
+    {
+      "number": 60,
+      "heading": "A Sound Judgment.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 120,
+        "body_paragraphs": [
+          121
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          26
+        ]
+      },
+      "epub_sha256": "fb68ba5f2e7740da647d87545c65c8d747b4f4edfe47d7d7162aaf7597838c9b",
+      "pdf_sha256": "fb68ba5f2e7740da647d87545c65c8d747b4f4edfe47d7d7162aaf7597838c9b",
+      "epub_chars": 474,
+      "pdf_chars": 474,
+      "mismatch": null
+    },
+    {
+      "number": 61,
+      "heading": "To Excel in what is Excellent.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 122,
+        "body_paragraphs": [
+          123
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          26
+        ]
+      },
+      "epub_sha256": "51348d255bb5e2de171a22fe0009c03e443292b9089cdf3a8db4fa18d71327b6",
+      "pdf_sha256": "51348d255bb5e2de171a22fe0009c03e443292b9089cdf3a8db4fa18d71327b6",
+      "epub_chars": 467,
+      "pdf_chars": 467,
+      "mismatch": null
+    },
+    {
+      "number": 62,
+      "heading": "Use good Instruments.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 124,
+        "body_paragraphs": [
+          125
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          26
+        ]
+      },
+      "epub_sha256": "cc7ecda11daea541ceedd7d8f886875241e9ad47543321e1e825d42460dc77e6",
+      "pdf_sha256": "cc7ecda11daea541ceedd7d8f886875241e9ad47543321e1e825d42460dc77e6",
+      "epub_chars": 582,
+      "pdf_chars": 582,
+      "mismatch": null
+    },
+    {
+      "number": 63,
+      "heading": "To Be the First of the Kind is an Excellence,",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 126,
+        "body_paragraphs": [
+          127
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          26
+        ]
+      },
+      "epub_sha256": "fdfa30914d5a08ff3c80f59dac7f1a23d4726fa17d02137a606281634b6f2b7d",
+      "pdf_sha256": "fdfa30914d5a08ff3c80f59dac7f1a23d4726fa17d02137a606281634b6f2b7d",
+      "epub_chars": 702,
+      "pdf_chars": 702,
+      "mismatch": null
+    },
+    {
+      "number": 64,
+      "heading": "Avoid Worry.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 128,
+        "body_paragraphs": [
+          129
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          27
+        ]
+      },
+      "epub_sha256": "e6d508010e6d4ef51961df6e9f7c1bff0eeab1d1db5c96d6dcfb8d2bee4b5a84",
+      "pdf_sha256": "e6d508010e6d4ef51961df6e9f7c1bff0eeab1d1db5c96d6dcfb8d2bee4b5a84",
+      "epub_chars": 765,
+      "pdf_chars": 765,
+      "mismatch": null
+    },
+    {
+      "number": 65,
+      "heading": "Elevated Taste.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 130,
+        "body_paragraphs": [
+          131
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          27
+        ]
+      },
+      "epub_sha256": "2dbd8ac445502766289fdb73b5e127e7805760e412a3582fd97f2fa598abc1ec",
+      "pdf_sha256": "2dbd8ac445502766289fdb73b5e127e7805760e412a3582fd97f2fa598abc1ec",
+      "epub_chars": 750,
+      "pdf_chars": 750,
+      "mismatch": null
+    },
+    {
+      "number": 66,
+      "heading": "See that Things end well.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 132,
+        "body_paragraphs": [
+          133
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          27
+        ]
+      },
+      "epub_sha256": "964759e173b65cf8d66694b1bac519c38c1e1a58bd6302a62a0ecddb93b3b7cb",
+      "pdf_sha256": "964759e173b65cf8d66694b1bac519c38c1e1a58bd6302a62a0ecddb93b3b7cb",
+      "epub_chars": 536,
+      "pdf_chars": 536,
+      "mismatch": null
+    },
+    {
+      "number": 67,
+      "heading": "Prefer Callings “en Evidence.”",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 134,
+        "body_paragraphs": [
+          135
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          27
+        ]
+      },
+      "epub_sha256": "3b3a4ce407a35a241c59f8760729ea7d9cf76ba3f959924c6e30303c024a1752",
+      "pdf_sha256": "3b3a4ce407a35a241c59f8760729ea7d9cf76ba3f959924c6e30303c024a1752",
+      "epub_chars": 723,
+      "pdf_chars": 723,
+      "mismatch": null
+    },
+    {
+      "number": 68,
+      "heading": "It is better to help with Intelligence than with Memory.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 136,
+        "body_paragraphs": [
+          137
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          27
+        ]
+      },
+      "epub_sha256": "59f1c287baf1d7208882d629afdc3a77eca9237b3bf119d07da1601a1d105fe4",
+      "pdf_sha256": "59f1c287baf1d7208882d629afdc3a77eca9237b3bf119d07da1601a1d105fe4",
+      "epub_chars": 897,
+      "pdf_chars": 897,
+      "mismatch": null
+    },
+    {
+      "number": 69,
+      "heading": "Do not give way to every common Impulse.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 138,
+        "body_paragraphs": [
+          139
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          27
+        ]
+      },
+      "epub_sha256": "8dee55a1fc6c0377b0bca2c7e26fcae69c98b3ad677810e056d2b02ed2f6d931",
+      "pdf_sha256": "8dee55a1fc6c0377b0bca2c7e26fcae69c98b3ad677810e056d2b02ed2f6d931",
+      "epub_chars": 742,
+      "pdf_chars": 742,
+      "mismatch": null
+    },
+    {
+      "number": 70,
+      "heading": "Know how to Refuse.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 140,
+        "body_paragraphs": [
+          141
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          28
+        ]
+      },
+      "epub_sha256": "7de4c6c834e723d84960cb1fcb743e4b1e964af2b5b83a181f197d79a1d3b519",
+      "pdf_sha256": "7de4c6c834e723d84960cb1fcb743e4b1e964af2b5b83a181f197d79a1d3b519",
+      "epub_chars": 885,
+      "pdf_chars": 885,
+      "mismatch": null
+    },
+    {
+      "number": 71,
+      "heading": "Do not Vacillate.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 142,
+        "body_paragraphs": [
+          143
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          28
+        ]
+      },
+      "epub_sha256": "a2b032d9e676b9166013b8e31f7c243aa2890760c195e6c347499c529b20e290",
+      "pdf_sha256": "a2b032d9e676b9166013b8e31f7c243aa2890760c195e6c347499c529b20e290",
+      "epub_chars": 565,
+      "pdf_chars": 565,
+      "mismatch": null
+    },
+    {
+      "number": 72,
+      "heading": "Be Resolute.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 144,
+        "body_paragraphs": [
+          145
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          28
+        ]
+      },
+      "epub_sha256": "b4f3a676c8844d2614c9d923513f608aff7d6fab14f9c1cccb644ebcd800de4a",
+      "pdf_sha256": "b4f3a676c8844d2614c9d923513f608aff7d6fab14f9c1cccb644ebcd800de4a",
+      "epub_chars": 826,
+      "pdf_chars": 826,
+      "mismatch": null
+    },
+    {
+      "number": 73,
+      "heading": "Utilise Slips.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 146,
+        "body_paragraphs": [
+          147
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          28
+        ]
+      },
+      "epub_sha256": "a29042b58268302b9c90401be78fb43a8ac6ab658a20abfbc7591fd82ec1a630",
+      "pdf_sha256": "a29042b58268302b9c90401be78fb43a8ac6ab658a20abfbc7591fd82ec1a630",
+      "epub_chars": 450,
+      "pdf_chars": 450,
+      "mismatch": null
+    },
+    {
+      "number": 74,
+      "heading": "Do not be Unsociable.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 148,
+        "body_paragraphs": [
+          149
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          28
+        ]
+      },
+      "epub_sha256": "b590f09a3b790b47b6b5bdf187969ad0ba77956bb851c2232b9089cac13ddf00",
+      "pdf_sha256": "b590f09a3b790b47b6b5bdf187969ad0ba77956bb851c2232b9089cac13ddf00",
+      "epub_chars": 959,
+      "pdf_chars": 959,
+      "mismatch": null
+    },
+    {
+      "number": 75,
+      "heading": "Choose an Heroic Ideal;",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 150,
+        "body_paragraphs": [
+          151
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          29
+        ]
+      },
+      "epub_sha256": "d09ec3a23ad4e02d100fe9decc7ba172e9a6f74898f90079b8093e901d002b55",
+      "pdf_sha256": "d09ec3a23ad4e02d100fe9decc7ba172e9a6f74898f90079b8093e901d002b55",
+      "epub_chars": 514,
+      "pdf_chars": 514,
+      "mismatch": null
+    },
+    {
+      "number": 76,
+      "heading": "Do not always be Jesting.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 152,
+        "body_paragraphs": [
+          153
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          29
+        ]
+      },
+      "epub_sha256": "fd062b37ee3f9095585259e7385a7a28576616a5e8212d24d1331f6d5dd994d2",
+      "pdf_sha256": "fd062b37ee3f9095585259e7385a7a28576616a5e8212d24d1331f6d5dd994d2",
+      "epub_chars": 544,
+      "pdf_chars": 544,
+      "mismatch": null
+    },
+    {
+      "number": 77,
+      "heading": "Be all Things to all Men",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 154,
+        "body_paragraphs": [
+          155
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          29
+        ]
+      },
+      "epub_sha256": "99aa0d0790aeac3b7f6d0f13cd527e76fc3f8e1fc284df6a64c6e952fb05354c",
+      "pdf_sha256": "99aa0d0790aeac3b7f6d0f13cd527e76fc3f8e1fc284df6a64c6e952fb05354c",
+      "epub_chars": 558,
+      "pdf_chars": 558,
+      "mismatch": null
+    },
+    {
+      "number": 78,
+      "heading": "The Art of undertaking Things.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 156,
+        "body_paragraphs": [
+          157
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          29
+        ]
+      },
+      "epub_sha256": "036347ad7ac3f42dd68c2ec1c11f0ff47fb988a36678bc2f130f99a025b21cce",
+      "pdf_sha256": "036347ad7ac3f42dd68c2ec1c11f0ff47fb988a36678bc2f130f99a025b21cce",
+      "epub_chars": 674,
+      "pdf_chars": 674,
+      "mismatch": null
+    },
+    {
+      "number": 79,
+      "heading": "A Genial Disposition.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 158,
+        "body_paragraphs": [
+          159
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          29
+        ]
+      },
+      "epub_sha256": "385275c904f77f032ee5a69344fd5440b261390c57aa75ea50002ac767cc2999",
+      "pdf_sha256": "385275c904f77f032ee5a69344fd5440b261390c57aa75ea50002ac767cc2999",
+      "epub_chars": 512,
+      "pdf_chars": 512,
+      "mismatch": null
+    },
+    {
+      "number": 80,
+      "heading": "Take care to get Information.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 160,
+        "body_paragraphs": [
+          161
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          29
+        ]
+      },
+      "epub_sha256": "f9bba58cb4a1d1256a3414753b0f34e7bcdaa7e7f1faf7eb1183e2e4497dccb6",
+      "pdf_sha256": "f9bba58cb4a1d1256a3414753b0f34e7bcdaa7e7f1faf7eb1183e2e4497dccb6",
+      "epub_chars": 739,
+      "pdf_chars": 739,
+      "mismatch": null
+    },
+    {
+      "number": 81,
+      "heading": "Renew your Brilliance.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 162,
+        "body_paragraphs": [
+          163
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          30
+        ]
+      },
+      "epub_sha256": "f9d60eb172488d79c9f9808c5935aa9de4f057e67782fd9657d5aebf499a3819",
+      "pdf_sha256": "f9d60eb172488d79c9f9808c5935aa9de4f057e67782fd9657d5aebf499a3819",
+      "epub_chars": 531,
+      "pdf_chars": 531,
+      "mismatch": null
+    },
+    {
+      "number": 82,
+      "heading": "Drain Nothing to the Dregs, neither Good nor Ill.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 164,
+        "body_paragraphs": [
+          165
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          30
+        ]
+      },
+      "epub_sha256": "ac816030cebea5605765c230a3501255a2bcafe4f5ac25713248841a2f755183",
+      "pdf_sha256": "ac816030cebea5605765c230a3501255a2bcafe4f5ac25713248841a2f755183",
+      "epub_chars": 327,
+      "pdf_chars": 327,
+      "mismatch": null
+    },
+    {
+      "number": 83,
+      "heading": "Allow Yourself some venial Fault.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 166,
+        "body_paragraphs": [
+          167
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          30
+        ]
+      },
+      "epub_sha256": "252fcef3a5816ce91a1fb1e5faace98ff8ef6b0231734115028c7a09b9660724",
+      "pdf_sha256": "252fcef3a5816ce91a1fb1e5faace98ff8ef6b0231734115028c7a09b9660724",
+      "epub_chars": 669,
+      "pdf_chars": 669,
+      "mismatch": null
+    },
+    {
+      "number": 84,
+      "heading": "Make use of your Enemies.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 168,
+        "body_paragraphs": [
+          169
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          30
+        ]
+      },
+      "epub_sha256": "8a44ce69ef8dcb21eeabe094c1cebb2621cf5377c40b14f207d02d2252dcf125",
+      "pdf_sha256": "8a44ce69ef8dcb21eeabe094c1cebb2621cf5377c40b14f207d02d2252dcf125",
+      "epub_chars": 726,
+      "pdf_chars": 726,
+      "mismatch": null
+    },
+    {
+      "number": 85,
+      "heading": "Do not play Manille.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 170,
+        "body_paragraphs": [
+          171
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          30
+        ]
+      },
+      "epub_sha256": "14653dd1a9360df72b58181859b27c667e455def34ab65410ab9ff81bb6a16ed",
+      "pdf_sha256": "14653dd1a9360df72b58181859b27c667e455def34ab65410ab9ff81bb6a16ed",
+      "epub_chars": 759,
+      "pdf_chars": 759,
+      "mismatch": null
+    },
+    {
+      "number": 86,
+      "heading": "Prevent Scandal.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 172,
+        "body_paragraphs": [
+          173
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          31
+        ]
+      },
+      "epub_sha256": "3fec2f8d7f1d5e2738f3dbb54edca8891afece6f082744c1bb4c908811ebc74f",
+      "pdf_sha256": "3fec2f8d7f1d5e2738f3dbb54edca8891afece6f082744c1bb4c908811ebc74f",
+      "epub_chars": 813,
+      "pdf_chars": 813,
+      "mismatch": null
+    },
+    {
+      "number": 87,
+      "heading": "Culture and Elegance.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 174,
+        "body_paragraphs": [
+          175
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          31
+        ]
+      },
+      "epub_sha256": "d216f1f8a7e6d6e6517dcee32f504c239273683f0979956cb5a16f472a4b0fd2",
+      "pdf_sha256": "d216f1f8a7e6d6e6517dcee32f504c239273683f0979956cb5a16f472a4b0fd2",
+      "epub_chars": 803,
+      "pdf_chars": 803,
+      "mismatch": null
+    },
+    {
+      "number": 88,
+      "heading": "Let your Behaviour be Fine and Noble.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 176,
+        "body_paragraphs": [
+          177
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          31
+        ]
+      },
+      "epub_sha256": "b475440320dacf8e90e652dee1b59770fcdf81c7fa9368b7a310be3b381ca408",
+      "pdf_sha256": "b475440320dacf8e90e652dee1b59770fcdf81c7fa9368b7a310be3b381ca408",
+      "epub_chars": 718,
+      "pdf_chars": 718,
+      "mismatch": null
+    },
+    {
+      "number": 89,
+      "heading": "Know Yourself",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 178,
+        "body_paragraphs": [
+          179
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          31
+        ]
+      },
+      "epub_sha256": "df034fd387baa1c408e4e08d7112bf08fd2bbae6af28c2ae98266f95466ab3d1",
+      "pdf_sha256": "df034fd387baa1c408e4e08d7112bf08fd2bbae6af28c2ae98266f95466ab3d1",
+      "epub_chars": 493,
+      "pdf_chars": 493,
+      "mismatch": null
+    },
+    {
+      "number": 90,
+      "heading": "The Secret of Long Life",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 180,
+        "body_paragraphs": [
+          181
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          31
+        ]
+      },
+      "epub_sha256": "e84475e9713e9edae31ce5df30d2b057bee5bf3fe945ae1ebf4382432de1bd2f",
+      "pdf_sha256": "e84475e9713e9edae31ce5df30d2b057bee5bf3fe945ae1ebf4382432de1bd2f",
+      "epub_chars": 494,
+      "pdf_chars": 494,
+      "mismatch": null
+    },
+    {
+      "number": 91,
+      "heading": "Never set to work at anything if you have any doubts of its Prudence.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 182,
+        "body_paragraphs": [
+          183
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          31
+        ]
+      },
+      "epub_sha256": "d280146000471fde448e4ee20b48ad6a60fb1b8fae1c7cf4aac16026deb06881",
+      "pdf_sha256": "d280146000471fde448e4ee20b48ad6a60fb1b8fae1c7cf4aac16026deb06881",
+      "epub_chars": 738,
+      "pdf_chars": 738,
+      "mismatch": null
+    },
+    {
+      "number": 92,
+      "heading": "Transcendant Wisdom.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 184,
+        "body_paragraphs": [
+          185
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          32
+        ]
+      },
+      "epub_sha256": "5b65eb895f45218ebe37fe4c846de8adafa7a18c42c610c11baab73e638b54de",
+      "pdf_sha256": "5b65eb895f45218ebe37fe4c846de8adafa7a18c42c610c11baab73e638b54de",
+      "epub_chars": 441,
+      "pdf_chars": 441,
+      "mismatch": null
+    },
+    {
+      "number": 93,
+      "heading": "Versatility.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 186,
+        "body_paragraphs": [
+          187
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          32
+        ]
+      },
+      "epub_sha256": "f177f9b8cff9fded5871cbbc75b323b8e52f22476669bb94308a476dfd4d7b57",
+      "pdf_sha256": "f177f9b8cff9fded5871cbbc75b323b8e52f22476669bb94308a476dfd4d7b57",
+      "epub_chars": 388,
+      "pdf_chars": 388,
+      "mismatch": null
+    },
+    {
+      "number": 94,
+      "heading": "Keep the extent of your Abilities unknown.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 188,
+        "body_paragraphs": [
+          189
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          32
+        ]
+      },
+      "epub_sha256": "00ec94745978ffa08ad296f50eddbca79aad3073861351d3fd68bda310c9e509",
+      "pdf_sha256": "00ec94745978ffa08ad296f50eddbca79aad3073861351d3fd68bda310c9e509",
+      "epub_chars": 482,
+      "pdf_chars": 482,
+      "mismatch": null
+    },
+    {
+      "number": 95,
+      "heading": "Keep Expectation alive.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 190,
+        "body_paragraphs": [
+          191
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          32
+        ]
+      },
+      "epub_sha256": "28c95654c2cecb6eb0c15a0955996dfd663337248341d055623b3068a42c10da",
+      "pdf_sha256": "28c95654c2cecb6eb0c15a0955996dfd663337248341d055623b3068a42c10da",
+      "epub_chars": 256,
+      "pdf_chars": 256,
+      "mismatch": null
+    },
+    {
+      "number": 96,
+      "heading": "The highest Discretion.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 192,
+        "body_paragraphs": [
+          193
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          32
+        ]
+      },
+      "epub_sha256": "ade39801c4fe7a6d553522ea5aa4e44cff1664054f7a8596a6f8208cf8ce987c",
+      "pdf_sha256": "ade39801c4fe7a6d553522ea5aa4e44cff1664054f7a8596a6f8208cf8ce987c",
+      "epub_chars": 594,
+      "pdf_chars": 594,
+      "mismatch": null
+    },
+    {
+      "number": 97,
+      "heading": "Obtain and preserve a Reputation.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 194,
+        "body_paragraphs": [
+          195
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          32
+        ]
+      },
+      "epub_sha256": "70f0ac25b3a82c8a5c273c24ff3754e2f1404358749d4f58c633cbe003dd1349",
+      "pdf_sha256": "70f0ac25b3a82c8a5c273c24ff3754e2f1404358749d4f58c633cbe003dd1349",
+      "epub_chars": 476,
+      "pdf_chars": 476,
+      "mismatch": null
+    },
+    {
+      "number": 98,
+      "heading": "Write your Intentions in Cypher.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 196,
+        "body_paragraphs": [
+          197
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          32
+        ]
+      },
+      "epub_sha256": "81a44f072093ebfb6df67d6a3ece54104eaa774228ca553a5f06c3540526bc70",
+      "pdf_sha256": "81a44f072093ebfb6df67d6a3ece54104eaa774228ca553a5f06c3540526bc70",
+      "epub_chars": 418,
+      "pdf_chars": 418,
+      "mismatch": null
+    },
+    {
+      "number": 99,
+      "heading": "Reality and Appearance.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 198,
+        "body_paragraphs": [
+          199
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          33
+        ]
+      },
+      "epub_sha256": "a464d0dbaa6ccda1bfeb13d3a362ad419bcad36fb69f8ff7551d7f992e6099ef",
+      "pdf_sha256": "a464d0dbaa6ccda1bfeb13d3a362ad419bcad36fb69f8ff7551d7f992e6099ef",
+      "epub_chars": 179,
+      "pdf_chars": 179,
+      "mismatch": null
+    },
+    {
+      "number": 100,
+      "heading": "A Man without Illusions, a wise Christian, a philosophic Courtier.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 200,
+        "body_paragraphs": [
+          201
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          33
+        ]
+      },
+      "epub_sha256": "cecebe60582f52db444ba4dc6681c0d03b0f6e88226c6c443d4e910ff8392dd5",
+      "pdf_sha256": "cecebe60582f52db444ba4dc6681c0d03b0f6e88226c6c443d4e910ff8392dd5",
+      "epub_chars": 520,
+      "pdf_chars": 520,
+      "mismatch": null
+    },
+    {
+      "number": 101,
+      "heading": "One half of the World laughs at the other, and Fools are they all.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 202,
+        "body_paragraphs": [
+          203
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          33
+        ]
+      },
+      "epub_sha256": "34eb5c5a164622fc46646c3d0238a1eb813de5605efd8084704b14dba596b4fb",
+      "pdf_sha256": "34eb5c5a164622fc46646c3d0238a1eb813de5605efd8084704b14dba596b4fb",
+      "epub_chars": 750,
+      "pdf_chars": 750,
+      "mismatch": null
+    },
+    {
+      "number": 102,
+      "heading": "Be able to stomach big slices of Luck.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 204,
+        "body_paragraphs": [
+          205
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          33
+        ]
+      },
+      "epub_sha256": "56749319eea36b602ea39c013b0accaafa321a2874181bba27978f163ba80b1b",
+      "pdf_sha256": "56749319eea36b602ea39c013b0accaafa321a2874181bba27978f163ba80b1b",
+      "epub_chars": 766,
+      "pdf_chars": 766,
+      "mismatch": null
+    },
+    {
+      "number": 103,
+      "heading": "Let each keep up his Dignity.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 206,
+        "body_paragraphs": [
+          207
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          33
+        ]
+      },
+      "epub_sha256": "da26252e28d7724d9c1afb17029acd6886d6bb4a514dc1a5da306cb651861fc1",
+      "pdf_sha256": "da26252e28d7724d9c1afb17029acd6886d6bb4a514dc1a5da306cb651861fc1",
+      "epub_chars": 608,
+      "pdf_chars": 608,
+      "mismatch": null
+    },
+    {
+      "number": 104,
+      "heading": "Try your hand at Office.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 208,
+        "body_paragraphs": [
+          209
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          33
+        ]
+      },
+      "epub_sha256": "528b7ebca5556b53393e6786a95204946d6d35412f3b0c5efce047029894979b",
+      "pdf_sha256": "528b7ebca5556b53393e6786a95204946d6d35412f3b0c5efce047029894979b",
+      "epub_chars": 870,
+      "pdf_chars": 870,
+      "mismatch": null
+    },
+    {
+      "number": 105,
+      "heading": "Don’t be a Bore.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 210,
+        "body_paragraphs": [
+          211
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          34
+        ]
+      },
+      "epub_sha256": "3e57839b70e80af1e9e1020b0d807203196cf3178b016cf15e59429e0b292b37",
+      "pdf_sha256": "3e57839b70e80af1e9e1020b0d807203196cf3178b016cf15e59429e0b292b37",
+      "epub_chars": 684,
+      "pdf_chars": 684,
+      "mismatch": null
+    },
+    {
+      "number": 106,
+      "heading": "Do not parade your Position.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 212,
+        "body_paragraphs": [
+          213
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          34
+        ]
+      },
+      "epub_sha256": "348614e67b398845c747fb2061081e8bd5a8d3c8a17c15db7fb0979aaefe7f39",
+      "pdf_sha256": "348614e67b398845c747fb2061081e8bd5a8d3c8a17c15db7fb0979aaefe7f39",
+      "epub_chars": 857,
+      "pdf_chars": 857,
+      "mismatch": null
+    },
+    {
+      "number": 107,
+      "heading": "Show no Self-satisfaction.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 214,
+        "body_paragraphs": [
+          215
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          34
+        ]
+      },
+      "epub_sha256": "631f262f116c5c353651c94dce551d1f214adcaf0b2bd7dcddc199fc189ec100",
+      "pdf_sha256": "631f262f116c5c353651c94dce551d1f214adcaf0b2bd7dcddc199fc189ec100",
+      "epub_chars": 898,
+      "pdf_chars": 898,
+      "mismatch": null
+    },
+    {
+      "number": 108,
+      "heading": "The Path to Greatness is along with Others.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 216,
+        "body_paragraphs": [
+          217
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          34
+        ]
+      },
+      "epub_sha256": "85c72f4a269e7a1a623d052f4c8084aebed75aa4dae99ff56f353d4cd6eee3d5",
+      "pdf_sha256": "85c72f4a269e7a1a623d052f4c8084aebed75aa4dae99ff56f353d4cd6eee3d5",
+      "epub_chars": 602,
+      "pdf_chars": 602,
+      "mismatch": null
+    },
+    {
+      "number": 109,
+      "heading": "Be not Censorious.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 218,
+        "body_paragraphs": [
+          219
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          34
+        ]
+      },
+      "epub_sha256": "c5cd3947bc0d6fcfb7799bf5a5a79269f6fbabd5ad7f0cfffa2e3c1f0161048e",
+      "pdf_sha256": "c5cd3947bc0d6fcfb7799bf5a5a79269f6fbabd5ad7f0cfffa2e3c1f0161048e",
+      "epub_chars": 638,
+      "pdf_chars": 638,
+      "mismatch": null
+    },
+    {
+      "number": 110,
+      "heading": "Do not wait till you are a Sinking Sun.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 220,
+        "body_paragraphs": [
+          221
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          35
+        ]
+      },
+      "epub_sha256": "5aa5bf053e78d72234cb820edaa160e9eaf354657e21708c1cccedf6e6b3b814",
+      "pdf_sha256": "5aa5bf053e78d72234cb820edaa160e9eaf354657e21708c1cccedf6e6b3b814",
+      "epub_chars": 666,
+      "pdf_chars": 666,
+      "mismatch": null
+    },
+    {
+      "number": 111,
+      "heading": "Have Friends.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 222,
+        "body_paragraphs": [
+          223
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          35
+        ]
+      },
+      "epub_sha256": "778fb4696a637a1c8e09157ba3941e6a59cbc284149558bbe45c1454a6bd6166",
+      "pdf_sha256": "778fb4696a637a1c8e09157ba3941e6a59cbc284149558bbe45c1454a6bd6166",
+      "epub_chars": 548,
+      "pdf_chars": 548,
+      "mismatch": null
+    },
+    {
+      "number": 112,
+      "heading": "Gain Good-will.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 224,
+        "body_paragraphs": [
+          225
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          35
+        ]
+      },
+      "epub_sha256": "dee5772b44793c2c9defdfc5fb7281f8c7fbd1724ec5df026e433823670319f3",
+      "pdf_sha256": "dee5772b44793c2c9defdfc5fb7281f8c7fbd1724ec5df026e433823670319f3",
+      "epub_chars": 842,
+      "pdf_chars": 842,
+      "mismatch": null
+    },
+    {
+      "number": 113,
+      "heading": "In Prosperity prepare for Adversity.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 226,
+        "body_paragraphs": [
+          227
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          35
+        ]
+      },
+      "epub_sha256": "a3e7f457f5fd0144b2d4f3388dcb9d9df06ff56e2f6983f63330d7afabeeb592",
+      "pdf_sha256": "a3e7f457f5fd0144b2d4f3388dcb9d9df06ff56e2f6983f63330d7afabeeb592",
+      "epub_chars": 468,
+      "pdf_chars": 468,
+      "mismatch": null
+    },
+    {
+      "number": 114,
+      "heading": "Never Compete.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 228,
+        "body_paragraphs": [
+          229
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          35
+        ]
+      },
+      "epub_sha256": "df85cfe142b2669ccc365c79f02c6e67543844d9985a6778fd7dd86dee7c261e",
+      "pdf_sha256": "df85cfe142b2669ccc365c79f02c6e67543844d9985a6778fd7dd86dee7c261e",
+      "epub_chars": 751,
+      "pdf_chars": 751,
+      "mismatch": null
+    },
+    {
+      "number": 115,
+      "heading": "Get used to the Failings of your Familiars,",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 230,
+        "body_paragraphs": [
+          231
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          35
+        ]
+      },
+      "epub_sha256": "8f77dbecf429112632e0a68b0d0a36d2cfc4ad8deaedd488a51458de4b14e432",
+      "pdf_sha256": "8f77dbecf429112632e0a68b0d0a36d2cfc4ad8deaedd488a51458de4b14e432",
+      "epub_chars": 468,
+      "pdf_chars": 468,
+      "mismatch": null
+    },
+    {
+      "number": 116,
+      "heading": "Only act with Honourable Men.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 232,
+        "body_paragraphs": [
+          233
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          36
+        ]
+      },
+      "epub_sha256": "bd22ff5b603049171c70d8a0a53b4763e9c18e9f5e947f9631f836bcf24c9e9f",
+      "pdf_sha256": "bd22ff5b603049171c70d8a0a53b4763e9c18e9f5e947f9631f836bcf24c9e9f",
+      "epub_chars": 655,
+      "pdf_chars": 655,
+      "mismatch": null
+    },
+    {
+      "number": 117,
+      "heading": "Never talk of Yourself.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 234,
+        "body_paragraphs": [
+          235
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          36
+        ]
+      },
+      "epub_sha256": "317e2cc0672d0fa993c3c8c99799a93052d8ebd70a96a3e28f653c71e3407b0b",
+      "pdf_sha256": "317e2cc0672d0fa993c3c8c99799a93052d8ebd70a96a3e28f653c71e3407b0b",
+      "epub_chars": 495,
+      "pdf_chars": 495,
+      "mismatch": null
+    },
+    {
+      "number": 118,
+      "heading": "Acquire the Reputation of Courtesy;",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 236,
+        "body_paragraphs": [
+          237
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          36
+        ]
+      },
+      "epub_sha256": "a61d88be0afa07a3fc4c3616190d9aec9d79468ecc10928a1d83bd0f5be54ca3",
+      "pdf_sha256": "a61d88be0afa07a3fc4c3616190d9aec9d79468ecc10928a1d83bd0f5be54ca3",
+      "epub_chars": 664,
+      "pdf_chars": 664,
+      "mismatch": null
+    },
+    {
+      "number": 119,
+      "heading": "Avoid becoming Disliked.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 238,
+        "body_paragraphs": [
+          239
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          36
+        ]
+      },
+      "epub_sha256": "0e53a33abcbcd09416d94095723187e1c1fc886ece91cf42741a1de774f3fb91",
+      "pdf_sha256": "0e53a33abcbcd09416d94095723187e1c1fc886ece91cf42741a1de774f3fb91",
+      "epub_chars": 765,
+      "pdf_chars": 765,
+      "mismatch": null
+    },
+    {
+      "number": 120,
+      "heading": "Live Practically.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 240,
+        "body_paragraphs": [
+          241
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          36
+        ]
+      },
+      "epub_sha256": "9c0931f310d1e0dd00f2a4a53dc012a54c0b65ad3238bd25b0188939f565b20c",
+      "pdf_sha256": "9c0931f310d1e0dd00f2a4a53dc012a54c0b65ad3238bd25b0188939f565b20c",
+      "epub_chars": 1079,
+      "pdf_chars": 1079,
+      "mismatch": null
+    },
+    {
+      "number": 121,
+      "heading": "Do not make a Business of what is no Business.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 242,
+        "body_paragraphs": [
+          243
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          37
+        ]
+      },
+      "epub_sha256": "8490ac2822409dc70585e60d31e9cedac37ad6dd5a3dad22089095ae2c8ba22a",
+      "pdf_sha256": "8490ac2822409dc70585e60d31e9cedac37ad6dd5a3dad22089095ae2c8ba22a",
+      "epub_chars": 660,
+      "pdf_chars": 660,
+      "mismatch": null
+    },
+    {
+      "number": 122,
+      "heading": "Distinction in Speech and Action.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 244,
+        "body_paragraphs": [
+          245
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          37
+        ]
+      },
+      "epub_sha256": "e2ed6214802f78c0918e3d39eb1b59454064cb544bfca0a2c8f9594a5e564e4a",
+      "pdf_sha256": "e2ed6214802f78c0918e3d39eb1b59454064cb544bfca0a2c8f9594a5e564e4a",
+      "epub_chars": 365,
+      "pdf_chars": 365,
+      "mismatch": null
+    },
+    {
+      "number": 123,
+      "heading": "Avoid Affectation.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 246,
+        "body_paragraphs": [
+          247
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          37
+        ]
+      },
+      "epub_sha256": "19ea587a75f159883654863725cbe7ff0423f08e786300910a544e52747c743e",
+      "pdf_sha256": "19ea587a75f159883654863725cbe7ff0423f08e786300910a544e52747c743e",
+      "epub_chars": 952,
+      "pdf_chars": 952,
+      "mismatch": null
+    },
+    {
+      "number": 124,
+      "heading": "Get Yourself missed.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 248,
+        "body_paragraphs": [
+          249
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          37
+        ]
+      },
+      "epub_sha256": "c7a70e01479223b393c59b48e7f5efbfaed4fdcac96aa83f270b401e5537bf4a",
+      "pdf_sha256": "c7a70e01479223b393c59b48e7f5efbfaed4fdcac96aa83f270b401e5537bf4a",
+      "epub_chars": 614,
+      "pdf_chars": 614,
+      "mismatch": null
+    },
+    {
+      "number": 125,
+      "heading": "Do not be a Black List.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 250,
+        "body_paragraphs": [
+          251
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          37
+        ]
+      },
+      "epub_sha256": "06ee6fc3bf6f94d54e4d5eea8cf1e1c8c8b525ac1ad1413adbb1c628634166f2",
+      "pdf_sha256": "06ee6fc3bf6f94d54e4d5eea8cf1e1c8c8b525ac1ad1413adbb1c628634166f2",
+      "epub_chars": 649,
+      "pdf_chars": 649,
+      "mismatch": null
+    },
+    {
+      "number": 126,
+      "heading": "Folly consists not in committing Folly, but in not hiding it when committed.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 252,
+        "body_paragraphs": [
+          253
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          38
+        ]
+      },
+      "epub_sha256": "90298010994c9528f72cac90f06657e51cfab5e2b2a3a0705595cf2807a2dc72",
+      "pdf_sha256": "90298010994c9528f72cac90f06657e51cfab5e2b2a3a0705595cf2807a2dc72",
+      "epub_chars": 619,
+      "pdf_chars": 619,
+      "mismatch": null
+    },
+    {
+      "number": 127,
+      "heading": "Grace in Everything.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 254,
+        "body_paragraphs": [
+          255
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          38
+        ]
+      },
+      "epub_sha256": "7d28a3ca060f45447ec5044d419d28d346459784e1f9725a29fe57cda52c5239",
+      "pdf_sha256": "7d28a3ca060f45447ec5044d419d28d346459784e1f9725a29fe57cda52c5239",
+      "epub_chars": 647,
+      "pdf_chars": 647,
+      "mismatch": null
+    },
+    {
+      "number": 128,
+      "heading": "Highmindedness.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 256,
+        "body_paragraphs": [
+          257
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          38
+        ]
+      },
+      "epub_sha256": "1229816f903243925d7f1f9a47369cfa678a22710d6a1c263cc238d3df74d078",
+      "pdf_sha256": "1229816f903243925d7f1f9a47369cfa678a22710d6a1c263cc238d3df74d078",
+      "epub_chars": 484,
+      "pdf_chars": 484,
+      "mismatch": null
+    },
+    {
+      "number": 129,
+      "heading": "Never complain.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 258,
+        "body_paragraphs": [
+          259
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          38
+        ]
+      },
+      "epub_sha256": "5b5eb4bd422d795892fe497ffb97f113c316bc7575ded600ab2b66e0666b4986",
+      "pdf_sha256": "5b5eb4bd422d795892fe497ffb97f113c316bc7575ded600ab2b66e0666b4986",
+      "epub_chars": 833,
+      "pdf_chars": 833,
+      "mismatch": null
+    },
+    {
+      "number": 130,
+      "heading": "Do and be seen Doing.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 260,
+        "body_paragraphs": [
+          261
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          38
+        ]
+      },
+      "epub_sha256": "31cc3380160e9b3027b1f4cba3f886551e59639db79999feaa1b80e141ccb592",
+      "pdf_sha256": "31cc3380160e9b3027b1f4cba3f886551e59639db79999feaa1b80e141ccb592",
+      "epub_chars": 536,
+      "pdf_chars": 536,
+      "mismatch": null
+    },
+    {
+      "number": 131,
+      "heading": "Nobility of Feeling.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 262,
+        "body_paragraphs": [
+          263
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          38
+        ]
+      },
+      "epub_sha256": "a39f5b8096edb2ee37dbb583bfd9524f0c772d55f38b3df0bec38d9c6a7f7648",
+      "pdf_sha256": "a39f5b8096edb2ee37dbb583bfd9524f0c772d55f38b3df0bec38d9c6a7f7648",
+      "epub_chars": 676,
+      "pdf_chars": 676,
+      "mismatch": null
+    },
+    {
+      "number": 132,
+      "heading": "Revise your Judgments.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 264,
+        "body_paragraphs": [
+          265
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          39
+        ]
+      },
+      "epub_sha256": "acc29396f20e7d4e0e7d4487795652d4eec600d95fab33293e3702dd14a96965",
+      "pdf_sha256": "acc29396f20e7d4e0e7d4487795652d4eec600d95fab33293e3702dd14a96965",
+      "epub_chars": 778,
+      "pdf_chars": 778,
+      "mismatch": null
+    },
+    {
+      "number": 133,
+      "heading": "Better Mad with the rest of the World than Wise alone.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 266,
+        "body_paragraphs": [
+          267
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          39
+        ]
+      },
+      "epub_sha256": "44bb83c399a133f725b77df2493396c7dad3d1282f2aae67993b6ade11016daa",
+      "pdf_sha256": "44bb83c399a133f725b77df2493396c7dad3d1282f2aae67993b6ade11016daa",
+      "epub_chars": 580,
+      "pdf_chars": 580,
+      "mismatch": null
+    },
+    {
+      "number": 134,
+      "heading": "Double your Resources.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 268,
+        "body_paragraphs": [
+          269
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          39
+        ]
+      },
+      "epub_sha256": "8bf6747724423cfc62d0d542a59c34097fbd532e819df16d44952811126ff898",
+      "pdf_sha256": "8bf6747724423cfc62d0d542a59c34097fbd532e819df16d44952811126ff898",
+      "epub_chars": 712,
+      "pdf_chars": 712,
+      "mismatch": null
+    },
+    {
+      "number": 135,
+      "heading": "Do not nourish the Spirit of Contradiction.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 270,
+        "body_paragraphs": [
+          271
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          39
+        ]
+      },
+      "epub_sha256": "1ed04e3d45f00c7c465c7fb204a6394e5872836780f6e9eecb07cffa9535dfcc",
+      "pdf_sha256": "1ed04e3d45f00c7c465c7fb204a6394e5872836780f6e9eecb07cffa9535dfcc",
+      "epub_chars": 564,
+      "pdf_chars": 564,
+      "mismatch": null
+    },
+    {
+      "number": 136,
+      "heading": "Post Yourself in the Centre of Things.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 272,
+        "body_paragraphs": [
+          273
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          39
+        ]
+      },
+      "epub_sha256": "0b4ceed0129a0dd56b7748817e7baa2560105727663b2b169cc61608f1f3d22c",
+      "pdf_sha256": "0b4ceed0129a0dd56b7748817e7baa2560105727663b2b169cc61608f1f3d22c",
+      "epub_chars": 578,
+      "pdf_chars": 578,
+      "mismatch": null
+    },
+    {
+      "number": 137,
+      "heading": "The Sage should be Self-sufficing.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 274,
+        "body_paragraphs": [
+          275
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          39
+        ]
+      },
+      "epub_sha256": "436906a929f51b3eea8211beea3f13d970436cea7ef6068c3f5d2616a2fb8c3a",
+      "pdf_sha256": "436906a929f51b3eea8211beea3f13d970436cea7ef6068c3f5d2616a2fb8c3a",
+      "epub_chars": 559,
+      "pdf_chars": 559,
+      "mismatch": null
+    },
+    {
+      "number": 138,
+      "heading": "The Art of letting Things alone.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 276,
+        "body_paragraphs": [
+          277
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          40
+        ]
+      },
+      "epub_sha256": "da78390bceb30310d2552ce1463b0ea3dfd20881f6c0b50005f61b0a71dd4e3d",
+      "pdf_sha256": "da78390bceb30310d2552ce1463b0ea3dfd20881f6c0b50005f61b0a71dd4e3d",
+      "epub_chars": 827,
+      "pdf_chars": 827,
+      "mismatch": null
+    },
+    {
+      "number": 139,
+      "heading": "Recognise unlucky Days.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 278,
+        "body_paragraphs": [
+          279
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          40
+        ]
+      },
+      "epub_sha256": "8f5586e47a75ffee5bae2c9f8ae0caf8257c5afbb5868628431be3b79b2f00b4",
+      "pdf_sha256": "8f5586e47a75ffee5bae2c9f8ae0caf8257c5afbb5868628431be3b79b2f00b4",
+      "epub_chars": 975,
+      "pdf_chars": 975,
+      "mismatch": null
+    },
+    {
+      "number": 140,
+      "heading": "Find the Good in a Thing at once.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 280,
+        "body_paragraphs": [
+          281
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          40
+        ]
+      },
+      "epub_sha256": "bde2e2bfb01e94b0882715a9086931f4a5dafa02f4c7e97a5a654d4837fe9f3e",
+      "pdf_sha256": "bde2e2bfb01e94b0882715a9086931f4a5dafa02f4c7e97a5a654d4837fe9f3e",
+      "epub_chars": 772,
+      "pdf_chars": 772,
+      "mismatch": null
+    },
+    {
+      "number": 141,
+      "heading": "Do not listen to Yourself.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 282,
+        "body_paragraphs": [
+          283
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          40
+        ]
+      },
+      "epub_sha256": "8e4194810130c4d9ecd0a6a4e20cabd7ff22dd754f1c9becef1dc251e9d73f18",
+      "pdf_sha256": "8e4194810130c4d9ecd0a6a4e20cabd7ff22dd754f1c9becef1dc251e9d73f18",
+      "epub_chars": 765,
+      "pdf_chars": 765,
+      "mismatch": null
+    },
+    {
+      "number": 142,
+      "heading": "Never from Obstinacy take the Wrong Side because your Opponent has anticipated you in taking the Right One.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 284,
+        "body_paragraphs": [
+          285
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          40
+        ]
+      },
+      "epub_sha256": "378a53d2bef0eb697cf948dce5a9a70432991f346a6cf4193c7e9774410e8fff",
+      "pdf_sha256": "378a53d2bef0eb697cf948dce5a9a70432991f346a6cf4193c7e9774410e8fff",
+      "epub_chars": 964,
+      "pdf_chars": 964,
+      "mismatch": null
+    },
+    {
+      "number": 143,
+      "heading": "Never become Paradoxical in order to avoid the Trite.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 286,
+        "body_paragraphs": [
+          287
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          41
+        ]
+      },
+      "epub_sha256": "53b7dd737b5e6c8be694348e8280409fdbba04fe078e7f9e6bff92d34354bb1e",
+      "pdf_sha256": "53b7dd737b5e6c8be694348e8280409fdbba04fe078e7f9e6bff92d34354bb1e",
+      "epub_chars": 756,
+      "pdf_chars": 756,
+      "mismatch": null
+    },
+    {
+      "number": 144,
+      "heading": "Begin with Another’s to end with your Own.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 288,
+        "body_paragraphs": [
+          289
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          41
+        ]
+      },
+      "epub_sha256": "55b3f6a7696479c49641c45205e763e1bffadc89178b9f6bbcf9f138d0211ad5",
+      "pdf_sha256": "55b3f6a7696479c49641c45205e763e1bffadc89178b9f6bbcf9f138d0211ad5",
+      "epub_chars": 746,
+      "pdf_chars": 746,
+      "mismatch": null
+    },
+    {
+      "number": 145,
+      "heading": "Do not show your wounded Finger,",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 290,
+        "body_paragraphs": [
+          291
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          41
+        ]
+      },
+      "epub_sha256": "2eb889f835e8fa1cd883e6cd934dc4df451d91ce224babb1163db8afd371bcc3",
+      "pdf_sha256": "2eb889f835e8fa1cd883e6cd934dc4df451d91ce224babb1163db8afd371bcc3",
+      "epub_chars": 657,
+      "pdf_chars": 657,
+      "mismatch": null
+    },
+    {
+      "number": 146,
+      "heading": "Look into the Interior of Things.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 292,
+        "body_paragraphs": [
+          293
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          41
+        ]
+      },
+      "epub_sha256": "258a35ea28d2dba586694deda32f80aaba8dcf23427c85fdf5fc7209158e0d84",
+      "pdf_sha256": "258a35ea28d2dba586694deda32f80aaba8dcf23427c85fdf5fc7209158e0d84",
+      "epub_chars": 580,
+      "pdf_chars": 580,
+      "mismatch": null
+    },
+    {
+      "number": 147,
+      "heading": "Do not be Inaccessible.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 294,
+        "body_paragraphs": [
+          295
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          41
+        ]
+      },
+      "epub_sha256": "3fcd9302ef268f44e2ec6a9326bb2a38d382ffc3d5d711dacbb5688ca8a13142",
+      "pdf_sha256": "3fcd9302ef268f44e2ec6a9326bb2a38d382ffc3d5d711dacbb5688ca8a13142",
+      "epub_chars": 854,
+      "pdf_chars": 854,
+      "mismatch": null
+    },
+    {
+      "number": 148,
+      "heading": "Have the Art of Conversation.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 296,
+        "body_paragraphs": [
+          297
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          42
+        ]
+      },
+      "epub_sha256": "7b6deee624247067d7dca30c5105b6382d748fc49869071abe69f567729aa216",
+      "pdf_sha256": "7b6deee624247067d7dca30c5105b6382d748fc49869071abe69f567729aa216",
+      "epub_chars": 1080,
+      "pdf_chars": 1080,
+      "mismatch": null
+    },
+    {
+      "number": 149,
+      "heading": "Know how to put off Ills on Others.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 298,
+        "body_paragraphs": [
+          299
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          42
+        ]
+      },
+      "epub_sha256": "2badae332b07f18bf45f1ebecdb8076b01218a21a2c50aa20134146f1ad3b51e",
+      "pdf_sha256": "2badae332b07f18bf45f1ebecdb8076b01218a21a2c50aa20134146f1ad3b51e",
+      "epub_chars": 489,
+      "pdf_chars": 489,
+      "mismatch": null
+    },
+    {
+      "number": 150,
+      "heading": "Know to get your Price for Things.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 300,
+        "body_paragraphs": [
+          301
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          42
+        ]
+      },
+      "epub_sha256": "ccca2019cdc8af73ffb5f207339cac9c64b7853de58ef2a147133268c57427f3",
+      "pdf_sha256": "ccca2019cdc8af73ffb5f207339cac9c64b7853de58ef2a147133268c57427f3",
+      "epub_chars": 788,
+      "pdf_chars": 788,
+      "mismatch": null
+    },
+    {
+      "number": 151,
+      "heading": "Think beforehand.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 302,
+        "body_paragraphs": [
+          303
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          42
+        ]
+      },
+      "epub_sha256": "c0a006e10c02d772531c0933489179723e76646b13e4d3f87a26b1ea2e2afb51",
+      "pdf_sha256": "c0a006e10c02d772531c0933489179723e76646b13e4d3f87a26b1ea2e2afb51",
+      "epub_chars": 758,
+      "pdf_chars": 758,
+      "mismatch": null
+    },
+    {
+      "number": 152,
+      "heading": "Never have a Companion who casts you in the Shade.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 304,
+        "body_paragraphs": [
+          305
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          42
+        ]
+      },
+      "epub_sha256": "ed7c25bedcae968976106d279fbfa2b1a8fed0c03fdb6b3dea7fac25dc18e16c",
+      "pdf_sha256": "ed7c25bedcae968976106d279fbfa2b1a8fed0c03fdb6b3dea7fac25dc18e16c",
+      "epub_chars": 816,
+      "pdf_chars": 816,
+      "mismatch": null
+    },
+    {
+      "number": 153,
+      "heading": "Beware of entering where there is a great Gap to be filled.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 306,
+        "body_paragraphs": [
+          307
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          43
+        ]
+      },
+      "epub_sha256": "05af22b764556c0dcb8dafa7ca8e17b76d819eeee2193b08eaae4d89202d4e4a",
+      "pdf_sha256": "05af22b764556c0dcb8dafa7ca8e17b76d819eeee2193b08eaae4d89202d4e4a",
+      "epub_chars": 561,
+      "pdf_chars": 561,
+      "mismatch": null
+    },
+    {
+      "number": 154,
+      "heading": "Do not Believe, or Like, lightly.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 308,
+        "body_paragraphs": [
+          309
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          43
+        ]
+      },
+      "epub_sha256": "4f0bdd87bc951279e428b03cd4f1be9cc7b0ef0e7166eb1aebf4c8f50a9efa24",
+      "pdf_sha256": "4f0bdd87bc951279e428b03cd4f1be9cc7b0ef0e7166eb1aebf4c8f50a9efa24",
+      "epub_chars": 795,
+      "pdf_chars": 795,
+      "mismatch": null
+    },
+    {
+      "number": 155,
+      "heading": "The Art of getting into a Passion.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 310,
+        "body_paragraphs": [
+          311
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          43
+        ]
+      },
+      "epub_sha256": "0495ac1394a4abccaaf216c0f42ab79d91cbd119a64d17807ea79ae403f2a66a",
+      "pdf_sha256": "0495ac1394a4abccaaf216c0f42ab79d91cbd119a64d17807ea79ae403f2a66a",
+      "epub_chars": 976,
+      "pdf_chars": 976,
+      "mismatch": null
+    },
+    {
+      "number": 156,
+      "heading": "Select your Friends.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 312,
+        "body_paragraphs": [
+          313
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          43
+        ]
+      },
+      "epub_sha256": "4c35bbe597a7e01b8747667d619a1e05cbb954c7545e6c8bb96060d894669339",
+      "pdf_sha256": "4c35bbe597a7e01b8747667d619a1e05cbb954c7545e6c8bb96060d894669339",
+      "epub_chars": 1014,
+      "pdf_chars": 1014,
+      "mismatch": null
+    },
+    {
+      "number": 157,
+      "heading": "Do not make Mistakes about Character.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 314,
+        "body_paragraphs": [
+          315
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          44
+        ]
+      },
+      "epub_sha256": "cdd751f85d90b57bf49b10755e2cd59462aa2306f8f0314762669b01e2ba3420",
+      "pdf_sha256": "cdd751f85d90b57bf49b10755e2cd59462aa2306f8f0314762669b01e2ba3420",
+      "epub_chars": 401,
+      "pdf_chars": 401,
+      "mismatch": null
+    },
+    {
+      "number": 158,
+      "heading": "Make use of your Friends.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 316,
+        "body_paragraphs": [
+          317
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          44
+        ]
+      },
+      "epub_sha256": "199795ee11abd880729b338dc729ca3b71047ee807aed8dece6ae87bca6692a7",
+      "pdf_sha256": "199795ee11abd880729b338dc729ca3b71047ee807aed8dece6ae87bca6692a7",
+      "epub_chars": 983,
+      "pdf_chars": 983,
+      "mismatch": null
+    },
+    {
+      "number": 159,
+      "heading": "Put up with Fools.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 318,
+        "body_paragraphs": [
+          319
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          44
+        ]
+      },
+      "epub_sha256": "a19ed332678c786bdea277112fb3efeff3afe6d77fad1f781692c79a77de3e8a",
+      "pdf_sha256": "a19ed332678c786bdea277112fb3efeff3afe6d77fad1f781692c79a77de3e8a",
+      "epub_chars": 649,
+      "pdf_chars": 649,
+      "mismatch": null
+    },
+    {
+      "number": 160,
+      "heading": "Be careful in Speaking.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 320,
+        "body_paragraphs": [
+          321
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          44
+        ]
+      },
+      "epub_sha256": "5f049813d850f719c3eb8054fbbe2f5e03d68d5b1e03180098e170cdc8a2a1d7",
+      "pdf_sha256": "5f049813d850f719c3eb8054fbbe2f5e03d68d5b1e03180098e170cdc8a2a1d7",
+      "epub_chars": 404,
+      "pdf_chars": 404,
+      "mismatch": null
+    },
+    {
+      "number": 161,
+      "heading": "Know your pet Faults.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 322,
+        "body_paragraphs": [
+          323
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          44
+        ]
+      },
+      "epub_sha256": "b313978926f0b69ada0fe3409361ba503e33ed608dfd1f3f1f9c8ac948f02ea9",
+      "pdf_sha256": "b313978926f0b69ada0fe3409361ba503e33ed608dfd1f3f1f9c8ac948f02ea9",
+      "epub_chars": 760,
+      "pdf_chars": 760,
+      "mismatch": null
+    },
+    {
+      "number": 162,
+      "heading": "How to triumph over Rivals and Detractors.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 324,
+        "body_paragraphs": [
+          325
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          44
+        ]
+      },
+      "epub_sha256": "4757c21fcd0032960e50355f45d67a3cb9f34b476dd6dc414715ffad43078cca",
+      "pdf_sha256": "4757c21fcd0032960e50355f45d67a3cb9f34b476dd6dc414715ffad43078cca",
+      "epub_chars": 761,
+      "pdf_chars": 761,
+      "mismatch": null
+    },
+    {
+      "number": 163,
+      "heading": "Never, from Sympathy with the Unfortunate, involve Yourself in his Fate.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 326,
+        "body_paragraphs": [
+          327
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          45
+        ]
+      },
+      "epub_sha256": "a9c616ef75e8ca09b09c75d20c6513d89e363063b07c6a0d516bc41609d405dc",
+      "pdf_sha256": "a9c616ef75e8ca09b09c75d20c6513d89e363063b07c6a0d516bc41609d405dc",
+      "epub_chars": 705,
+      "pdf_chars": 705,
+      "mismatch": null
+    },
+    {
+      "number": 164,
+      "heading": "Throw Straws in the Air,",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 328,
+        "body_paragraphs": [
+          329
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          45
+        ]
+      },
+      "epub_sha256": "897ba45bedf1283cef01ccb90fe965b116273cf57e545322c274e48b5da77806",
+      "pdf_sha256": "897ba45bedf1283cef01ccb90fe965b116273cf57e545322c274e48b5da77806",
+      "epub_chars": 407,
+      "pdf_chars": 407,
+      "mismatch": null
+    },
+    {
+      "number": 165,
+      "heading": "Wage War Honourably.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 330,
+        "body_paragraphs": [
+          331
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          45
+        ]
+      },
+      "epub_sha256": "9b549311c26b066d79887c82aae71d7c12bf869aa07a3e87993392683acd62f7",
+      "pdf_sha256": "9b549311c26b066d79887c82aae71d7c12bf869aa07a3e87993392683acd62f7",
+      "epub_chars": 858,
+      "pdf_chars": 858,
+      "mismatch": null
+    },
+    {
+      "number": 166,
+      "heading": "Distinguish the Man of Words from the Man of Deeds.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 332,
+        "body_paragraphs": [
+          333
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          45
+        ]
+      },
+      "epub_sha256": "277be9efc88ed3d0f4b4e5e31367925f99946de6a9c8d5cc6507b5dd7965641a",
+      "pdf_sha256": "277be9efc88ed3d0f4b4e5e31367925f99946de6a9c8d5cc6507b5dd7965641a",
+      "epub_chars": 657,
+      "pdf_chars": 657,
+      "mismatch": null
+    },
+    {
+      "number": 167,
+      "heading": "Know how to take your own Part.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 334,
+        "body_paragraphs": [
+          335
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          45
+        ]
+      },
+      "epub_sha256": "1d62f0e22f84e13d674e60ff989aea4258c8d7afa85b5c4df3a91d678361fa49",
+      "pdf_sha256": "1d62f0e22f84e13d674e60ff989aea4258c8d7afa85b5c4df3a91d678361fa49",
+      "epub_chars": 536,
+      "pdf_chars": 536,
+      "mismatch": null
+    },
+    {
+      "number": 168,
+      "heading": "Do not indulge in the Eccentricities of Folly.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 336,
+        "body_paragraphs": [
+          337
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          46
+        ]
+      },
+      "epub_sha256": "4f97f676d3a0d46f1db209f2d989b9bf5b2f17aebfd0ec5cdd6eaf7d8de08771",
+      "pdf_sha256": "4f97f676d3a0d46f1db209f2d989b9bf5b2f17aebfd0ec5cdd6eaf7d8de08771",
+      "epub_chars": 659,
+      "pdf_chars": 659,
+      "mismatch": null
+    },
+    {
+      "number": 169,
+      "heading": "Be more careful not to Miss once than to Hit a hundred times.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 338,
+        "body_paragraphs": [
+          339
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          46
+        ]
+      },
+      "epub_sha256": "9922f45b79d81905c7db4cf9c41098bc5f05c1a05d6e7126c9371e4853933f24",
+      "pdf_sha256": "9922f45b79d81905c7db4cf9c41098bc5f05c1a05d6e7126c9371e4853933f24",
+      "epub_chars": 485,
+      "pdf_chars": 485,
+      "mismatch": null
+    },
+    {
+      "number": 170,
+      "heading": "In all Things keep Something in Reserve.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 340,
+        "body_paragraphs": [
+          341
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          46
+        ]
+      },
+      "epub_sha256": "85ed41ad90376ef4c9d7f1028a89e0c990d6a747afe9fce4d28ae7340b7f1cad",
+      "pdf_sha256": "85ed41ad90376ef4c9d7f1028a89e0c990d6a747afe9fce4d28ae7340b7f1cad",
+      "epub_chars": 580,
+      "pdf_chars": 580,
+      "mismatch": null
+    },
+    {
+      "number": 171,
+      "heading": "Waste not Influence.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 342,
+        "body_paragraphs": [
+          343
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          46
+        ]
+      },
+      "epub_sha256": "44f29f3ad38baba51651ec78d6cb0cc1fade5a5f2f8ec39af01df7acdc8e880e",
+      "pdf_sha256": "44f29f3ad38baba51651ec78d6cb0cc1fade5a5f2f8ec39af01df7acdc8e880e",
+      "epub_chars": 627,
+      "pdf_chars": 627,
+      "mismatch": null
+    },
+    {
+      "number": 172,
+      "heading": "Never contend with a Man who has nothing to Lose;",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 344,
+        "body_paragraphs": [
+          345
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          46
+        ]
+      },
+      "epub_sha256": "6126e61754a5b4caa7d719aa9786ca6fe9d1a60823dc31050836019954b1c173",
+      "pdf_sha256": "6126e61754a5b4caa7d719aa9786ca6fe9d1a60823dc31050836019954b1c173",
+      "epub_chars": 846,
+      "pdf_chars": 846,
+      "mismatch": null
+    },
+    {
+      "number": 173,
+      "heading": "Do not be Glass in Intercourse, still less in Friendship.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 346,
+        "body_paragraphs": [
+          347
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          46
+        ]
+      },
+      "epub_sha256": "c5c4af2ab2180d44d3b75f359978410bd16e271cfdae0b2ef55ae241ae4cf28d",
+      "pdf_sha256": "c5c4af2ab2180d44d3b75f359978410bd16e271cfdae0b2ef55ae241ae4cf28d",
+      "epub_chars": 827,
+      "pdf_chars": 827,
+      "mismatch": null
+    },
+    {
+      "number": 174,
+      "heading": "Do not live in a Hurry.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 348,
+        "body_paragraphs": [
+          349
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          47
+        ]
+      },
+      "epub_sha256": "4722b75cdbfebee432e23994cb80e31a1c35152e5553e7002a4887f518df508d",
+      "pdf_sha256": "4722b75cdbfebee432e23994cb80e31a1c35152e5553e7002a4887f518df508d",
+      "epub_chars": 795,
+      "pdf_chars": 795,
+      "mismatch": null
+    },
+    {
+      "number": 175,
+      "heading": "A Solid Man.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 350,
+        "body_paragraphs": [
+          351
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          47
+        ]
+      },
+      "epub_sha256": "abc93ede9466366c635e6ee74f5d0bd743e6c0bb3d3900e9b5d9cae26f31a771",
+      "pdf_sha256": "abc93ede9466366c635e6ee74f5d0bd743e6c0bb3d3900e9b5d9cae26f31a771",
+      "epub_chars": 774,
+      "pdf_chars": 774,
+      "mismatch": null
+    },
+    {
+      "number": 176,
+      "heading": "Have Knowledge, or know those that have Knowledge.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 352,
+        "body_paragraphs": [
+          353
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          47
+        ]
+      },
+      "epub_sha256": "40253f20b6bf13de4edac9c0a95417c80d60a45836ded6d2775b970f02cbab27",
+      "pdf_sha256": "40253f20b6bf13de4edac9c0a95417c80d60a45836ded6d2775b970f02cbab27",
+      "epub_chars": 682,
+      "pdf_chars": 682,
+      "mismatch": null
+    },
+    {
+      "number": 177,
+      "heading": "Avoid Familiarities in Intercourse.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 354,
+        "body_paragraphs": [
+          355
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          47
+        ]
+      },
+      "epub_sha256": "85ac66955b2720afaf6f989e69007cb13b23d8a03266fc8be2ec86668ed82d86",
+      "pdf_sha256": "85ac66955b2720afaf6f989e69007cb13b23d8a03266fc8be2ec86668ed82d86",
+      "epub_chars": 711,
+      "pdf_chars": 711,
+      "mismatch": null
+    },
+    {
+      "number": 178,
+      "heading": "Trust your Heart,",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 356,
+        "body_paragraphs": [
+          357
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          47
+        ]
+      },
+      "epub_sha256": "1e2e3d26f84f335718784e9b678387b6e67e2da0eb31dd16526a450e0480362c",
+      "pdf_sha256": "1e2e3d26f84f335718784e9b678387b6e67e2da0eb31dd16526a450e0480362c",
+      "epub_chars": 446,
+      "pdf_chars": 446,
+      "mismatch": null
+    },
+    {
+      "number": 179,
+      "heading": "Reticence is the Seal of Capacity.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 358,
+        "body_paragraphs": [
+          359
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          48
+        ]
+      },
+      "epub_sha256": "314b53b08f98992029f740d40f6a3778aee1937a98fbe7ec3be1d9a0cb98db12",
+      "pdf_sha256": "314b53b08f98992029f740d40f6a3778aee1937a98fbe7ec3be1d9a0cb98db12",
+      "epub_chars": 673,
+      "pdf_chars": 673,
+      "mismatch": null
+    },
+    {
+      "number": 180,
+      "heading": "Never guide the Enemy to what he has to do.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 360,
+        "body_paragraphs": [
+          361
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          48
+        ]
+      },
+      "epub_sha256": "d6e7052f307775657fd52e2adb54f878d8462d452f91d467855a1a6525f16bdd",
+      "pdf_sha256": "d6e7052f307775657fd52e2adb54f878d8462d452f91d467855a1a6525f16bdd",
+      "epub_chars": 410,
+      "pdf_chars": 410,
+      "mismatch": null
+    },
+    {
+      "number": 181,
+      "heading": "The Truth, but not the whole Truth.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 362,
+        "body_paragraphs": [
+          363
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          48
+        ]
+      },
+      "epub_sha256": "8c7cb813aa7cb70309312ccafd599fe29f2c47386ed7bf092a4ef562165a420a",
+      "pdf_sha256": "8c7cb813aa7cb70309312ccafd599fe29f2c47386ed7bf092a4ef562165a420a",
+      "epub_chars": 391,
+      "pdf_chars": 391,
+      "mismatch": null
+    },
+    {
+      "number": 182,
+      "heading": "A Grain of Boldness in Everything.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 364,
+        "body_paragraphs": [
+          365
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          48
+        ]
+      },
+      "epub_sha256": "f81a90a57bc8acf8d776edd94600d4a931f40e8fce0b541c6c90eec25a6f619d",
+      "pdf_sha256": "f81a90a57bc8acf8d776edd94600d4a931f40e8fce0b541c6c90eec25a6f619d",
+      "epub_chars": 979,
+      "pdf_chars": 979,
+      "mismatch": null
+    },
+    {
+      "number": 183,
+      "heading": "Do not hold your Views too firmly.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 366,
+        "body_paragraphs": [
+          367
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          48
+        ]
+      },
+      "epub_sha256": "13d1258142911a88a468ffa7eb1606371fd964a58d1f3aea238cfc6d496f046b",
+      "pdf_sha256": "13d1258142911a88a468ffa7eb1606371fd964a58d1f3aea238cfc6d496f046b",
+      "epub_chars": 719,
+      "pdf_chars": 719,
+      "mismatch": null
+    },
+    {
+      "number": 184,
+      "heading": "Do not be Ceremonious.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 368,
+        "body_paragraphs": [
+          369
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          48
+        ]
+      },
+      "epub_sha256": "7919485100f73a643343534943b41353f989c2e726f28f95c2a8313f74c5af96",
+      "pdf_sha256": "7919485100f73a643343534943b41353f989c2e726f28f95c2a8313f74c5af96",
+      "epub_chars": 608,
+      "pdf_chars": 608,
+      "mismatch": null
+    },
+    {
+      "number": 185,
+      "heading": "Never stake your Credit on a single Cast;",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 370,
+        "body_paragraphs": [
+          371
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          49
+        ]
+      },
+      "epub_sha256": "f88c0c730fbc39aad2019d8ef4564e9489d23d76c2bec3325aac035bce7f089d",
+      "pdf_sha256": "f88c0c730fbc39aad2019d8ef4564e9489d23d76c2bec3325aac035bce7f089d",
+      "epub_chars": 510,
+      "pdf_chars": 510,
+      "mismatch": null
+    },
+    {
+      "number": 186,
+      "heading": "Recognise Faults, however high placed.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 372,
+        "body_paragraphs": [
+          373
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          49
+        ]
+      },
+      "epub_sha256": "660852915a861be9ee00e5d4b1d9ec6f0f3356271ca79d185409214df930b9e4",
+      "pdf_sha256": "660852915a861be9ee00e5d4b1d9ec6f0f3356271ca79d185409214df930b9e4",
+      "epub_chars": 665,
+      "pdf_chars": 665,
+      "mismatch": null
+    },
+    {
+      "number": 187,
+      "heading": "Do pleasant Things Yourself, unpleasant Things through Others.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 374,
+        "body_paragraphs": [
+          375
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          49
+        ]
+      },
+      "epub_sha256": "7b8cd18e8702208f4410f507060cbe394562d18cf24c0a8609af0c08b63e885d",
+      "pdf_sha256": "7b8cd18e8702208f4410f507060cbe394562d18cf24c0a8609af0c08b63e885d",
+      "epub_chars": 749,
+      "pdf_chars": 749,
+      "mismatch": null
+    },
+    {
+      "number": 188,
+      "heading": "Be the Bearer of Praise.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 376,
+        "body_paragraphs": [
+          377
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          49
+        ]
+      },
+      "epub_sha256": "92b6ba8c18a5fe4b50da9bfaa431ba639a9c02aedaf65c760defe751ad815202",
+      "pdf_sha256": "92b6ba8c18a5fe4b50da9bfaa431ba639a9c02aedaf65c760defe751ad815202",
+      "epub_chars": 1006,
+      "pdf_chars": 1006,
+      "mismatch": null
+    },
+    {
+      "number": 189,
+      "heading": "Utilise Another’s Wants.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 378,
+        "body_paragraphs": [
+          379
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          49
+        ]
+      },
+      "epub_sha256": "5a347297152d3d2d2f997d4d1ceeb112cf051eeac913909cc7624fe2d299d52c",
+      "pdf_sha256": "5a347297152d3d2d2f997d4d1ceeb112cf051eeac913909cc7624fe2d299d52c",
+      "epub_chars": 561,
+      "pdf_chars": 561,
+      "mismatch": null
+    },
+    {
+      "number": 190,
+      "heading": "Find Consolation in all Things.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 380,
+        "body_paragraphs": [
+          381
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          50
+        ]
+      },
+      "epub_sha256": "c4e3dfd703848d33d994fc86f13921c27b8277d4ad9c390e1bf6a2d054f2b25b",
+      "pdf_sha256": "c4e3dfd703848d33d994fc86f13921c27b8277d4ad9c390e1bf6a2d054f2b25b",
+      "epub_chars": 658,
+      "pdf_chars": 658,
+      "mismatch": null
+    },
+    {
+      "number": 191,
+      "heading": "Do not take Payment in Politeness;",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 382,
+        "body_paragraphs": [
+          383
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          50
+        ]
+      },
+      "epub_sha256": "8fdf4934b516ece4516aa05aab28c81283be03c6f539145cc7466e3bc016440e",
+      "pdf_sha256": "8fdf4934b516ece4516aa05aab28c81283be03c6f539145cc7466e3bc016440e",
+      "epub_chars": 629,
+      "pdf_chars": 629,
+      "mismatch": null
+    },
+    {
+      "number": 192,
+      "heading": "Peaceful Life, a long Life.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 384,
+        "body_paragraphs": [
+          385
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          50
+        ]
+      },
+      "epub_sha256": "5c9c709496a2309c33d3cd9fa95dc84874e7dfea9ce122bafbb616e0189cbfde",
+      "pdf_sha256": "5c9c709496a2309c33d3cd9fa95dc84874e7dfea9ce122bafbb616e0189cbfde",
+      "epub_chars": 482,
+      "pdf_chars": 482,
+      "mismatch": null
+    },
+    {
+      "number": 193,
+      "heading": "Watch him that begins with Another’s to end with his own.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 386,
+        "body_paragraphs": [
+          387
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          50
+        ]
+      },
+      "epub_sha256": "7f2dc23e994086c214af6c7adfcf6ea5bde35b0a1b333c2cec6ab36c99d9f858",
+      "pdf_sha256": "7f2dc23e994086c214af6c7adfcf6ea5bde35b0a1b333c2cec6ab36c99d9f858",
+      "epub_chars": 341,
+      "pdf_chars": 341,
+      "mismatch": null
+    },
+    {
+      "number": 194,
+      "heading": "Have reasonable Views of Yourself and of your Affairs,",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 388,
+        "body_paragraphs": [
+          389
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          50
+        ]
+      },
+      "epub_sha256": "09656096914358c7b7d93b440cc2d1ccdbd1779c7a49215f2f70550c83a670e5",
+      "pdf_sha256": "09656096914358c7b7d93b440cc2d1ccdbd1779c7a49215f2f70550c83a670e5",
+      "epub_chars": 965,
+      "pdf_chars": 965,
+      "mismatch": null
+    },
+    {
+      "number": 195,
+      "heading": "Know how to Appreciate.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 390,
+        "body_paragraphs": [
+          391
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          50
+        ]
+      },
+      "epub_sha256": "5be064d299514b3351bdca66ef895147850e8f22a25e2680d54a259bc298b478",
+      "pdf_sha256": "5be064d299514b3351bdca66ef895147850e8f22a25e2680d54a259bc298b478",
+      "epub_chars": 363,
+      "pdf_chars": 363,
+      "mismatch": null
+    },
+    {
+      "number": 196,
+      "heading": "Know your ruling Star.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 392,
+        "body_paragraphs": [
+          393
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          51
+        ]
+      },
+      "epub_sha256": "994799554b874cd6c2677b74ac418ad657468e4d9a1d81661807b934d7d1ca56",
+      "pdf_sha256": "994799554b874cd6c2677b74ac418ad657468e4d9a1d81661807b934d7d1ca56",
+      "epub_chars": 925,
+      "pdf_chars": 925,
+      "mismatch": null
+    },
+    {
+      "number": 197,
+      "heading": "Do not carry Fools on your Back.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 394,
+        "body_paragraphs": [
+          395
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          51
+        ]
+      },
+      "epub_sha256": "5ce207154ecdb0135df6546b057439623e5ab6454fcd40850d0d4f31f35075a5",
+      "pdf_sha256": "5ce207154ecdb0135df6546b057439623e5ab6454fcd40850d0d4f31f35075a5",
+      "epub_chars": 748,
+      "pdf_chars": 748,
+      "mismatch": null
+    },
+    {
+      "number": 198,
+      "heading": "Know how to transplant Yourself.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 396,
+        "body_paragraphs": [
+          397
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          51
+        ]
+      },
+      "epub_sha256": "f895e945fc2b5eab3ff8b00f4dabfa3131ec6a090ce9b2f28f7f87b2b1a693f7",
+      "pdf_sha256": "f895e945fc2b5eab3ff8b00f4dabfa3131ec6a090ce9b2f28f7f87b2b1a693f7",
+      "epub_chars": 964,
+      "pdf_chars": 964,
+      "mismatch": null
+    },
+    {
+      "number": 199,
+      "heading": "To find a proper Place by Merit, not by Presumption.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 398,
+        "body_paragraphs": [
+          399
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          51
+        ]
+      },
+      "epub_sha256": "3c19a1a26c421f65d13969042b1bf53f19365495906933985916ba3d9a81a721",
+      "pdf_sha256": "3c19a1a26c421f65d13969042b1bf53f19365495906933985916ba3d9a81a721",
+      "epub_chars": 416,
+      "pdf_chars": 416,
+      "mismatch": null
+    },
+    {
+      "number": 200,
+      "heading": "Leave Something to wish for,",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 400,
+        "body_paragraphs": [
+          401
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          51
+        ]
+      },
+      "epub_sha256": "97213fc674ea709a94cd2c53d9db60b91ab2560ca184a58882c68995caf95f9d",
+      "pdf_sha256": "97213fc674ea709a94cd2c53d9db60b91ab2560ca184a58882c68995caf95f9d",
+      "epub_chars": 522,
+      "pdf_chars": 522,
+      "mismatch": null
+    },
+    {
+      "number": 201,
+      "heading": "They are all Fools who seem so besides half the rest.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 402,
+        "body_paragraphs": [
+          403
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          51
+        ]
+      },
+      "epub_sha256": "358e86b6d6aa60681390a4f5195597c50d619eeb27d283d4389351d2183c52a9",
+      "pdf_sha256": "358e86b6d6aa60681390a4f5195597c50d619eeb27d283d4389351d2183c52a9",
+      "epub_chars": 488,
+      "pdf_chars": 488,
+      "mismatch": null
+    },
+    {
+      "number": 202,
+      "heading": "Words and Deeds make the Perfect Man.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 404,
+        "body_paragraphs": [
+          405
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          52
+        ]
+      },
+      "epub_sha256": "c36bc4e66d4fedb95c7d7f6c7619521a58a3a11666b04b047457330609510263",
+      "pdf_sha256": "c36bc4e66d4fedb95c7d7f6c7619521a58a3a11666b04b047457330609510263",
+      "epub_chars": 516,
+      "pdf_chars": 516,
+      "mismatch": null
+    },
+    {
+      "number": 203,
+      "heading": "Know the great Men of your Age.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 406,
+        "body_paragraphs": [
+          407
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          52
+        ]
+      },
+      "epub_sha256": "ed1d3dba6de5dfe1219f638f47cd97b693d532505389f887183b029c592bfdba",
+      "pdf_sha256": "ed1d3dba6de5dfe1219f638f47cd97b693d532505389f887183b029c592bfdba",
+      "epub_chars": 606,
+      "pdf_chars": 606,
+      "mismatch": null
+    },
+    {
+      "number": 204,
+      "heading": "Attempt easy Tasks as if they were difficult, and difficult as if they were easy.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 408,
+        "body_paragraphs": [
+          409
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          52
+        ]
+      },
+      "epub_sha256": "ff5748d9fb4f054640512db51c42240085afc0f0c50d8cfa1112cf3975ca4b29",
+      "pdf_sha256": "ff5748d9fb4f054640512db51c42240085afc0f0c50d8cfa1112cf3975ca4b29",
+      "epub_chars": 409,
+      "pdf_chars": 409,
+      "mismatch": null
+    },
+    {
+      "number": 205,
+      "heading": "Know how to play the Card of Contempt.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 410,
+        "body_paragraphs": [
+          411
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          52
+        ]
+      },
+      "epub_sha256": "b4ea208772b87a89cb61ad17a88cb2a61b94829417c8820fbac0bf8e6a21cbbb",
+      "pdf_sha256": "b4ea208772b87a89cb61ad17a88cb2a61b94829417c8820fbac0bf8e6a21cbbb",
+      "epub_chars": 1415,
+      "pdf_chars": 1415,
+      "mismatch": null
+    },
+    {
+      "number": 206,
+      "heading": "Know that there are vulgar Natures everywhere,",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 412,
+        "body_paragraphs": [
+          413
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          52
+        ]
+      },
+      "epub_sha256": "e399d7d3d55063d98aed567c8f0449afd3aea9f2a3999d0292a275051d6087a1",
+      "pdf_sha256": "e399d7d3d55063d98aed567c8f0449afd3aea9f2a3999d0292a275051d6087a1",
+      "epub_chars": 703,
+      "pdf_chars": 703,
+      "mismatch": null
+    },
+    {
+      "number": 207,
+      "heading": "Be Moderate.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 414,
+        "body_paragraphs": [
+          415
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          53
+        ]
+      },
+      "epub_sha256": "e4216130b3cf2f893ef51ac1f0378f84617c27cbc863d6e4200dd5cc99c4091a",
+      "pdf_sha256": "e4216130b3cf2f893ef51ac1f0378f84617c27cbc863d6e4200dd5cc99c4091a",
+      "epub_chars": 798,
+      "pdf_chars": 798,
+      "mismatch": null
+    },
+    {
+      "number": 208,
+      "heading": "Do not die of the Fools’ Disease.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 416,
+        "body_paragraphs": [
+          417
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          53
+        ]
+      },
+      "epub_sha256": "66fcc0ebf1b4f1dd493fe7d03892defe723e8fa31dcf1fee5122317e309ccbaf",
+      "pdf_sha256": "66fcc0ebf1b4f1dd493fe7d03892defe723e8fa31dcf1fee5122317e309ccbaf",
+      "epub_chars": 539,
+      "pdf_chars": 539,
+      "mismatch": null
+    },
+    {
+      "number": 209,
+      "heading": "Keep Yourself free from common Follies.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 418,
+        "body_paragraphs": [
+          419
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          53
+        ]
+      },
+      "epub_sha256": "950b2eb1b419d127cd5ba54ebb12545a416aafa663d9abb217b3a2695ed17b9b",
+      "pdf_sha256": "950b2eb1b419d127cd5ba54ebb12545a416aafa663d9abb217b3a2695ed17b9b",
+      "epub_chars": 705,
+      "pdf_chars": 705,
+      "mismatch": null
+    },
+    {
+      "number": 210,
+      "heading": "Know how to play the Card of Truth.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 420,
+        "body_paragraphs": [
+          421
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          53
+        ]
+      },
+      "epub_sha256": "f8f8d7a8275e99fadc8ce0b6bf0c0048ebe1810138cc9273961ae81aa7dce014",
+      "pdf_sha256": "f8f8d7a8275e99fadc8ce0b6bf0c0048ebe1810138cc9273961ae81aa7dce014",
+      "epub_chars": 740,
+      "pdf_chars": 740,
+      "mismatch": null
+    },
+    {
+      "number": 211,
+      "heading": "In Heaven all is bliss:",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 422,
+        "body_paragraphs": [
+          423
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          53
+        ]
+      },
+      "epub_sha256": "1a8114ab752612fea30d0b65e6b56ca25c9baf1caa949ecd71a884e0739ea6d8",
+      "pdf_sha256": "1a8114ab752612fea30d0b65e6b56ca25c9baf1caa949ecd71a884e0739ea6d8",
+      "epub_chars": 557,
+      "pdf_chars": 557,
+      "mismatch": null
+    },
+    {
+      "number": 212,
+      "heading": "Keep to Yourself the final Touches of your Art.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 424,
+        "body_paragraphs": [
+          425
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          54
+        ]
+      },
+      "epub_sha256": "3fae309539cec882411b8674ebe069e6411e86e007cfaab4549256ba5ff21cb6",
+      "pdf_sha256": "3fae309539cec882411b8674ebe069e6411e86e007cfaab4549256ba5ff21cb6",
+      "epub_chars": 571,
+      "pdf_chars": 571,
+      "mismatch": null
+    },
+    {
+      "number": 213,
+      "heading": "Know how to Contradict.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 426,
+        "body_paragraphs": [
+          427
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          54
+        ]
+      },
+      "epub_sha256": "34c73e08f369cf1ffb16c141b61ffc4fd69dce6f3cfbd702a29ebd04e4cd5be5",
+      "pdf_sha256": "34c73e08f369cf1ffb16c141b61ffc4fd69dce6f3cfbd702a29ebd04e4cd5be5",
+      "epub_chars": 976,
+      "pdf_chars": 976,
+      "mismatch": null
+    },
+    {
+      "number": 214,
+      "heading": "Do not turn one Blunder into two.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 428,
+        "body_paragraphs": [
+          429
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          54
+        ]
+      },
+      "epub_sha256": "48ee85df96e19b5377219621606f845570c4c3def7e25ab994980cb1111ab83a",
+      "pdf_sha256": "48ee85df96e19b5377219621606f845570c4c3def7e25ab994980cb1111ab83a",
+      "epub_chars": 532,
+      "pdf_chars": 532,
+      "mismatch": null
+    },
+    {
+      "number": 215,
+      "heading": "Watch him that acts on Second Thoughts.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 430,
+        "body_paragraphs": [
+          431
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          54
+        ]
+      },
+      "epub_sha256": "8974d84386ab9343e786d4008a52c5d7b80650d861c7ac8060dbcf85e1ff6cfc",
+      "pdf_sha256": "8974d84386ab9343e786d4008a52c5d7b80650d861c7ac8060dbcf85e1ff6cfc",
+      "epub_chars": 832,
+      "pdf_chars": 832,
+      "mismatch": null
+    },
+    {
+      "number": 216,
+      "heading": "Be Expressive.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 432,
+        "body_paragraphs": [
+          433,
+          434
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          54
+        ]
+      },
+      "epub_sha256": "e09a1e43cfda34c2597e05193785910a7720265f39a99e4e2afef9a9380746d3",
+      "pdf_sha256": "e09a1e43cfda34c2597e05193785910a7720265f39a99e4e2afef9a9380746d3",
+      "epub_chars": 706,
+      "pdf_chars": 706,
+      "mismatch": null
+    },
+    {
+      "number": 217,
+      "heading": "Neither Love nor Hate, for ever",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 435,
+        "body_paragraphs": [
+          436
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          55
+        ]
+      },
+      "epub_sha256": "a983eb69710c4d96c422790bf570825016aedfb7db1be33ed7a54feff10d70bc",
+      "pdf_sha256": "a983eb69710c4d96c422790bf570825016aedfb7db1be33ed7a54feff10d70bc",
+      "epub_chars": 519,
+      "pdf_chars": 519,
+      "mismatch": null
+    },
+    {
+      "number": 218,
+      "heading": "Never act from Obstinacy but from Knowledge.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 437,
+        "body_paragraphs": [
+          438
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          55
+        ]
+      },
+      "epub_sha256": "4af5d80d26d51183dfef1c765c399fca6d0565fc27c1ec38478adc0b129b142b",
+      "pdf_sha256": "4af5d80d26d51183dfef1c765c399fca6d0565fc27c1ec38478adc0b129b142b",
+      "epub_chars": 990,
+      "pdf_chars": 990,
+      "mismatch": null
+    },
+    {
+      "number": 219,
+      "heading": "Do not pass for a Hypocrite,",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 439,
+        "body_paragraphs": [
+          440
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          55
+        ]
+      },
+      "epub_sha256": "17170e0d918c194bbc215d4070bb526279bc5c823b7e1c8a50c5e03249ab47a7",
+      "pdf_sha256": "17170e0d918c194bbc215d4070bb526279bc5c823b7e1c8a50c5e03249ab47a7",
+      "epub_chars": 668,
+      "pdf_chars": 668,
+      "mismatch": null
+    },
+    {
+      "number": 220,
+      "heading": "If you cannot clothe Yourself in Lionskin use Foxpelt.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 441,
+        "body_paragraphs": [
+          442
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          55
+        ]
+      },
+      "epub_sha256": "c4e979ca622083dc62253be9d900ce18b068e1eae67fbe86a35f9bce939b4093",
+      "pdf_sha256": "c4e979ca622083dc62253be9d900ce18b068e1eae67fbe86a35f9bce939b4093",
+      "epub_chars": 420,
+      "pdf_chars": 420,
+      "mismatch": null
+    },
+    {
+      "number": 221,
+      "heading": "Do not seize Occasions to embarrass Yourself or Others.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 443,
+        "body_paragraphs": [
+          444
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          55
+        ]
+      },
+      "epub_sha256": "4f5abd252a02be95ff53899e676cd6861dba069155934af00b0d3efc5825bd86",
+      "pdf_sha256": "4f5abd252a02be95ff53899e676cd6861dba069155934af00b0d3efc5825bd86",
+      "epub_chars": 607,
+      "pdf_chars": 607,
+      "mismatch": null
+    },
+    {
+      "number": 222,
+      "heading": "Reserve is proof of Prudence.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 445,
+        "body_paragraphs": [
+          446
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          55
+        ]
+      },
+      "epub_sha256": "59d841daaa61d1e114b8a50d0cc774590b936037f866fbaac3723c264577ff9d",
+      "pdf_sha256": "59d841daaa61d1e114b8a50d0cc774590b936037f866fbaac3723c264577ff9d",
+      "epub_chars": 550,
+      "pdf_chars": 550,
+      "mismatch": null
+    },
+    {
+      "number": 223,
+      "heading": "Be not Eccentric,",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 447,
+        "body_paragraphs": [
+          448
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          56
+        ]
+      },
+      "epub_sha256": "c8d0c104424c011f245d828ca0d2027216f00695112b93317562d9ef381eb550",
+      "pdf_sha256": "c8d0c104424c011f245d828ca0d2027216f00695112b93317562d9ef381eb550",
+      "epub_chars": 429,
+      "pdf_chars": 429,
+      "mismatch": null
+    },
+    {
+      "number": 224,
+      "heading": "Never take Things against the Grain,",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 449,
+        "body_paragraphs": [
+          450
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          56
+        ]
+      },
+      "epub_sha256": "dc8b4f90b87e335e3d5bd38b902f9195d5c2246c09859172da368a78cc79d310",
+      "pdf_sha256": "dc8b4f90b87e335e3d5bd38b902f9195d5c2246c09859172da368a78cc79d310",
+      "epub_chars": 742,
+      "pdf_chars": 742,
+      "mismatch": null
+    },
+    {
+      "number": 225,
+      "heading": "Know your chief Fault.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 451,
+        "body_paragraphs": [
+          452
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          56
+        ]
+      },
+      "epub_sha256": "101a685fe416eb5e12a342fc62590eb07d77a1cf0c1860ec9df1716c92a08bd0",
+      "pdf_sha256": "101a685fe416eb5e12a342fc62590eb07d77a1cf0c1860ec9df1716c92a08bd0",
+      "epub_chars": 519,
+      "pdf_chars": 519,
+      "mismatch": null
+    },
+    {
+      "number": 226,
+      "heading": "Take care to be Obliging.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 453,
+        "body_paragraphs": [
+          454
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          56
+        ]
+      },
+      "epub_sha256": "6fe774c0e47b717722df7ffb6161a80eb1f298af8cedd03dd61609e3060325b6",
+      "pdf_sha256": "6fe774c0e47b717722df7ffb6161a80eb1f298af8cedd03dd61609e3060325b6",
+      "epub_chars": 670,
+      "pdf_chars": 670,
+      "mismatch": null
+    },
+    {
+      "number": 227,
+      "heading": "Do not be the Slave of First Impressions.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 455,
+        "body_paragraphs": [
+          456
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          56
+        ]
+      },
+      "epub_sha256": "7e82e3b40de60315fa7a5c97bf7bdf39a800970988a07f9387ab5347b4513389",
+      "pdf_sha256": "7e82e3b40de60315fa7a5c97bf7bdf39a800970988a07f9387ab5347b4513389",
+      "epub_chars": 853,
+      "pdf_chars": 853,
+      "mismatch": null
+    },
+    {
+      "number": 228,
+      "heading": "Do not be a Scandal-monger.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 457,
+        "body_paragraphs": [
+          458
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          56
+        ]
+      },
+      "epub_sha256": "2dfc0e25e16d4bfb4675543501fb27979d9c4c224c0dc77b2f6ae15979da86be",
+      "pdf_sha256": "2dfc0e25e16d4bfb4675543501fb27979d9c4c224c0dc77b2f6ae15979da86be",
+      "epub_chars": 586,
+      "pdf_chars": 586,
+      "mismatch": null
+    },
+    {
+      "number": 229,
+      "heading": "Plan out your Life wisely,",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 459,
+        "body_paragraphs": [
+          460
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          57
+        ]
+      },
+      "epub_sha256": "2d52025a280e2bc1ef20d1107e1f5602e6c3e1927841db70bf5d20da94b4b640",
+      "pdf_sha256": "2d52025a280e2bc1ef20d1107e1f5602e6c3e1927841db70bf5d20da94b4b640",
+      "epub_chars": 702,
+      "pdf_chars": 702,
+      "mismatch": null
+    },
+    {
+      "number": 230,
+      "heading": "Open your Eyes betimes.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 461,
+        "body_paragraphs": [
+          462
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          57
+        ]
+      },
+      "epub_sha256": "004f1857942450e5ee20e988356e261f7b0c3c193367cabd832ecb2f6ee25da7",
+      "pdf_sha256": "004f1857942450e5ee20e988356e261f7b0c3c193367cabd832ecb2f6ee25da7",
+      "epub_chars": 740,
+      "pdf_chars": 740,
+      "mismatch": null
+    },
+    {
+      "number": 231,
+      "heading": "Never let Things be seen half-finished.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 463,
+        "body_paragraphs": [
+          464
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          57
+        ]
+      },
+      "epub_sha256": "5a51ed9a890339802a81c9b0bf7b052e632539565e3b4cafbba9fa517232cc55",
+      "pdf_sha256": "5a51ed9a890339802a81c9b0bf7b052e632539565e3b4cafbba9fa517232cc55",
+      "epub_chars": 734,
+      "pdf_chars": 734,
+      "mismatch": null
+    },
+    {
+      "number": 232,
+      "heading": "Have a Touch of the Trader.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 465,
+        "body_paragraphs": [
+          466
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          57
+        ]
+      },
+      "epub_sha256": "0a0937fc2a6f25edd4c2d79e9814e4a7c0264cf82d663efbabfc34e11a0483e0",
+      "pdf_sha256": "0a0937fc2a6f25edd4c2d79e9814e4a7c0264cf82d663efbabfc34e11a0483e0",
+      "epub_chars": 841,
+      "pdf_chars": 841,
+      "mismatch": null
+    },
+    {
+      "number": 233,
+      "heading": "Let not the proffered Morsel be distasteful;",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 467,
+        "body_paragraphs": [
+          468
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          57
+        ]
+      },
+      "epub_sha256": "b3ab8b1cee9e5292fad4a16aecdf7ba2306bc3125e1951618660baa288c74ad8",
+      "pdf_sha256": "b3ab8b1cee9e5292fad4a16aecdf7ba2306bc3125e1951618660baa288c74ad8",
+      "epub_chars": 727,
+      "pdf_chars": 727,
+      "mismatch": null
+    },
+    {
+      "number": 234,
+      "heading": "Never trust your Honour to another, unless you have his in Pledge.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 469,
+        "body_paragraphs": [
+          470
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          58
+        ]
+      },
+      "epub_sha256": "5af460386653d7ad62a98638aebf8a3092519abadca06ee49f47755e6c05e8d1",
+      "pdf_sha256": "5af460386653d7ad62a98638aebf8a3092519abadca06ee49f47755e6c05e8d1",
+      "epub_chars": 453,
+      "pdf_chars": 453,
+      "mismatch": null
+    },
+    {
+      "number": 235,
+      "heading": "Know how to Ask.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 471,
+        "body_paragraphs": [
+          472
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          58
+        ]
+      },
+      "epub_sha256": "7f3e5733072e9bc50d9a77792324e0e01f5acaa9cf26d124716026df042a205b",
+      "pdf_sha256": "7f3e5733072e9bc50d9a77792324e0e01f5acaa9cf26d124716026df042a205b",
+      "epub_chars": 750,
+      "pdf_chars": 750,
+      "mismatch": null
+    },
+    {
+      "number": 236,
+      "heading": "Make an Obligation beforehand of what would have to be a Reward afterwards.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 473,
+        "body_paragraphs": [
+          474
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          58
+        ]
+      },
+      "epub_sha256": "4617c6f45e3ad5f3b7999f7847bfcf1bbef94635b4f5f1eede0b5d5c63f06c58",
+      "pdf_sha256": "4617c6f45e3ad5f3b7999f7847bfcf1bbef94635b4f5f1eede0b5d5c63f06c58",
+      "epub_chars": 752,
+      "pdf_chars": 752,
+      "mismatch": null
+    },
+    {
+      "number": 237,
+      "heading": "Never share the Secrets of your Superiors.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 475,
+        "body_paragraphs": [
+          476
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          58
+        ]
+      },
+      "epub_sha256": "a66d35ae3079542917fa5dfdc3209df37640949abfed8dc9a2471ef5d3e1d05e",
+      "pdf_sha256": "a66d35ae3079542917fa5dfdc3209df37640949abfed8dc9a2471ef5d3e1d05e",
+      "epub_chars": 1029,
+      "pdf_chars": 1029,
+      "mismatch": null
+    },
+    {
+      "number": 238,
+      "heading": "Know what is wanting in Yourself.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 477,
+        "body_paragraphs": [
+          478
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          58
+        ]
+      },
+      "epub_sha256": "2c2b0c48ed32c536d398feddf57cd5ad0ef041840dec4fabac1911ff191d985f",
+      "pdf_sha256": "2c2b0c48ed32c536d398feddf57cd5ad0ef041840dec4fabac1911ff191d985f",
+      "epub_chars": 629,
+      "pdf_chars": 629,
+      "mismatch": null
+    },
+    {
+      "number": 239,
+      "heading": "Do not be Captious.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 479,
+        "body_paragraphs": [
+          480
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          59
+        ]
+      },
+      "epub_sha256": "215b28b69e40c534e38958601dc831592575da6ba441fa5280d0684591433f78",
+      "pdf_sha256": "215b28b69e40c534e38958601dc831592575da6ba441fa5280d0684591433f78",
+      "epub_chars": 347,
+      "pdf_chars": 347,
+      "mismatch": null
+    },
+    {
+      "number": 240,
+      "heading": "Make use of Folly.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 481,
+        "body_paragraphs": [
+          482
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          59
+        ]
+      },
+      "epub_sha256": "64137568d4d6157d02b55fa1412d8cc50392d0eef2112dd5d6926a18d97e9fb4",
+      "pdf_sha256": "64137568d4d6157d02b55fa1412d8cc50392d0eef2112dd5d6926a18d97e9fb4",
+      "epub_chars": 535,
+      "pdf_chars": 535,
+      "mismatch": null
+    },
+    {
+      "number": 241,
+      "heading": "Put up with Raillery, but do not practise it.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 483,
+        "body_paragraphs": [
+          484
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          59
+        ]
+      },
+      "epub_sha256": "ad0668d86b9365e13f851652653c57e01c373cbfac385d659b3062edf41cf150",
+      "pdf_sha256": "ad0668d86b9365e13f851652653c57e01c373cbfac385d659b3062edf41cf150",
+      "epub_chars": 550,
+      "pdf_chars": 550,
+      "mismatch": null
+    },
+    {
+      "number": 242,
+      "heading": "Push Advantages.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 485,
+        "body_paragraphs": [
+          486
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          59
+        ]
+      },
+      "epub_sha256": "e13b51665f62728ff816ffb2c740ac5018692b11bdbb4237dd1e07c28f50357d",
+      "pdf_sha256": "e13b51665f62728ff816ffb2c740ac5018692b11bdbb4237dd1e07c28f50357d",
+      "epub_chars": 839,
+      "pdf_chars": 839,
+      "mismatch": null
+    },
+    {
+      "number": 243,
+      "heading": "Do not be too much of a Dove.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 487,
+        "body_paragraphs": [
+          488
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          59
+        ]
+      },
+      "epub_sha256": "217071b3715cc93a495c9a01dc657f6245cc9c26cb7822f309ade37f52f22edb",
+      "pdf_sha256": "217071b3715cc93a495c9a01dc657f6245cc9c26cb7822f309ade37f52f22edb",
+      "epub_chars": 678,
+      "pdf_chars": 678,
+      "mismatch": null
+    },
+    {
+      "number": 244,
+      "heading": "Create a feeling of Obligation.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 489,
+        "body_paragraphs": [
+          490
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          59
+        ]
+      },
+      "epub_sha256": "359b3354c92bffa3ce53d30030d2ea66d86aee61b5f8ca39be8d538621732561",
+      "pdf_sha256": "359b3354c92bffa3ce53d30030d2ea66d86aee61b5f8ca39be8d538621732561",
+      "epub_chars": 1026,
+      "pdf_chars": 1026,
+      "mismatch": null
+    },
+    {
+      "number": 245,
+      "heading": "Original and out-of-the-way Views",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 491,
+        "body_paragraphs": [
+          492
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          60
+        ]
+      },
+      "epub_sha256": "06f234ff0dc72dbfda87917ee82b31b4ca25a01f1bcb12c677d9354c96653b06",
+      "pdf_sha256": "06f234ff0dc72dbfda87917ee82b31b4ca25a01f1bcb12c677d9354c96653b06",
+      "epub_chars": 526,
+      "pdf_chars": 526,
+      "mismatch": null
+    },
+    {
+      "number": 246,
+      "heading": "Never offer Satisfaction unless it is demanded.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 493,
+        "body_paragraphs": [
+          494
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          60
+        ]
+      },
+      "epub_sha256": "55482c8628ac447259ae04eae08ed6f99a328ff1a4b83dcf202cd392a86f4dd9",
+      "pdf_sha256": "55482c8628ac447259ae04eae08ed6f99a328ff1a4b83dcf202cd392a86f4dd9",
+      "epub_chars": 477,
+      "pdf_chars": 477,
+      "mismatch": null
+    },
+    {
+      "number": 247,
+      "heading": "Know a little more, live a little less.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 495,
+        "body_paragraphs": [
+          496
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          60
+        ]
+      },
+      "epub_sha256": "dcd84f3934581e3021216d28bf7ff101869e83c030091cc28e398842a4cd655e",
+      "pdf_sha256": "dcd84f3934581e3021216d28bf7ff101869e83c030091cc28e398842a4cd655e",
+      "epub_chars": 495,
+      "pdf_chars": 495,
+      "mismatch": null
+    },
+    {
+      "number": 248,
+      "heading": "Do not go with the last Speaker.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 497,
+        "body_paragraphs": [
+          498
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          60
+        ]
+      },
+      "epub_sha256": "b22ea6f68df8c30610381adb98c490144c11f737af49d4b185aca9d6b9123d9f",
+      "pdf_sha256": "b22ea6f68df8c30610381adb98c490144c11f737af49d4b185aca9d6b9123d9f",
+      "epub_chars": 564,
+      "pdf_chars": 564,
+      "mismatch": null
+    },
+    {
+      "number": 249,
+      "heading": "Never begin Life with what should end it.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 499,
+        "body_paragraphs": [
+          500
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          60
+        ]
+      },
+      "epub_sha256": "c19561f23155ca4bb499667ac6ac438734eb8e4a765f50d1dfd2c9ab5bcb9073",
+      "pdf_sha256": "c19561f23155ca4bb499667ac6ac438734eb8e4a765f50d1dfd2c9ab5bcb9073",
+      "epub_chars": 507,
+      "pdf_chars": 507,
+      "mismatch": null
+    },
+    {
+      "number": 250,
+      "heading": "When to change the Conversation.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 501,
+        "body_paragraphs": [
+          502
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          60
+        ]
+      },
+      "epub_sha256": "7ee0d5bceb1ba846ba2625cc50ec8b70262842dae5fb081e7b0e8c73fedd71c7",
+      "pdf_sha256": "7ee0d5bceb1ba846ba2625cc50ec8b70262842dae5fb081e7b0e8c73fedd71c7",
+      "epub_chars": 407,
+      "pdf_chars": 407,
+      "mismatch": null
+    },
+    {
+      "number": 251,
+      "heading": "Use human means as if there were no divine ones, and divine as if there were no human ones.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 503,
+        "body_paragraphs": [
+          504
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          61
+        ]
+      },
+      "epub_sha256": "e4cb44f357b82bae4a8a1820d84e8a60cb59cd04b2dd61e0ec711d1affd55310",
+      "pdf_sha256": "e4cb44f357b82bae4a8a1820d84e8a60cb59cd04b2dd61e0ec711d1affd55310",
+      "epub_chars": 129,
+      "pdf_chars": 129,
+      "mismatch": null
+    },
+    {
+      "number": 252,
+      "heading": "Neither belong entirely to Yourself nor entirely to Others.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 505,
+        "body_paragraphs": [
+          506
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          61
+        ]
+      },
+      "epub_sha256": "4db03cf60cb602a047dbad8eae07fbff8e21955d848be1b554d636f9707549a3",
+      "pdf_sha256": "4db03cf60cb602a047dbad8eae07fbff8e21955d848be1b554d636f9707549a3",
+      "epub_chars": 1012,
+      "pdf_chars": 1012,
+      "mismatch": null
+    },
+    {
+      "number": 253,
+      "heading": "Do not Explain overmuch.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 507,
+        "body_paragraphs": [
+          508
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          61
+        ]
+      },
+      "epub_sha256": "56dbe469dcdfd5e32eb1c2a65b362e313b2871276db4753408556315e19f2c08",
+      "pdf_sha256": "56dbe469dcdfd5e32eb1c2a65b362e313b2871276db4753408556315e19f2c08",
+      "epub_chars": 712,
+      "pdf_chars": 712,
+      "mismatch": null
+    },
+    {
+      "number": 254,
+      "heading": "Never despise an Evil, however small,",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 509,
+        "body_paragraphs": [
+          510
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          61
+        ]
+      },
+      "epub_sha256": "33a91bfb1e529d3ec5486d7575f7d82032403477c073c4530bcf4c3102e184b8",
+      "pdf_sha256": "33a91bfb1e529d3ec5486d7575f7d82032403477c073c4530bcf4c3102e184b8",
+      "epub_chars": 662,
+      "pdf_chars": 662,
+      "mismatch": null
+    },
+    {
+      "number": 255,
+      "heading": "Do Good a little at a time, but often.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 511,
+        "body_paragraphs": [
+          512
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          61
+        ]
+      },
+      "epub_sha256": "66f466b3e34bc16aaf3d700e8dcc32b6a45a1e955474a676e83c5094e4e23e0e",
+      "pdf_sha256": "66f466b3e34bc16aaf3d700e8dcc32b6a45a1e955474a676e83c5094e4e23e0e",
+      "epub_chars": 709,
+      "pdf_chars": 709,
+      "mismatch": null
+    },
+    {
+      "number": 256,
+      "heading": "Go armed against Discourtesy,",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 513,
+        "body_paragraphs": [
+          514
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          61
+        ]
+      },
+      "epub_sha256": "b3c35cef9850e1adff19ce2417cd8c62ff08393a6964505d3852243134e2cad1",
+      "pdf_sha256": "b3c35cef9850e1adff19ce2417cd8c62ff08393a6964505d3852243134e2cad1",
+      "epub_chars": 762,
+      "pdf_chars": 762,
+      "mismatch": null
+    },
+    {
+      "number": 257,
+      "heading": "Never let Matters come to a Rupture,",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 515,
+        "body_paragraphs": [
+          516
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          62
+        ]
+      },
+      "epub_sha256": "2b0b69076c7da22f37cb074cff05333fc87a99d9a4be0ecc847628caae76073d",
+      "pdf_sha256": "2b0b69076c7da22f37cb074cff05333fc87a99d9a4be0ecc847628caae76073d",
+      "epub_chars": 929,
+      "pdf_chars": 929,
+      "mismatch": null
+    },
+    {
+      "number": 258,
+      "heading": "Find out some one to share your Troubles.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 517,
+        "body_paragraphs": [
+          518
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          62
+        ]
+      },
+      "epub_sha256": "1c3720dd9101d985e873b31ed146f2dd865f3fa3de63e88f2c13605800bdb02f",
+      "pdf_sha256": "1c3720dd9101d985e873b31ed146f2dd865f3fa3de63e88f2c13605800bdb02f",
+      "epub_chars": 600,
+      "pdf_chars": 600,
+      "mismatch": null
+    },
+    {
+      "number": 259,
+      "heading": "Anticipate Injuries and turn them into Favours.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 519,
+        "body_paragraphs": [
+          520
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          62
+        ]
+      },
+      "epub_sha256": "02b8213239568ccd1b5c44aec44ee09179bc51e7de0fd42ca57c997f865ec5f0",
+      "pdf_sha256": "02b8213239568ccd1b5c44aec44ee09179bc51e7de0fd42ca57c997f865ec5f0",
+      "epub_chars": 462,
+      "pdf_chars": 462,
+      "mismatch": null
+    },
+    {
+      "number": 260,
+      "heading": "We belong to none and none to us, entirely.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 521,
+        "body_paragraphs": [
+          522
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          62
+        ]
+      },
+      "epub_sha256": "d3f02e0ab262f63f5d25e8458ba911064533d9a49df76dc7109ac2a4157a1e5b",
+      "pdf_sha256": "d3f02e0ab262f63f5d25e8458ba911064533d9a49df76dc7109ac2a4157a1e5b",
+      "epub_chars": 608,
+      "pdf_chars": 608,
+      "mismatch": null
+    },
+    {
+      "number": 261,
+      "heading": "Do not follow up a Folly.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 523,
+        "body_paragraphs": [
+          524
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          62
+        ]
+      },
+      "epub_sha256": "f1f56face3049df0c05663fcc9db51f7635313943e27910de0aadace89b6c38f",
+      "pdf_sha256": "f1f56face3049df0c05663fcc9db51f7635313943e27910de0aadace89b6c38f",
+      "epub_chars": 470,
+      "pdf_chars": 470,
+      "mismatch": null
+    },
+    {
+      "number": 262,
+      "heading": "Be able to Forget.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 525,
+        "body_paragraphs": [
+          526
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          63
+        ]
+      },
+      "epub_sha256": "e035ecf52032cbc03881e527e15621948ccfefd9390872646844fa7dd2a353de",
+      "pdf_sha256": "e035ecf52032cbc03881e527e15621948ccfefd9390872646844fa7dd2a353de",
+      "epub_chars": 619,
+      "pdf_chars": 619,
+      "mismatch": null
+    },
+    {
+      "number": 263,
+      "heading": "Many things of Taste one should not possess oneself.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 527,
+        "body_paragraphs": [
+          528
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          63
+        ]
+      },
+      "epub_sha256": "2a69f8b91b9730679c2c4a4e5ab2a7f0b8c58b5991b1ee69954c1ebabe794d13",
+      "pdf_sha256": "2a69f8b91b9730679c2c4a4e5ab2a7f0b8c58b5991b1ee69954c1ebabe794d13",
+      "epub_chars": 626,
+      "pdf_chars": 626,
+      "mismatch": null
+    },
+    {
+      "number": 264,
+      "heading": "Have no careless Days.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 529,
+        "body_paragraphs": [
+          530
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          63
+        ]
+      },
+      "epub_sha256": "a9b61c78a11bd007bb312236e84605d8cf0fd240b3eb65b0424860d9dfc8ff75",
+      "pdf_sha256": "a9b61c78a11bd007bb312236e84605d8cf0fd240b3eb65b0424860d9dfc8ff75",
+      "epub_chars": 592,
+      "pdf_chars": 592,
+      "mismatch": null
+    },
+    {
+      "number": 265,
+      "heading": "Set those under you difficult Task,",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 531,
+        "body_paragraphs": [
+          532
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          63
+        ]
+      },
+      "epub_sha256": "e0ff0e4fff4a105554c1521d58a85e8454daf67581fc5c2920888a66cb165a79",
+      "pdf_sha256": "e0ff0e4fff4a105554c1521d58a85e8454daf67581fc5c2920888a66cb165a79",
+      "epub_chars": 707,
+      "pdf_chars": 707,
+      "mismatch": null
+    },
+    {
+      "number": 266,
+      "heading": "Do not become Bad from sheer Goodness.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 533,
+        "body_paragraphs": [
+          534
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          63
+        ]
+      },
+      "epub_sha256": "e95eaa95d9ac6b7d5311a2b526e6353fb2b7503798db59b413a3dd4fab8c8cf8",
+      "pdf_sha256": "e95eaa95d9ac6b7d5311a2b526e6353fb2b7503798db59b413a3dd4fab8c8cf8",
+      "epub_chars": 456,
+      "pdf_chars": 456,
+      "mismatch": null
+    },
+    {
+      "number": 267,
+      "heading": "Silken Words, sugared Manners.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 535,
+        "body_paragraphs": [
+          536
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          63
+        ]
+      },
+      "epub_sha256": "c4bd88aa5a26992cb254b78269e75c237adf3b4436f30bfedbea0775ecb6ddd1",
+      "pdf_sha256": "c4bd88aa5a26992cb254b78269e75c237adf3b4436f30bfedbea0775ecb6ddd1",
+      "epub_chars": 442,
+      "pdf_chars": 442,
+      "mismatch": null
+    },
+    {
+      "number": 268,
+      "heading": "The Wise do at once what the Fool does at last.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 537,
+        "body_paragraphs": [
+          538
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          64
+        ]
+      },
+      "epub_sha256": "ccd196d5b08b39f4068c7f5db41b64beaeb4ce8b00d4e970c477d57bca23fc99",
+      "pdf_sha256": "ccd196d5b08b39f4068c7f5db41b64beaeb4ce8b00d4e970c477d57bca23fc99",
+      "epub_chars": 619,
+      "pdf_chars": 619,
+      "mismatch": null
+    },
+    {
+      "number": 269,
+      "heading": "Make use of the Novelty of your Position;",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 539,
+        "body_paragraphs": [
+          540
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          64
+        ]
+      },
+      "epub_sha256": "35ed25e6323e1cb190e962c0b76eb8b8520f118515aed57be8caf80a18ea29b1",
+      "pdf_sha256": "35ed25e6323e1cb190e962c0b76eb8b8520f118515aed57be8caf80a18ea29b1",
+      "epub_chars": 669,
+      "pdf_chars": 669,
+      "mismatch": null
+    },
+    {
+      "number": 270,
+      "heading": "Do not condemn alone that which pleases all.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 541,
+        "body_paragraphs": [
+          542
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          64
+        ]
+      },
+      "epub_sha256": "66e7926233cf64ca9cd9c0dd5d49d87ccf147fdd329d22413217ab5c32d4aaeb",
+      "pdf_sha256": "66e7926233cf64ca9cd9c0dd5d49d87ccf147fdd329d22413217ab5c32d4aaeb",
+      "epub_chars": 551,
+      "pdf_chars": 551,
+      "mismatch": null
+    },
+    {
+      "number": 271,
+      "heading": "In every Occupation if you know little stick to the safest.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 543,
+        "body_paragraphs": [
+          544
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          64
+        ]
+      },
+      "epub_sha256": "eb1ece948ede9eb3facf87034e80c6d6311cb28649ba119f1df3d5357af7e690",
+      "pdf_sha256": "eb1ece948ede9eb3facf87034e80c6d6311cb28649ba119f1df3d5357af7e690",
+      "epub_chars": 479,
+      "pdf_chars": 479,
+      "mismatch": null
+    },
+    {
+      "number": 272,
+      "heading": "Sell Things by the Tariff of Courtesy.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 545,
+        "body_paragraphs": [
+          546
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          64
+        ]
+      },
+      "epub_sha256": "447c5e9fe25f693b05082f972efe06a843c72884e78348dae23cda8cc9751895",
+      "pdf_sha256": "447c5e9fe25f693b05082f972efe06a843c72884e78348dae23cda8cc9751895",
+      "epub_chars": 582,
+      "pdf_chars": 582,
+      "mismatch": null
+    },
+    {
+      "number": 273,
+      "heading": "Comprehend their Dispositions with whom you deal,",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 547,
+        "body_paragraphs": [
+          548
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          64
+        ]
+      },
+      "epub_sha256": "dea19a0acee99e66d25629c3c5a9f3404aef51558de4c142d6405d3651435f72",
+      "pdf_sha256": "dea19a0acee99e66d25629c3c5a9f3404aef51558de4c142d6405d3651435f72",
+      "epub_chars": 880,
+      "pdf_chars": 880,
+      "mismatch": null
+    },
+    {
+      "number": 274,
+      "heading": "Be Attractive.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 549,
+        "body_paragraphs": [
+          550
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          65
+        ]
+      },
+      "epub_sha256": "add56f3cb0813e1541f706e00164a2ffd68be18f1f2aacd7a38ad724b9b60c19",
+      "pdf_sha256": "add56f3cb0813e1541f706e00164a2ffd68be18f1f2aacd7a38ad724b9b60c19",
+      "epub_chars": 447,
+      "pdf_chars": 447,
+      "mismatch": null
+    },
+    {
+      "number": 275,
+      "heading": "Join in the Game as far as Decency permits.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 551,
+        "body_paragraphs": [
+          552
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          65
+        ]
+      },
+      "epub_sha256": "f010cda3433061a53c0fa7218e8b69e03f6c5ac68ce0e84000c2d0e3cfa01394",
+      "pdf_sha256": "f010cda3433061a53c0fa7218e8b69e03f6c5ac68ce0e84000c2d0e3cfa01394",
+      "epub_chars": 727,
+      "pdf_chars": 727,
+      "mismatch": null
+    },
+    {
+      "number": 276,
+      "heading": "Know how to renew your Character,",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 553,
+        "body_paragraphs": [
+          554
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          65
+        ]
+      },
+      "epub_sha256": "429005211ac3727cef6b530fdcaadcc41dd774c61c2910fa93709ee5fd97b59e",
+      "pdf_sha256": "429005211ac3727cef6b530fdcaadcc41dd774c61c2910fa93709ee5fd97b59e",
+      "epub_chars": 689,
+      "pdf_chars": 689,
+      "mismatch": null
+    },
+    {
+      "number": 277,
+      "heading": "Display yourself.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 555,
+        "body_paragraphs": [
+          556
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          65
+        ]
+      },
+      "epub_sha256": "06d94bc3d7158d7a0d5960c4f93cea82026be68584da047cf5276630b9035a42",
+      "pdf_sha256": "06d94bc3d7158d7a0d5960c4f93cea82026be68584da047cf5276630b9035a42",
+      "epub_chars": 1567,
+      "pdf_chars": 1567,
+      "mismatch": null
+    },
+    {
+      "number": 278,
+      "heading": "Avoid Notoriety in all Things.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 557,
+        "body_paragraphs": [
+          558
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          65
+        ]
+      },
+      "epub_sha256": "e8d2df527fb589eada07118260815e85cd9a7f72d54a502275f8032101590e91",
+      "pdf_sha256": "e8d2df527fb589eada07118260815e85cd9a7f72d54a502275f8032101590e91",
+      "epub_chars": 547,
+      "pdf_chars": 547,
+      "mismatch": null
+    },
+    {
+      "number": 279,
+      "heading": "Do not contradict the Contradicter.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 559,
+        "body_paragraphs": [
+          560
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          66
+        ]
+      },
+      "epub_sha256": "d18c389d4bf90dbc165c20a9aefc157041692202460f953c9eca22bf398a24a7",
+      "pdf_sha256": "d18c389d4bf90dbc165c20a9aefc157041692202460f953c9eca22bf398a24a7",
+      "epub_chars": 418,
+      "pdf_chars": 418,
+      "mismatch": null
+    },
+    {
+      "number": 280,
+      "heading": "Be Trustworthy.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 561,
+        "body_paragraphs": [
+          562
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          66
+        ]
+      },
+      "epub_sha256": "3df9b432c0658a14be1be238c54cdf0fdb4f43dd587befd60c511eb60c434c53",
+      "pdf_sha256": "3df9b432c0658a14be1be238c54cdf0fdb4f43dd587befd60c511eb60c434c53",
+      "epub_chars": 580,
+      "pdf_chars": 580,
+      "mismatch": null
+    },
+    {
+      "number": 281,
+      "heading": "Find Favour with Men of Sense.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 563,
+        "body_paragraphs": [
+          564
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          66
+        ]
+      },
+      "epub_sha256": "eadfe2d4aec82085474ec15dac6758c94589500b6328268a79605dd7f399dd64",
+      "pdf_sha256": "eadfe2d4aec82085474ec15dac6758c94589500b6328268a79605dd7f399dd64",
+      "epub_chars": 527,
+      "pdf_chars": 527,
+      "mismatch": null
+    },
+    {
+      "number": 282,
+      "heading": "Make use of Absence to make yourself more esteemed or valued.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 565,
+        "body_paragraphs": [
+          566
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          66
+        ]
+      },
+      "epub_sha256": "587326bdd44dff0b221a98017746f5aff056548123f10886f7002741a5691fd6",
+      "pdf_sha256": "587326bdd44dff0b221a98017746f5aff056548123f10886f7002741a5691fd6",
+      "epub_chars": 662,
+      "pdf_chars": 662,
+      "mismatch": null
+    },
+    {
+      "number": 283,
+      "heading": "Have the Gift of Discovery.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 567,
+        "body_paragraphs": [
+          568
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          66
+        ]
+      },
+      "epub_sha256": "1e764212b6e3ee218e2fa520185f25512273595ebaf337e407dcf53b9364e4b9",
+      "pdf_sha256": "1e764212b6e3ee218e2fa520185f25512273595ebaf337e407dcf53b9364e4b9",
+      "epub_chars": 613,
+      "pdf_chars": 613,
+      "mismatch": null
+    },
+    {
+      "number": 284,
+      "heading": "Do not be Importunate,",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 569,
+        "body_paragraphs": [
+          570
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          66
+        ]
+      },
+      "epub_sha256": "385e4ff160daa2010637f6092bf120be5a977d0dc8062abf14a95ca7c7e26217",
+      "pdf_sha256": "385e4ff160daa2010637f6092bf120be5a977d0dc8062abf14a95ca7c7e26217",
+      "epub_chars": 490,
+      "pdf_chars": 490,
+      "mismatch": null
+    },
+    {
+      "number": 285,
+      "heading": "Never die of another’s Ill-luck.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 571,
+        "body_paragraphs": [
+          572
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          67
+        ]
+      },
+      "epub_sha256": "8e95c9af46e20aa9b941f541fc8e61de6f74e0989f70419d2e0d5e855cfb5153",
+      "pdf_sha256": "8e95c9af46e20aa9b941f541fc8e61de6f74e0989f70419d2e0d5e855cfb5153",
+      "epub_chars": 403,
+      "pdf_chars": 403,
+      "mismatch": null
+    },
+    {
+      "number": 286,
+      "heading": "Do not become responsible for all or for every one,",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 573,
+        "body_paragraphs": [
+          574
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          67
+        ]
+      },
+      "epub_sha256": "2665c6a10be9a3f5123c81577b3ebfa7dea8d9938d861158490a8803ccb7c943",
+      "pdf_sha256": "2665c6a10be9a3f5123c81577b3ebfa7dea8d9938d861158490a8803ccb7c943",
+      "epub_chars": 546,
+      "pdf_chars": 546,
+      "mismatch": null
+    },
+    {
+      "number": 287,
+      "heading": "Never act in a Passion.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 575,
+        "body_paragraphs": [
+          576
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          67
+        ]
+      },
+      "epub_sha256": "1ca852d12e869ad66c1c25189bfb0538a03a15e63b5bb26994e79a979b3d9a9d",
+      "pdf_sha256": "1ca852d12e869ad66c1c25189bfb0538a03a15e63b5bb26994e79a979b3d9a9d",
+      "epub_chars": 534,
+      "pdf_chars": 534,
+      "mismatch": null
+    },
+    {
+      "number": 288,
+      "heading": "Live for the Moment.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 577,
+        "body_paragraphs": [
+          578
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          67
+        ]
+      },
+      "epub_sha256": "ecad9c5f4f8a71e1f86823d3fc8d0868b511afc245c345431d23fc9b47a5ae4c",
+      "pdf_sha256": "ecad9c5f4f8a71e1f86823d3fc8d0868b511afc245c345431d23fc9b47a5ae4c",
+      "epub_chars": 578,
+      "pdf_chars": 578,
+      "mismatch": null
+    },
+    {
+      "number": 289,
+      "heading": "Nothing depreciates a Man more than to show he is a Man like other Men.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 579,
+        "body_paragraphs": [
+          580
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          67
+        ]
+      },
+      "epub_sha256": "966d330848cf08d84406940b5c8024fc650bbc3233b6f32400a28e81dfff1206",
+      "pdf_sha256": "966d330848cf08d84406940b5c8024fc650bbc3233b6f32400a28e81dfff1206",
+      "epub_chars": 545,
+      "pdf_chars": 545,
+      "mismatch": null
+    },
+    {
+      "number": 290,
+      "heading": "’Tis a piece of good Fortune to combine Men’s Love and Respect.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 581,
+        "body_paragraphs": [
+          582
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          67
+        ]
+      },
+      "epub_sha256": "7a509792a3a67bb84fae9bf51a80a9e873226e74f998fe504a53838efe82cf27",
+      "pdf_sha256": "7a509792a3a67bb84fae9bf51a80a9e873226e74f998fe504a53838efe82cf27",
+      "epub_chars": 443,
+      "pdf_chars": 443,
+      "mismatch": null
+    },
+    {
+      "number": 291,
+      "heading": "Know how to Test.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 583,
+        "body_paragraphs": [
+          584
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          68
+        ]
+      },
+      "epub_sha256": "abb5e3ad09f5ea75616f449a642649c28735c048f75ca177d5e97814e7bbf264",
+      "pdf_sha256": "abb5e3ad09f5ea75616f449a642649c28735c048f75ca177d5e97814e7bbf264",
+      "epub_chars": 502,
+      "pdf_chars": 502,
+      "mismatch": null
+    },
+    {
+      "number": 292,
+      "heading": "Let your personal Qualities surpass those of your Office,",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 585,
+        "body_paragraphs": [
+          586
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          68
+        ]
+      },
+      "epub_sha256": "e915fa282ae8163bc92c2c28bb6c91148cb27ee736376557b6fbdf65f11c1828",
+      "pdf_sha256": "e915fa282ae8163bc92c2c28bb6c91148cb27ee736376557b6fbdf65f11c1828",
+      "epub_chars": 519,
+      "pdf_chars": 519,
+      "mismatch": null
+    },
+    {
+      "number": 293,
+      "heading": "Maturity.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 587,
+        "body_paragraphs": [
+          588
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          68
+        ]
+      },
+      "epub_sha256": "1227868925d4a17e3150486fb400ebbe3f47510cf423fd8639738dfba275fc5f",
+      "pdf_sha256": "1227868925d4a17e3150486fb400ebbe3f47510cf423fd8639738dfba275fc5f",
+      "epub_chars": 603,
+      "pdf_chars": 603,
+      "mismatch": null
+    },
+    {
+      "number": 294,
+      "heading": "Be moderate in your Views.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 589,
+        "body_paragraphs": [
+          590
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          68
+        ]
+      },
+      "epub_sha256": "1c0f1aeae213fc65d22c712178fad157b7b63be411e076fc1b9d787496261039",
+      "pdf_sha256": "1c0f1aeae213fc65d22c712178fad157b7b63be411e076fc1b9d787496261039",
+      "epub_chars": 658,
+      "pdf_chars": 658,
+      "mismatch": null
+    },
+    {
+      "number": 295,
+      "heading": "Do not affect what you have not effected.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 591,
+        "body_paragraphs": [
+          592
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          68
+        ]
+      },
+      "epub_sha256": "40fc5d7b50267a32c1ebda9eb4cf76dae09b7af618de7277f2c0cf6382efbf0a",
+      "pdf_sha256": "40fc5d7b50267a32c1ebda9eb4cf76dae09b7af618de7277f2c0cf6382efbf0a",
+      "epub_chars": 644,
+      "pdf_chars": 644,
+      "mismatch": null
+    },
+    {
+      "number": 296,
+      "heading": "Noble Qualities.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 593,
+        "body_paragraphs": [
+          594
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          68
+        ]
+      },
+      "epub_sha256": "e96d66f4bb356bb1f9fcc804a6765e005256835da73776dccc5afc5fb06e7e48",
+      "pdf_sha256": "e96d66f4bb356bb1f9fcc804a6765e005256835da73776dccc5afc5fb06e7e48",
+      "epub_chars": 490,
+      "pdf_chars": 490,
+      "mismatch": null
+    },
+    {
+      "number": 297,
+      "heading": "Always act as if your Acts were seen.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 595,
+        "body_paragraphs": [
+          596
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          69
+        ]
+      },
+      "epub_sha256": "3b8b0854e61125aac10c2a14b76565958af45e7c564a53b412f3b7e6b9256607",
+      "pdf_sha256": "3b8b0854e61125aac10c2a14b76565958af45e7c564a53b412f3b7e6b9256607",
+      "epub_chars": 498,
+      "pdf_chars": 498,
+      "mismatch": null
+    },
+    {
+      "number": 298,
+      "heading": "Three Things go to a Prodigy.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 597,
+        "body_paragraphs": [
+          598
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          69
+        ]
+      },
+      "epub_sha256": "319e2c25ab43b298d456483fd01352d1eeba3602977031e51804fdf8fe5f9abb",
+      "pdf_sha256": "319e2c25ab43b298d456483fd01352d1eeba3602977031e51804fdf8fe5f9abb",
+      "epub_chars": 788,
+      "pdf_chars": 788,
+      "mismatch": null
+    },
+    {
+      "number": 299,
+      "heading": "Leave off Hungry.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 599,
+        "body_paragraphs": [
+          600
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          69
+        ]
+      },
+      "epub_sha256": "042d110d70d1d15300de497652a4648ab272d716119063cf6744e9ebd33ba6b9",
+      "pdf_sha256": "042d110d70d1d15300de497652a4648ab272d716119063cf6744e9ebd33ba6b9",
+      "epub_chars": 579,
+      "pdf_chars": 579,
+      "mismatch": null
+    },
+    {
+      "number": 300,
+      "heading": "In one word, be a Saint.",
+      "heading_body_match": true,
+      "epub_location": {
+        "file": "index_split_005.html",
+        "heading_paragraph": 601,
+        "body_paragraphs": [
+          602
+        ]
+      },
+      "pdf_location": {
+        "pages": [
+          69
+        ]
+      },
+      "epub_sha256": "059b798bde88e79e25843a29122a7c35bb20adefbbd0182cea042a299a838a5c",
+      "pdf_sha256": "059b798bde88e79e25843a29122a7c35bb20adefbbd0182cea042a299a838a5c",
+      "epub_chars": 765,
+      "pdf_chars": 765,
+      "mismatch": null
+    }
+  ]
+}
