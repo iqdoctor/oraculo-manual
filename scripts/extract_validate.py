@@ -49,6 +49,13 @@ def stream_comparison(pdf_stream: str, epub_stream: str) -> tuple[bool, dict | N
     }
 
 
+def validate_numbering(entries: list[dict], source: str) -> None:
+    expected = list(range(1, 301))
+    numbers = [entry["number"] for entry in entries]
+    if numbers != expected:
+        raise ValueError(f"{source} must contain exactly ordered records 1..300")
+
+
 class Paragraphs(HTMLParser):
     def __init__(self) -> None:
         super().__init__(convert_charrefs=True)
@@ -178,10 +185,8 @@ def compare(pdf_path: Path, epub_path: Path, report_path: Path) -> dict:
         raise ValueError(f"source hash mismatch: PDF={pdf_hash}, EPUB={epub_hash}")
     epub_entries = parse_epub(epub_path)
     pdf_entries, exclusions, pdf_stream = parse_pdf(pdf_path)
-    if len(epub_entries) != 300 or [x["number"] for x in epub_entries] != list(range(1, 301)):
-        raise ValueError("EPUB must contain exactly ordered records 1..300")
-    if len(pdf_entries) != 300 or [x["number"] for x in pdf_entries] != list(range(1, 301)):
-        raise ValueError("PDF must contain exactly ordered records 1..300")
+    validate_numbering(epub_entries, "EPUB")
+    validate_numbering(pdf_entries, "PDF")
     results = []
     for source, extracted in zip(epub_entries, pdf_entries):
         expected = normalize(f'{source["heading"]} {source["body"]}')
@@ -225,7 +230,6 @@ def main() -> int:
     parser.add_argument("--pdf", type=Path)
     parser.add_argument("--epub", type=Path)
     parser.add_argument("--report", type=Path, default=Path("docs/source-validation-report.json"))
-    parser.add_argument("--check", action="store_true", help="compare source records and fail on mismatch")
     args = parser.parse_args()
     with tempfile.TemporaryDirectory(prefix="oraculo-source-") as temp:
         pdf = args.pdf or Path(temp) / "source.pdf"

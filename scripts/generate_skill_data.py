@@ -11,26 +11,29 @@ from urllib.request import urlretrieve
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from scripts.extract_validate import EPUB_URL, parse_epub, sha256, EPUB_SHA256, compare
+from scripts.extract_validate import (
+    EPUB_URL, parse_epub, sha256, EPUB_SHA256, compare, validate_numbering,
+)
 SKILL = ROOT / "skills" / "oraculo-manual"
 # Short, non-quoted navigation metadata; cues are never used as source text.
 CATEGORIES = [
-    (("friend", "friendship", "companion"), "Choosing and managing friendships"),
-    (("enemy", "rival", "hostile"), "Handling rivals and opposition"),
-    (("reputation", "fame", "credit", "esteem"), "Reputation and public standing"),
-    (("knowledge", "understand", "wise", "wisdom"), "Judgment, learning, and discernment"),
-    (("speak", "speech", "word", "silence", "talk"), "Speech, silence, and communication"),
-    (("time", "occasion", "opportunity", "season"), "Timing and opportunity"),
-    (("prudence", "caution", "careful", "foresight"), "Prudence and careful action"),
-    (("will", "desire", "passion", "temper"), "Self-command and personal conduct"),
-    (("fortune", "luck", "success", "prosper"), "Fortune, success, and adversity"),
-    (("appear", "seem", "show", "image"), "Appearance and public perception"),
-    (("office", "court", "king", "prince", "authority"), "Power, office, and courtly life"),
-    (("work", "act", "action", "effort"), "Effective action and execution"),
+    (("friend", "friendship", "companion", "company", "famili", "intercourse", "social", "goodwill", "sympathy", "another", "others", "people", "human", "obliging", "attractive", "genial", "sociable"), "Social relations and community"),
+    (("enemy", "rival", "hostile", "oppos", "opponent", "contradict", "war", "victor", "conflict", "advers", "injur", "contempt", "raillery"), "Handling conflict and opposition"),
+    (("work", "act", "action", "effort", "application", "ability", "task", "undertak", "utilis", "utiliz", "use", "create", "make", "finish", "instrument", "resources", "resource", "mode", "method", "path", "way", "intensity", "extent", "perform", "handle", "join in", "play", "skill", "cultivate", "practice", "practise", "manage", "deal"), "Effective action and execution"),
+    (("reputation", "fame", "credit", "esteem", "dignity", "scandal", "dislik", "notoriety", "censorious", "bore", "complain", "seen doing", "black list", "praise", "parade", "respect"), "Reputation and public standing"),
+    (("knowledge", "intellect", "intelligence", "understand", "wise", "wisdom", "judg", "observation", "think", "teach", "learn", "know", "discern", "information", "hint", "sagacity", "reason", "mind", "comprehend", "discover", "test", "intention", "view", "ideal", "imagination", "believe", "appreciate", "taste", "see", "eyes", "recognise", "recognize", "recognition"), "Judgment, learning, and discernment"),
+    (("speak", "speech", "word", "silence", "talk", "conversation", "express", "explain", "ask", "listen", "truth", "secret", "sarcasm", "jest", "joke", "paradox", "say", "tell", "censorious", "scandal-monger"), "Speech, silence, and communication"),
+    (("time", "occasion", "opportunity", "season", "wait", "moment", "age", "begin", "end", "ripe", "early", "betimes", "hurry", "renew", "withdraw", "finish", "entering", "enter", "long life", "day", "first", "final", "beforehand", "meanwhile"), "Timing and opportunity"),
+    (("prudence", "caution", "careful", "foresight", "avoid", "beware", "prevent", "control", "refuse", "never", "moderate", "reserve", "guard", "safe", "risk", "mistake", "fault", "folly", "discretion", "worry", "anticipate", "care", "watch", "trust", "lightly", "naught", "not always", "not be", "do not", "don't", "neither", "rather", "unless"), "Prudence and careful action"),
+    (("will", "desire", "passion", "temper", "self", "heart", "feeling", "impulse", "resolute", "vacillat", "patience", "calm", "composure", "reticence", "reticent", "firmly", "obstinacy", "eccentric", "modest", "affect", "character", "disposition", "attitude", "spirit"), "Self-command and personal conduct"),
+    (("fortune", "luck", "success", "prosper", "lucky", "unlucky", "excel", "excellent", "greatness", "merit", "star", "advantage", "favour", "favor", "benefit", "fortunate", "highest point", "acme", "excellence"), "Fortune, success, and adversity"),
+    (("appear", "seem", "show", "image", "expectation", "seen", "display", "visible", "elegance", "presence", "impression", "brilliance", "fine and noble", "grace", "behaviour", "behavior", "manner", "style", "dress", "bearer"), "Appearance and public perception"),
+    (("office", "court", "king", "prince", "authority", "superior", "command", "leader", "position", "influence", "master", "minister", "callings", "calling", "employment", "occupations", "under you", "post yourself", "responsible", "responsibility", "ruling", "power", "trader", "price"), "Power, office, and courtly life"),
+    (("character", "nature", "rectitude", "fault", "spotless", "goodness", "noble", "decency", "virtue", "moral", "honour", "honor", "generosity", "courteous", "courtesy", "folly", "fools", "fool", "kind", "obligation", "disposition", "blunder", "error", "nobility", "qualities", "quality", "exaggerate"), "Character, conduct, and values"),
 ]
 
 def cue(entry: dict) -> str:
-    text = (entry["heading"] + " " + entry["body"][:500]).lower()
+    text = entry["heading"].lower()
     for terms, label in CATEGORIES:
         if any(re.search(rf"\b{re.escape(term)}\w*\b", text) for term in terms):
             return label
@@ -46,8 +49,7 @@ def generate(epub: Path, pdf: Path | None = None) -> None:
         if report["matches"] != 300 or not report["normalized_streams_equal"]:
             raise ValueError("PDF/EPUB comparator did not pass all 300 records")
     entries = parse_epub(epub)
-    if len(entries) != 300 or [x["number"] for x in entries] != list(range(1, 301)):
-        raise ValueError("EPUB must contain ordered maxims 1..300")
+    validate_numbering(entries, "EPUB")
     records, index = [], ["# Maxim index", "", "Context cues are brief navigation metadata, not quotations or substitutes for the source text.", ""]
     for e in entries:
         title = e["heading"]

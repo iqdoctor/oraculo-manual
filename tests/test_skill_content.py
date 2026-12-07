@@ -11,7 +11,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from scripts.extract_validate import EPUB_SHA256, EPUB_URL, parse_epub, sha256
-from scripts.generate_skill_data import generate
+from scripts.generate_skill_data import cue, generate
 
 ROOT = Path(__file__).resolve().parents[1]
 SKILL = ROOT / "skills" / "oraculo-manual"
@@ -53,6 +53,17 @@ def test_index_coverage_titles_cues_and_no_bodies() -> None:
         assert not re.search(r'[\u0400-\u04ff]', line)
         assert line not in full_bodies
     assert numbers == list(range(1, 301)) and len(set(numbers)) == 300
+    fallback = "Practical judgment in everyday affairs"
+    assert sum(line.endswith(fallback) for line in lines) <= 30
+    assert "Judgment, learning, and discernment" in lines[1]
+    assert "Effective action and execution" in lines[12]
+    assert "Effective action and execution" in lines[16]
+
+
+def test_cues_use_headings_not_incidental_body_mentions() -> None:
+    assert cue({"heading": "Character and Intellect", "body": "a circle of friends"}) == "Judgment, learning, and discernment"
+    assert cue({"heading": "Act sometimes on Second Thoughts", "body": "let a purpose appear"}) == "Effective action and execution"
+    assert cue({"heading": "Vary the Mode of Action", "body": "especially if there be a rival"}) == "Effective action and execution"
 
 
 def test_rg_number_and_exact_title_return_two_line_record() -> None:
@@ -78,5 +89,42 @@ def test_generator_refuses_to_write_without_pdf_comparison(source_epub: Path) ->
     before = {path.name: path.read_bytes() for path in SKILL.iterdir() if path.is_file()}
     with pytest.raises(ValueError, match="PDF input is required"):
         generate(source_epub)
+    after = {path.name: path.read_bytes() for path in SKILL.iterdir() if path.is_file()}
+    assert after == before
+
+
+def test_generator_refuses_hash_mismatch_without_writing(tmp_path: Path) -> None:
+    epub = tmp_path / "wrong.epub"
+    epub.write_bytes(b"not the pinned EPUB")
+    before = {path.name: path.read_bytes() for path in SKILL.iterdir() if path.is_file()}
+    with pytest.raises(ValueError, match="Pinned EPUB SHA-256 mismatch"):
+        generate(epub, tmp_path / "source.pdf")
+    after = {path.name: path.read_bytes() for path in SKILL.iterdir() if path.is_file()}
+    assert after == before
+
+
+def test_generator_refuses_pdf_hash_mismatch_without_writing(
+    tmp_path: Path, source_epub: Path,
+) -> None:
+    pdf = tmp_path / "wrong.pdf"
+    pdf.write_bytes(b"not the pinned PDF")
+    before = {path.name: path.read_bytes() for path in SKILL.iterdir() if path.is_file()}
+    with pytest.raises(ValueError, match="source hash mismatch"):
+        generate(source_epub, pdf)
+    after = {path.name: path.read_bytes() for path in SKILL.iterdir() if path.is_file()}
+    assert after == before
+
+
+def test_generator_refuses_comparator_mismatch_without_writing(
+    tmp_path: Path, source_epub: Path, monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    import scripts.generate_skill_data as generator
+
+    monkeypatch.setattr(generator, "compare", lambda *args: {
+        "matches": 299, "normalized_streams_equal": False,
+    })
+    before = {path.name: path.read_bytes() for path in SKILL.iterdir() if path.is_file()}
+    with pytest.raises(ValueError, match="PDF/EPUB comparator did not pass all 300 records"):
+        generate(source_epub, tmp_path / "source.pdf")
     after = {path.name: path.read_bytes() for path in SKILL.iterdir() if path.is_file()}
     assert after == before

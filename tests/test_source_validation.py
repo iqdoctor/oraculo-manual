@@ -3,8 +3,10 @@ from __future__ import annotations
 import json
 import os
 from pathlib import Path
+import re
 import sys
 from urllib.request import urlretrieve
+from zipfile import ZipFile
 
 from pypdf import PdfReader
 import pytest
@@ -12,9 +14,12 @@ import pytest
 # pytest's console entry point need not place the repository root on sys.path.
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from scripts.extract_validate import (
-    EPUB_URL, PDF_URL, compare, normalize, stream_comparison,
+    EPUB_SHA256, EPUB_URL, PDF_SHA256, PDF_URL, compare, normalize,
+    parse_epub, stream_comparison, validate_numbering,
 )
 from scripts.sanitize_pdf import sanitize
+
+ROOT = Path(__file__).resolve().parents[1]
 
 
 @pytest.fixture(scope="session")
@@ -71,6 +76,94 @@ def test_stream_comparison_detects_content_and_length_differences() -> None:
     }
 
 
+def test_embedded_epub_fixture_parses_heading_and_body(tmp_path: Path) -> None:
+    fixture = tmp_path / "fixture.epub"
+    with ZipFile(fixture, "w") as epub:
+        epub.writestr("index_split_005.html", "<p>1. A fixture heading</p><p>A fixture body.</p>")
+    assert parse_epub(fixture) == [{
+        "number": 1,
+        "heading": "A fixture heading",
+        "body": "A fixture body.",
+        "location": {
+            "file": "index_split_005.html",
+            "heading_paragraph": 1,
+            "body_paragraphs": [2],
+        },
+    }]
+
+
+@pytest.fixture
+def comparator_fixture(tmp_path: Path, monkeypatch: pytest.MonkeyPatch):
+    pdf, epub = tmp_path / "fixture.pdf", tmp_path / "fixture.epub"
+    pdf.write_bytes(b"embedded pdf fixture")
+    epub.write_bytes(b"embedded epub fixture")
+    epub_entries = [
+        {"number": number, "heading": f"Heading {number}", "body": f"Body {number}", "location": {}}
+        for number in range(1, 301)
+    ]
+    pdf_entries = [
+        {"number": entry["number"], "raw_record": f'{entry["heading"]} {entry["body"]}', "location": {}}
+        for entry in epub_entries
+    ]
+    epub_stream = normalize(" ".join(
+        f'{entry["number"]}. {entry["heading"]} {entry["body"]}' for entry in epub_entries
+    ))
+    state = {"epub_entries": epub_entries, "pdf_entries": pdf_entries, "epub_stream": epub_stream}
+    monkeypatch.setattr("scripts.extract_validate.sha256", lambda path: PDF_SHA256 if path == pdf else EPUB_SHA256)
+    monkeypatch.setattr("scripts.extract_validate.parse_epub", lambda path: state["epub_entries"])
+    monkeypatch.setattr("scripts.extract_validate.parse_pdf", lambda path: (state["pdf_entries"], [], state["pdf_stream"]))
+    state["pdf_stream"] = epub_stream
+    return pdf, epub, state
+
+
+@pytest.mark.parametrize("mutation", ["missing", "duplicate", "reordered", "truncated", "out_of_range"])
+def test_comparator_rejects_invalid_record_sequences(
+    tmp_path: Path, comparator_fixture, mutation: str,
+) -> None:
+    _, epub, state = comparator_fixture
+    entries = [dict(entry) for entry in state["epub_entries"]]
+    if mutation == "missing":
+        entries.pop(150)
+    elif mutation == "duplicate":
+        entries[150]["number"] = entries[149]["number"]
+    elif mutation == "reordered":
+        entries[149], entries[150] = entries[150], entries[149]
+    elif mutation == "truncated":
+        entries.pop()
+    else:
+        entries[-1]["number"] = 301
+    state["epub_entries"] = entries
+    with pytest.raises(ValueError, match="EPUB must contain exactly ordered records 1..300"):
+        compare(comparator_fixture[0], epub, tmp_path / "report.json")
+
+
+@pytest.mark.parametrize("punctuation", ["period", "comma"])
+def test_comparator_detects_punctuation_and_truncated_record_changes(
+    tmp_path: Path, comparator_fixture, punctuation: str,
+) -> None:
+    pdf, epub, state = comparator_fixture
+    if punctuation == "period":
+        state["pdf_entries"][0]["raw_record"] += "."
+        state["pdf_stream"] += "."
+    else:
+        state["pdf_entries"][0]["raw_record"] = "Heading 1"
+        state["pdf_stream"] = state["pdf_stream"].replace("Heading 1 Body 1", "Heading 1", 1)
+    report = compare(pdf, epub, tmp_path / "report.json")
+    assert report["matches"] == 299
+    assert report["normalized_streams_equal"] is False
+
+
+@pytest.mark.parametrize("numbers", [
+    list(range(1, 300)),
+    [1, 1, *range(3, 301)],
+    [*range(1, 150), 151, 150, *range(152, 301)],
+    [*range(1, 300), 301],
+])
+def test_validate_numbering_rejects_noncanonical_sequences(numbers: list[int]) -> None:
+    with pytest.raises(ValueError, match="exactly ordered records 1..300"):
+        validate_numbering([{"number": number} for number in numbers], "fixture")
+
+
 def test_sanitized_pdf_preserves_retained_pages_and_removes_globalgrey(
     tmp_path: Path, source_files: tuple[Path, Path],
 ) -> None:
@@ -82,9 +175,18 @@ def test_sanitized_pdf_preserves_retained_pages_and_removes_globalgrey(
     expected_pages = [i for i in range(len(original.pages)) if i not in (0, 2)]
     for new_page, old_index in zip(clean.pages, expected_pages):
         assert normalize(new_page.extract_text() or "") == normalize(original.pages[old_index].extract_text() or "")
+        assert not re.search(r"global\s*grey|globalgreyebooks", new_page.extract_text() or "", re.IGNORECASE)
     metadata = clean.metadata or {}
     assert "global grey" not in str(metadata).lower()
     for page in clean.pages:
+        assert not re.search(r"global\s*grey|globalgreyebooks", page.extract_text() or "", re.IGNORECASE)
         for annot_ref in page.get("/Annots", []):
             action = annot_ref.get_object().get("/A")
             assert not (action and "globalgreyebooks.com" in str(action.get("/URI", "")).lower())
+
+
+def test_distributed_sanitized_pdf_has_no_visible_globalgrey_text() -> None:
+    derivative = PdfReader(ROOT / "docs" / "art-of-worldly-wisdom-joseph-jacobs-1892.pdf")
+    assert len(derivative.pages) == 67
+    for page in derivative.pages:
+        assert not re.search(r"global\s*grey|globalgreyebooks", page.extract_text() or "", re.IGNORECASE)

@@ -27,14 +27,26 @@ unmodified upstream file. It was generated from the pinned Global Grey PDF with
 URI annotations from retained pages, and clearing document/XMP metadata. All
 other source pages are retained in order.
 
+The sanitized derivative is checked page-by-page for visible extracted text
+containing `Global Grey` or `globalgreyebooks`; the sanitizer regression test
+also verifies all retained pages' text against the source. A manual rendered
+inspection of the first retained title page found only the book title and
+author. Its raster image is the only embedded image on that page.
+
 Reproduce source validation with Python 3.13, pdfplumber 0.11.11,
 pdfminer.six 20260107, and pypdf 7.3.0:
 
 ```sh
 uv tool run --isolated --python 3.13 \
   --with 'pdfplumber==0.11.11' --with 'pdfminer.six==20260107' \
-  --with 'pypdf==7.3.0' python scripts/extract_validate.py --check
+  --with 'pypdf==7.3.0' python scripts/extract_validate.py \
+  --report /tmp/oraculo-source-validation-report.json
 ```
+
+The validator always compares the pinned sources and writes its JSON report.
+The default report path is `docs/source-validation-report.json`; provide
+`--report /tmp/...` to run in a read-only checkout without changing tracked
+files. `--check` is not a separate read-only mode.
 
 Run the focused checks with either pytest entry point:
 
@@ -55,5 +67,12 @@ pairs and complete normalized-stream equality; equal entry pairs alone do not
 allow a stream mismatch to pass.
 
 To provide already-downloaded files, pass `--pdf PATH --epub PATH`; hashes are
-still verified before parsing. The JSON report defaults to
-`docs/source-validation-report.json`.
+still verified before parsing. For example, with downloaded inputs:
+
+```sh
+uv tool run --isolated --python 3.13 \
+  --with 'pdfplumber==0.11.11' --with 'pdfminer.six==20260107' \
+  --with 'pypdf==7.3.0' python scripts/extract_validate.py \
+  --pdf /path/to/source.pdf --epub /path/to/source.epub \
+  --report /tmp/oraculo-source-validation-report.json
+```
