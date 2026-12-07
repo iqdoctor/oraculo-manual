@@ -11,7 +11,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from scripts.extract_validate import EPUB_SHA256, EPUB_URL, parse_epub, sha256
-from scripts.generate_skill_data import cue, generate
+from scripts.generate_skill_data import ALLOWED_CUES, CONTEXT_CUES, cue, generate, validate_context_cues
 
 ROOT = Path(__file__).resolve().parents[1]
 SKILL = ROOT / "skills" / "oraculo-manual"
@@ -53,17 +53,21 @@ def test_index_coverage_titles_cues_and_no_bodies() -> None:
         assert not re.search(r'[\u0400-\u04ff]', line)
         assert line not in full_bodies
     assert numbers == list(range(1, 301)) and len(set(numbers)) == 300
-    fallback = "Practical judgment in everyday affairs"
-    assert sum(line.endswith(fallback) for line in lines) <= 30
+    assert set(CONTEXT_CUES) == {str(number) for number in range(1, 301)}
+    assert set(CONTEXT_CUES.values()) <= ALLOWED_CUES
     assert "Judgment, learning, and discernment" in lines[1]
     assert "Effective action and execution" in lines[12]
     assert "Effective action and execution" in lines[16]
+    assert CONTEXT_CUES["46"] == "Self-command and personal conduct"
+    assert CONTEXT_CUES["300"] == "Character, conduct, and values"
+    assert CONTEXT_CUES["2"] == "Judgment, learning, and discernment"
+    assert CONTEXT_CUES["13"] == CONTEXT_CUES["17"] == "Effective action and execution"
 
 
-def test_cues_use_headings_not_incidental_body_mentions() -> None:
-    assert cue({"heading": "Character and Intellect", "body": "a circle of friends"}) == "Judgment, learning, and discernment"
-    assert cue({"heading": "Act sometimes on Second Thoughts", "body": "let a purpose appear"}) == "Effective action and execution"
-    assert cue({"heading": "Vary the Mode of Action", "body": "especially if there be a rival"}) == "Effective action and execution"
+def test_cues_are_explicit_numbered_assignments() -> None:
+    assert cue({"number": 46, "heading": "Master your Antipathies", "body": ""}) == "Self-command and personal conduct"
+    with pytest.raises(KeyError):
+        cue({"heading": "No number", "body": ""})
 
 
 def test_rg_number_and_exact_title_return_two_line_record() -> None:

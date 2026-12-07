@@ -6,6 +6,7 @@ import argparse
 import re
 import tempfile
 import sys
+import json
 from pathlib import Path
 from urllib.request import urlretrieve
 
@@ -15,31 +16,29 @@ from scripts.extract_validate import (
     EPUB_URL, parse_epub, sha256, EPUB_SHA256, compare, validate_numbering,
 )
 SKILL = ROOT / "skills" / "oraculo-manual"
-# Short, non-quoted navigation metadata; cues are never used as source text.
-CATEGORIES = [
-    (("friend", "friendship", "companion", "company", "famili", "intercourse", "social", "goodwill", "sympathy", "another", "others", "people", "human", "obliging", "attractive", "genial", "sociable"), "Social relations and community"),
-    (("enemy", "rival", "hostile", "oppos", "opponent", "contradict", "war", "victor", "conflict", "advers", "injur", "contempt", "raillery"), "Handling conflict and opposition"),
-    (("work", "act", "action", "effort", "application", "ability", "task", "undertak", "utilis", "utiliz", "use", "create", "make", "finish", "instrument", "resources", "resource", "mode", "method", "path", "way", "intensity", "extent", "perform", "handle", "join in", "play", "skill", "cultivate", "practice", "practise", "manage", "deal"), "Effective action and execution"),
-    (("reputation", "fame", "credit", "esteem", "dignity", "scandal", "dislik", "notoriety", "censorious", "bore", "complain", "seen doing", "black list", "praise", "parade", "respect"), "Reputation and public standing"),
-    (("knowledge", "intellect", "intelligence", "understand", "wise", "wisdom", "judg", "observation", "think", "teach", "learn", "know", "discern", "information", "hint", "sagacity", "reason", "mind", "comprehend", "discover", "test", "intention", "view", "ideal", "imagination", "believe", "appreciate", "taste", "see", "eyes", "recognise", "recognize", "recognition"), "Judgment, learning, and discernment"),
-    (("speak", "speech", "word", "silence", "talk", "conversation", "express", "explain", "ask", "listen", "truth", "secret", "sarcasm", "jest", "joke", "paradox", "say", "tell", "censorious", "scandal-monger"), "Speech, silence, and communication"),
-    (("time", "occasion", "opportunity", "season", "wait", "moment", "age", "begin", "end", "ripe", "early", "betimes", "hurry", "renew", "withdraw", "finish", "entering", "enter", "long life", "day", "first", "final", "beforehand", "meanwhile"), "Timing and opportunity"),
-    (("prudence", "caution", "careful", "foresight", "avoid", "beware", "prevent", "control", "refuse", "never", "moderate", "reserve", "guard", "safe", "risk", "mistake", "fault", "folly", "discretion", "worry", "anticipate", "care", "watch", "trust", "lightly", "naught", "not always", "not be", "do not", "don't", "neither", "rather", "unless"), "Prudence and careful action"),
-    (("will", "desire", "passion", "temper", "self", "heart", "feeling", "impulse", "resolute", "vacillat", "patience", "calm", "composure", "reticence", "reticent", "firmly", "obstinacy", "eccentric", "modest", "affect", "character", "disposition", "attitude", "spirit"), "Self-command and personal conduct"),
-    (("fortune", "luck", "success", "prosper", "lucky", "unlucky", "excel", "excellent", "greatness", "merit", "star", "advantage", "favour", "favor", "benefit", "fortunate", "highest point", "acme", "excellence"), "Fortune, success, and adversity"),
-    (("appear", "seem", "show", "image", "expectation", "seen", "display", "visible", "elegance", "presence", "impression", "brilliance", "fine and noble", "grace", "behaviour", "behavior", "manner", "style", "dress", "bearer"), "Appearance and public perception"),
-    (("office", "court", "king", "prince", "authority", "superior", "command", "leader", "position", "influence", "master", "minister", "callings", "calling", "employment", "occupations", "under you", "post yourself", "responsible", "responsibility", "ruling", "power", "trader", "price"), "Power, office, and courtly life"),
-    (("character", "nature", "rectitude", "fault", "spotless", "goodness", "noble", "decency", "virtue", "moral", "honour", "honor", "generosity", "courteous", "courtesy", "folly", "fools", "fool", "kind", "obligation", "disposition", "blunder", "error", "nobility", "qualities", "quality", "exaggerate"), "Character, conduct, and values"),
-]
+# Curated, non-quoted navigation metadata; independent of source wording.
+CONTEXT_CUES = json.loads((ROOT / "scripts" / "context-cues.json").read_text(encoding="utf-8"))
+ALLOWED_CUES = {
+    "Social relations and community", "Handling conflict and opposition",
+    "Effective action and execution", "Reputation and public standing",
+    "Judgment, learning, and discernment", "Speech, silence, and communication",
+    "Timing and opportunity", "Prudence and careful action",
+    "Self-command and personal conduct", "Fortune, success, and adversity",
+    "Appearance and public perception", "Power, office, and courtly life",
+    "Character, conduct, and values", "Practical judgment in everyday affairs",
+}
+
+def validate_context_cues() -> None:
+    if set(CONTEXT_CUES) != {str(number) for number in range(1, 301)}:
+        raise ValueError("Context cue map must cover exactly maxim numbers 1..300")
+    if not set(CONTEXT_CUES.values()) <= ALLOWED_CUES:
+        raise ValueError("Context cue map contains an unsupported label")
 
 def cue(entry: dict) -> str:
-    text = entry["heading"].lower()
-    for terms, label in CATEGORIES:
-        if any(re.search(rf"\b{re.escape(term)}\w*\b", text) for term in terms):
-            return label
-    return "Practical judgment in everyday affairs"
+    return CONTEXT_CUES[str(entry["number"])]
 
 def generate(epub: Path, pdf: Path | None = None) -> None:
+    validate_context_cues()
     if pdf is None:
         raise ValueError("PDF input is required: validate PDF/EPUB equality before generation")
     if sha256(epub) != EPUB_SHA256:

@@ -15,7 +15,7 @@ import pytest
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from scripts.extract_validate import (
     EPUB_SHA256, EPUB_URL, PDF_SHA256, PDF_URL, compare, normalize,
-    parse_epub, stream_comparison, validate_numbering,
+    parse_epub, parse_pdf, stream_comparison, validate_numbering,
 )
 from scripts.sanitize_pdf import sanitize
 
@@ -90,6 +90,33 @@ def test_embedded_epub_fixture_parses_heading_and_body(tmp_path: Path) -> None:
             "body_paragraphs": [2],
         },
     }]
+
+
+def test_offline_pdf_parser_repairs_wrap_and_excludes_layout(monkeypatch: pytest.MonkeyPatch, tmp_path: Path) -> None:
+    import scripts.extract_validate as validator
+    class Page:
+        def __init__(self, value: str): self.value = value
+        def extract_text(self): return self.value
+    class PDF:
+        pages = [Page(""), *[Page("") for _ in range(22)], Page(""), Page("The Maxims\n1. A fixture head-\ning continues.\n15F\n16 Charles V.\n16\nTHE END")]
+        def __enter__(self): return self
+        def __exit__(self, *args): pass
+    monkeypatch.setattr(validator.pdfplumber, "open", lambda path: PDF())
+    entries, exclusions, stream = parse_pdf(tmp_path / "dummy.pdf")
+    assert entries == [{"number": 1, "raw_record": "A fixture head-ing continues.", "location": {"pages": [25]}}]
+    assert "15F" not in stream and "16 Charles V." not in stream and not stream.endswith("16")
+    assert {item["text"] for item in exclusions} == {"15F", "16 Charles V.", "16"}
+
+
+def test_offline_epub_fixture_keeps_source_boundaries_and_multipart_216(tmp_path: Path) -> None:
+    fixture = tmp_path / "multipart.epub"
+    with ZipFile(fixture, "w") as epub:
+        epub.writestr("index_split_005.html", "<p>216. Fixture</p><p>First tiny paragraph.</p><p>Second tiny paragraph.</p><p>217. Next heading</p><p>Next body.</p>")
+    parsed = parse_epub(fixture)
+    assert parsed[0]["body"] == "First tiny paragraph. Second tiny paragraph."
+    assert parsed[0]["location"]["heading_paragraph"] == 1
+    assert parsed[0]["location"]["body_paragraphs"] == [2, 3]
+    assert parsed[1]["heading"] == "Next heading" and parsed[1]["body"] == "Next body."
 
 
 @pytest.fixture
@@ -188,5 +215,14 @@ def test_sanitized_pdf_preserves_retained_pages_and_removes_globalgrey(
 def test_distributed_sanitized_pdf_has_no_visible_globalgrey_text() -> None:
     derivative = PdfReader(ROOT / "docs" / "art-of-worldly-wisdom-joseph-jacobs-1892.pdf")
     assert len(derivative.pages) == 67
+    assert not re.search(r"global\s*grey|globalgreyebooks", str(derivative.metadata or ""), re.IGNORECASE)
     for page in derivative.pages:
-        assert not re.search(r"global\s*grey|globalgreyebooks", page.extract_text() or "", re.IGNORECASE)
+        visible = page.extract_text() or ""
+        assert not re.search(r"global\s*grey|globalgreyebooks", visible, re.IGNORECASE)
+        for annot_ref in page.get("/Annots", []):
+            action = annot_ref.get_object().get("/A")
+            assert not (action and "globalgreyebooks.com" in str(action.get("/URI", "")).lower())
+    first_page = derivative.pages[0]
+    assert len(first_page.images) == 1  # retained title-page raster condition
+    assert sum(len(page.images) for page in derivative.pages) == 1
+    assert all(not page.images for page in derivative.pages[1:])
