@@ -63,6 +63,8 @@ def test_index_coverage_titles_cues_and_no_bodies() -> None:
     assert CONTEXT_CUES["300"] == "Character, conduct, and values"
     assert CONTEXT_CUES["2"] == "Judgment, learning, and discernment"
     assert CONTEXT_CUES["13"] == CONTEXT_CUES["17"] == "Effective action and execution"
+    assert CONTEXT_CUES["50"] == "Self-command and personal conduct"
+    assert CONTEXT_CUES["133"] == "Social relations and community"
     assert CONTEXT_CUES["85"] == "Appearance and public perception"
     assert CONTEXT_CUES["90"] == "Character, conduct, and values"
     assert CONTEXT_CUES["232"] == "Practical judgment in everyday affairs"

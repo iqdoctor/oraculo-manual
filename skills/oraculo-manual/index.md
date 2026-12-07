@@ -6,7 +6,7 @@ Context cues are brief navigation metadata, not quotations or substitutes for th
 2. **Character and Intellect:** — Judgment, learning, and discernment
 3. **Keep Matters for a Time in Suspense.** — Timing and opportunity
 4. **Knowledge and Courage** — Judgment, learning, and discernment
-5. **Create a Feeling of Dependence.** — Social relations and community
+5. **Create a Feeling of Dependence.** — Power, office, and courtly life
 6. **A Man at his Highest Point.** — Fortune, success, and adversity
 7. **Avoid Victories over Superiors.** — Handling conflict and opposition
 8. **To be without Passions.** — Self-command and personal conduct
@@ -15,8 +15,8 @@ Context cues are brief navigation metadata, not quotations or substitutes for th
 11. **Cultivate those who can teach you.** — Judgment, learning, and discernment
 12. **Nature and Art:** — Character, conduct, and values
 13. **Act sometimes on Second Thoughts, sometimes on First Impulse.** — Effective action and execution
-14. **The Thing Itself and the Way it is done.** — Effective action and execution
-15. **Keep Ministering Spirits.** — Social relations and community
+14. **The Thing Itself and the Way it is done.** — Appearance and public perception
+15. **Keep Ministering Spirits.** — Judgment, learning, and discernment
 16. **Knowledge and Good Intentions** — Judgment, learning, and discernment
 17. **Vary the Mode of Action;** — Effective action and execution
 18. **Application and Ability.** — Effective action and execution
@@ -51,7 +51,7 @@ Context cues are brief navigation metadata, not quotations or substitutes for th
 47. **Avoid “Affairs of Honour”** — Prudence and careful action
 48. **Be Thorough.** — Practical judgment in everyday affairs
 49. **Observation and Judgment.** — Judgment, learning, and discernment
-50. **Never lose Self-respect,** — Reputation and public standing
+50. **Never lose Self-respect,** — Self-command and personal conduct
 51. **Know how to Choose well.** — Judgment, learning, and discernment
 52. **Never be put out.** — Prudence and careful action
 53. **Diligent and Intelligent.** — Practical judgment in everyday affairs
@@ -68,10 +68,10 @@ Context cues are brief navigation metadata, not quotations or substitutes for th
 64. **Avoid Worry.** — Prudence and careful action
 65. **Elevated Taste.** — Judgment, learning, and discernment
 66. **See that Things end well.** — Effective action and execution
-67. **Prefer Callings “en Evidence.”** — Power, office, and courtly life
+67. **Prefer Callings “en Evidence.”** — Reputation and public standing
 68. **It is better to help with Intelligence than with Memory.** — Judgment, learning, and discernment
 69. **Do not give way to every common Impulse.** — Self-command and personal conduct
-70. **Know how to Refuse.** — Judgment, learning, and discernment
+70. **Know how to Refuse.** — Speech, silence, and communication
 71. **Do not Vacillate.** — Prudence and careful action
 72. **Be Resolute.** — Self-command and personal conduct
 73. **Utilise Slips.** — Effective action and execution
@@ -134,7 +134,7 @@ Context cues are brief navigation metadata, not quotations or substitutes for th
 130. **Do and be seen Doing.** — Reputation and public standing
 131. **Nobility of Feeling.** — Character, conduct, and values
 132. **Revise your Judgments.** — Judgment, learning, and discernment
-133. **Better Mad with the rest of the World than Wise alone.** — Judgment, learning, and discernment
+133. **Better Mad with the rest of the World than Wise alone.** — Social relations and community
 134. **Double your Resources.** — Effective action and execution
 135. **Do not nourish the Spirit of Contradiction.** — Handling conflict and opposition
 136. **Post Yourself in the Centre of Things.** — Power, office, and courtly life
@@ -151,7 +151,7 @@ Context cues are brief navigation metadata, not quotations or substitutes for th
 147. **Do not be Inaccessible.** — Prudence and careful action
 148. **Have the Art of Conversation.** — Speech, silence, and communication
 149. **Know how to put off Ills on Others.** — Social relations and community
-150. **Know to get your Price for Things.** — Effective action and execution
+150. **Know to get your Price for Things.** — Practical judgment in everyday affairs
 151. **Think beforehand.** — Judgment, learning, and discernment
 152. **Never have a Companion who casts you in the Shade.** — Social relations and community
 153. **Beware of entering where there is a great Gap to be filled.** — Timing and opportunity
@@ -168,7 +168,7 @@ Context cues are brief navigation metadata, not quotations or substitutes for th
 164. **Throw Straws in the Air,** — Practical judgment in everyday affairs
 165. **Wage War Honourably.** — Handling conflict and opposition
 166. **Distinguish the Man of Words from the Man of Deeds.** — Speech, silence, and communication
-167. **Know how to take your own Part.** — Judgment, learning, and discernment
+167. **Know how to take your own Part.** — Self-command and personal conduct
 168. **Do not indulge in the Eccentricities of Folly.** — Prudence and careful action
 169. **Be more careful not to Miss once than to Hit a hundred times.** — Timing and opportunity
 170. **In all Things keep Something in Reserve.** — Prudence and careful action
