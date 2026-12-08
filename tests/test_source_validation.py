@@ -110,7 +110,7 @@ def test_offline_pdf_parser_repairs_wrap_and_excludes_layout(monkeypatch: pytest
 
 
 def test_offline_epub_fixture_keeps_source_boundaries_and_multipart_216(tmp_path: Path) -> None:
-    maxims = (ROOT / "skills" / "oraculo-manual" / "maxims.md").read_text(encoding="utf-8").splitlines()
+    maxims = (ROOT / "skills" / "oraculo-manual" / "maxims.txt").read_text(encoding="utf-8").splitlines()
     body = maxims[2 * (216 - 1) + 1]
     sentences = re.split(r"(?<=[.!?]) ", body)
     split = len(sentences) // 2
@@ -225,7 +225,7 @@ def test_sanitized_pdf_preserves_retained_pages_and_removes_globalgrey(
 
 
 def test_distributed_sanitized_pdf_has_no_visible_globalgrey_text() -> None:
-    derivative = PdfReader(ROOT / "docs" / "art-of-worldly-wisdom-joseph-jacobs-1892.pdf")
+    derivative = PdfReader(ROOT / "docs" / "sources" / "art-of-worldly-wisdom-joseph-jacobs-1892.pdf")
     assert len(derivative.pages) == 67
     metadata_ref = derivative.trailer["/Root"].get("/Metadata")
     if metadata_ref is not None:

@@ -20,6 +20,7 @@ PDF_URL = "https://www.globalgreyebooks.com/ebooks/baltasar-gracian_art-of-world
 EPUB_URL = "https://www.globalgreyebooks.com/ebooks/baltasar-gracian_art-of-worldly-wisdom.epub"
 PDF_SHA256 = "0dc14e04ac8c7657ebe792d3b334c40d7c81b8d471ead4dc7def53ccdcfe3b5f"
 EPUB_SHA256 = "20ad1dc8a5befe655a4eac3a3602af7e8b4b096b09d631a57065e84ed3625ab2"
+DEFAULT_REPORT = Path("docs/sources/source-validation-report.json")
 
 
 def sha256(path: Path) -> str:
@@ -229,7 +230,7 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--pdf", type=Path)
     parser.add_argument("--epub", type=Path)
-    parser.add_argument("--report", type=Path, default=Path("docs/source-validation-report.json"))
+    parser.add_argument("--report", type=Path, default=DEFAULT_REPORT)
     args = parser.parse_args()
     with tempfile.TemporaryDirectory(prefix="oraculo-source-") as temp:
         pdf = args.pdf or Path(temp) / "source.pdf"

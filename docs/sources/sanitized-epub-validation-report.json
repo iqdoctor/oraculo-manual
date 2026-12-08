@@ -1,0 +1,2787 @@
+{
+  "status": "passed",
+  "source_urls": {
+    "pdf": "https://www.globalgreyebooks.com/ebooks/baltasar-gracian_art-of-worldly-wisdom.pdf",
+    "epub": "https://www.globalgreyebooks.com/ebooks/baltasar-gracian_art-of-worldly-wisdom.epub"
+  },
+  "output": "docs/sources/art-of-worldly-wisdom-joseph-jacobs-1892.epub",
+  "included": true,
+  "raw_validation": {
+    "pdf_sha256": "0dc14e04ac8c7657ebe792d3b334c40d7c81b8d471ead4dc7def53ccdcfe3b5f",
+    "epub_sha256": "20ad1dc8a5befe655a4eac3a3602af7e8b4b096b09d631a57065e84ed3625ab2",
+    "record_matches": 300,
+    "pdf_stream_chars": 195304,
+    "epub_stream_chars": 195304,
+    "streams_equal": true
+  },
+  "sanitization": {
+    "raw_epub_sha256": "20ad1dc8a5befe655a4eac3a3602af7e8b4b096b09d631a57065e84ed3625ab2",
+    "candidate_epub_sha256": "ae047f6da007e9296b5aa89d6b02bdaf640e3f7a06510fa1085c0d6f8d233e09",
+    "removed_members": [
+      "cover.jpeg",
+      "images/image-1.png",
+      "index_split_001.html",
+      "titlepage.xhtml"
+    ],
+    "audit": {
+      "package_document": "content.opf",
+      "member_count": 29,
+      "remaining_images": [
+        {
+          "path": "images/image.png",
+          "sha256": "b79fbf533d1c80d187ddce5abe3bdc9b115039ea572a3a464bd64f3482ac061b",
+          "review": "visually inspected; book title and author only"
+        }
+      ],
+      "removed_branding_members": [
+        "cover.jpeg",
+        "images/image-1.png",
+        "index_split_001.html",
+        "titlepage.xhtml"
+      ],
+      "scan": "ZIP names/comments/extra fields and all member bytes scanned; UTF-8 text decoded through HTML/XML entities and URL-percent encoding; only visually reviewed title image retained"
+    }
+  },
+  "semantic_proof": {
+    "status": "passed",
+    "raw_sources": {
+      "pdf_url": "https://www.globalgreyebooks.com/ebooks/baltasar-gracian_art-of-worldly-wisdom.pdf",
+      "pdf_sha256": "0dc14e04ac8c7657ebe792d3b334c40d7c81b8d471ead4dc7def53ccdcfe3b5f",
+      "epub_url": "https://www.globalgreyebooks.com/ebooks/baltasar-gracian_art-of-worldly-wisdom.epub",
+      "epub_sha256": "20ad1dc8a5befe655a4eac3a3602af7e8b4b096b09d631a57065e84ed3625ab2",
+      "baseline_record_matches": 300,
+      "baseline_pdf_stream_chars": 195304,
+      "baseline_epub_stream_chars": 195304,
+      "baseline_streams_equal": true
+    },
+    "candidate": {
+      "sha256": "ae047f6da007e9296b5aa89d6b02bdaf640e3f7a06510fa1085c0d6f8d233e09",
+      "records": 300,
+      "stream_chars": 195304,
+      "matches_raw_epub": true,
+      "matches_raw_pdf": true,
+      "matches_complete_stream": true
+    },
+    "canonicalization": "NFC; NBSP to ASCII space; collapse ASCII space/tab/CR/LF/NBSP runs; trim record boundaries",
+    "branding_audit": {
+      "package_document": "content.opf",
+      "member_count": 29,
+      "remaining_images": [
+        {
+          "path": "images/image.png",
+          "sha256": "b79fbf533d1c80d187ddce5abe3bdc9b115039ea572a3a464bd64f3482ac061b",
+          "review": "visually inspected; book title and author only"
+        }
+      ],
+      "removed_branding_members": [
+        "cover.jpeg",
+        "images/image-1.png",
+        "index_split_001.html",
+        "titlepage.xhtml"
+      ],
+      "scan": "ZIP names/comments/extra fields and all member bytes scanned; UTF-8 text decoded through HTML/XML entities and URL-percent encoding; only visually reviewed title image retained"
+    },
+    "entries": [
+      {
+        "number": 1,
+        "candidate_heading_body_sha256": "64dbafb0d906111016e65e272d3a4d9e2814f35ea544020aebf8b3add7bfbcd5",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 287
+      },
+      {
+        "number": 2,
+        "candidate_heading_body_sha256": "02b6f817d0b28a14ab4c4e00b5ef3a89bf98a406a76451d93994f84d56f16dd3",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 319
+      },
+      {
+        "number": 3,
+        "candidate_heading_body_sha256": "64bf5685c9fa8dae7e60bbcca01bf58f2ca5a214ad1aad955922855a4564a05c",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 803
+      },
+      {
+        "number": 4,
+        "candidate_heading_body_sha256": "05cf42315ea657d8fdc9651c8ca51c763f7182ae5ad4a892b7c0e34099cc2fc5",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 287
+      },
+      {
+        "number": 5,
+        "candidate_heading_body_sha256": "069c0577f79ff93d92767bc56d9f18f3ed2b34402b31e6b84777a9c5ee1519ef",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 877
+      },
+      {
+        "number": 6,
+        "candidate_heading_body_sha256": "a3808021df040f67420e1ae0b600e570340bec72afb54a9633adcef62f5d41b7",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 585
+      },
+      {
+        "number": 7,
+        "candidate_heading_body_sha256": "d2018a9cd9a7c28a48e75e01dfdb93c188f3967b4feb088f031550b388d2dd03",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 919
+      },
+      {
+        "number": 8,
+        "candidate_heading_body_sha256": "d013bf2720115c8e2aa2090b35990f10c9546ece0140058b68ce0f9d4ac87465",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 440
+      },
+      {
+        "number": 9,
+        "candidate_heading_body_sha256": "8c88cb942963c8d9c087f92ffe8598cc787c8a65a42b3261fa72eb328a27e267",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 820
+      },
+      {
+        "number": 10,
+        "candidate_heading_body_sha256": "a7c232969cb59930b74be9b68bd73d3484611ddc793246a1716c66d800c4243e",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 375
+      },
+      {
+        "number": 11,
+        "candidate_heading_body_sha256": "bd27ae97f20251112cf8530de38ca67cba42f89d18e5ab7795e6a7f08c69049b",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 858
+      },
+      {
+        "number": 12,
+        "candidate_heading_body_sha256": "79ff00112fbc0a560989b771664686d2538dcc4fb7bf7121377fd62bafd3e312",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 525
+      },
+      {
+        "number": 13,
+        "candidate_heading_body_sha256": "7c6b4e0acefd5f5b44b7b1c5351a83d234b98452db2dfc0c0255f61e720d568b",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 1246
+      },
+      {
+        "number": 14,
+        "candidate_heading_body_sha256": "c31004f555862e19c436a8dd82e2b81801813779fc55bedb77d3a14bb5c70af3",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 474
+      },
+      {
+        "number": 15,
+        "candidate_heading_body_sha256": "3665545728370c93e01fe582403685aeb74d7cd1d80934e71dbb86763a2eaca2",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 1068
+      },
+      {
+        "number": 16,
+        "candidate_heading_body_sha256": "1722f4c5b88c5aa5861fd4fead591352663d87acedb4222f504e85fe08bca6d7",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 341
+      },
+      {
+        "number": 17,
+        "candidate_heading_body_sha256": "5be0903c708dccbd85ab0d8f9e31298ce40635c4cfa27f6d808fe74053fec0cd",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 550
+      },
+      {
+        "number": 18,
+        "candidate_heading_body_sha256": "f3be82a7c6b7c90cdf5d202d5e842e91c57e687916cc1f356bf5eac2f1febb36",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 652
+      },
+      {
+        "number": 19,
+        "candidate_heading_body_sha256": "85f47ab3d03c0ef491442dc8ce927f251a921f75302abc45a5ee353e6bc3bc01",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 1074
+      },
+      {
+        "number": 20,
+        "candidate_heading_body_sha256": "ea04ad50f32372d8adda0da7ee46802c62ba1d16042e7629bebb1cf78495208f",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 443
+      },
+      {
+        "number": 21,
+        "candidate_heading_body_sha256": "8a337fe0e69bda602e8d77ed6876565f9ad96e4a957543e33dc8f05e8463961c",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 525
+      },
+      {
+        "number": 22,
+        "candidate_heading_body_sha256": "a8b1802b24af675c1cd4fd49d13ef92efcaae7e07034cf3848d85eb6f391e0bd",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 453
+      },
+      {
+        "number": 23,
+        "candidate_heading_body_sha256": "7250459cd844118b3d2003f3bfe95e66d649e84fac0b7bdb28cb1a7873f9caac",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 554
+      },
+      {
+        "number": 24,
+        "candidate_heading_body_sha256": "c05ac5258916b40724064e21a1f7991463fe51884cf0b33bd306739d9eaa6868",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 663
+      },
+      {
+        "number": 25,
+        "candidate_heading_body_sha256": "5e901a820fa000406019dcd89db8b0ecadaeaecd2dfb04bc1a8963a4345763b2",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 568
+      },
+      {
+        "number": 26,
+        "candidate_heading_body_sha256": "23c9ddc6e2e2b4e6eed162db0126c18c6e7b96d57c049699c30fad54e531a0e3",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 779
+      },
+      {
+        "number": 27,
+        "candidate_heading_body_sha256": "824e092bd5cb60575f9407c9c7f498e0a5fa24558ad8d94039e98b51ec511547",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 503
+      },
+      {
+        "number": 28,
+        "candidate_heading_body_sha256": "a69d8ad63f9fdd69ac9341319de723962bfdbba8ff1c5ce270954ba9a3eae67c",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 478
+      },
+      {
+        "number": 29,
+        "candidate_heading_body_sha256": "679b16cc07dab3859a7e04ab0a1d153700da068880cf3bba46456cdbc9df6c4c",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 933
+      },
+      {
+        "number": 30,
+        "candidate_heading_body_sha256": "d4e96c93209ef7b562f7b07eb6e064e04cbd1fd316e9756c1982f469f46033f1",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 604
+      },
+      {
+        "number": 31,
+        "candidate_heading_body_sha256": "10dbfc0c0d12bf7e27a154071353c89bda922ac871f83fbe9e044f93d5ed32bf",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 489
+      },
+      {
+        "number": 32,
+        "candidate_heading_body_sha256": "93168ffaf86e5c0bea6f74bc133861ab72233311c5cba8a0b50ad62ce318a313",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 486
+      },
+      {
+        "number": 33,
+        "candidate_heading_body_sha256": "823ac8610a389a1af86c5b368052c60fd6da1fa5007f76fbb4a253edbd34b08e",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 930
+      },
+      {
+        "number": 34,
+        "candidate_heading_body_sha256": "5e6c61a3d41df25310df82dce3ac53fc230953a68b79e6562a183c135b3a2ea3",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 434
+      },
+      {
+        "number": 35,
+        "candidate_heading_body_sha256": "8815dd73ce92480f20f6e68ffa8a49f7c392266a01252d98b553d951debfae73",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 761
+      },
+      {
+        "number": 36,
+        "candidate_heading_body_sha256": "eef36bbea424718a0f73f2f77c48a16da6880e1d56496cd05326250277048304",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 726
+      },
+      {
+        "number": 37,
+        "candidate_heading_body_sha256": "6e9ed1bc3fec832af5fbb139cf616de075d276aba8725a4de120edb4c6747ffb",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 1003
+      },
+      {
+        "number": 38,
+        "candidate_heading_body_sha256": "2da823e1bf13617d0d45af062f3fc437588b9e4fee2e746b767906a3385d9124",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 572
+      },
+      {
+        "number": 39,
+        "candidate_heading_body_sha256": "114e1497963e257ad167a0297b4cdd8b9641b53bfd7d869b001ec27057eb7587",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 502
+      },
+      {
+        "number": 40,
+        "candidate_heading_body_sha256": "ce7e06b49cb6f05f81ecffd61b932e9a4a274e102d7069d9b51e8c91c356c858",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 643
+      },
+      {
+        "number": 41,
+        "candidate_heading_body_sha256": "5792edff90662630df820e7a9442cd41ac9fca2ed2515ad70071f1ac3aa62283",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 843
+      },
+      {
+        "number": 42,
+        "candidate_heading_body_sha256": "41ef21b180c94ebc7cc9746dd9e68c57541577811d1f95615881a7d6dd7fc35e",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 527
+      },
+      {
+        "number": 43,
+        "candidate_heading_body_sha256": "70328037e5fb2c55ff6f3a07fa0befea99c02aa1a4506fb6f82068477ec50420",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 924
+      },
+      {
+        "number": 44,
+        "candidate_heading_body_sha256": "c66367f2f0587f64ebe2bce3623817c277aa0f739cfc8825561fa51903ea8e91",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 608
+      },
+      {
+        "number": 45,
+        "candidate_heading_body_sha256": "7c280b5cf560ef836ca6fd73ac1a18ea1fb90c24c780f514f81f7fb1f27940cd",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 571
+      },
+      {
+        "number": 46,
+        "candidate_heading_body_sha256": "0d061b873cdfaac376a3f85643c76de364ce7c34abe907dd2dc0bb9967a3c5a8",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 391
+      },
+      {
+        "number": 47,
+        "candidate_heading_body_sha256": "7396a815a7cf2b2f0ffd2e2199d62cf2a605ecbd55d350fd721021885c0de806",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 850
+      },
+      {
+        "number": 48,
+        "candidate_heading_body_sha256": "f826eea6b98f4b47f6faa3a15af697c65ff9502249c678a7ad727d85aba314e9",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 689
+      },
+      {
+        "number": 49,
+        "candidate_heading_body_sha256": "98b816d35fb43a601ef343e4c43528ceec7e567c9e6a03129604a4d1cade73b6",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 436
+      },
+      {
+        "number": 50,
+        "candidate_heading_body_sha256": "6bb3c807d4addfe6891156bb20ff556b3698aae4ccfdfeb5bafc7c9ff5bcd91f",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 395
+      },
+      {
+        "number": 51,
+        "candidate_heading_body_sha256": "b6492214c2a2f8e7be3caa21d5c7b082612308fc594c81020ee9c424d3974847",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 540
+      },
+      {
+        "number": 52,
+        "candidate_heading_body_sha256": "bebfc18ba2040b1415249329bbee85973393b6dc86566819b2869528138f32ae",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 582
+      },
+      {
+        "number": 53,
+        "candidate_heading_body_sha256": "1c95c22af42045dd562f43fbd3609dcdca8ab8161d8350de9075280f55093b01",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 472
+      },
+      {
+        "number": 54,
+        "candidate_heading_body_sha256": "7ea20279b9c69180fa4065e7d5e2659e767d4e43e3b937337919900639483b3c",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 708
+      },
+      {
+        "number": 55,
+        "candidate_heading_body_sha256": "f6f37a61be9ba8723bb4ed8966bf56d393bc85261d141dab30749f9a0f9eb118",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 557
+      },
+      {
+        "number": 56,
+        "candidate_heading_body_sha256": "ec02d4408c16742ff54a6e5bcb361d3bc10c2ded0079856a80250a83440b4c64",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 602
+      },
+      {
+        "number": 57,
+        "candidate_heading_body_sha256": "d12d85a5d139d5e07a1c577c3f89cee67d116ac4e0a3a9aa0b624f1f5fe6837c",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 306
+      },
+      {
+        "number": 58,
+        "candidate_heading_body_sha256": "965a123415ba92e6ce4180d18d49f712cbdb5df639907ad3b2b9a938499abd57",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 490
+      },
+      {
+        "number": 59,
+        "candidate_heading_body_sha256": "aed3ff629b7e5bfe32788badcb3d68a796a9ef9e6b9327108f7854ff25817aee",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 628
+      },
+      {
+        "number": 60,
+        "candidate_heading_body_sha256": "40c408d4689d87eb4da9b0b87a2d77a744a87fc562d28168693585d7daba6581",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 478
+      },
+      {
+        "number": 61,
+        "candidate_heading_body_sha256": "d9a2c5f83fe6d5c6846746d537163c81e1fc9fe9c8b998ba2fd500781d2d7206",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 471
+      },
+      {
+        "number": 62,
+        "candidate_heading_body_sha256": "4b8ae783ddcd3c23c89bd1e9c0cf531b2b7f4b27107dc95721925c0b3383cdb4",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 586
+      },
+      {
+        "number": 63,
+        "candidate_heading_body_sha256": "0d5d78837230806095a608c9ef93ba517fe397a0f532d730beb8cec4b5428dc3",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 706
+      },
+      {
+        "number": 64,
+        "candidate_heading_body_sha256": "92808b7c96a2e756f13f0e51a3888e6df8311bd5e816844f3fc056f0a4b663ab",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 769
+      },
+      {
+        "number": 65,
+        "candidate_heading_body_sha256": "ec5d4c78c4914aa9bcedba3c3df1c972119abf80091e7656931df9dd4df8f4d2",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 754
+      },
+      {
+        "number": 66,
+        "candidate_heading_body_sha256": "29957aae8f0927d9c9611d9ae0ff2400820ad447df992b16cf70771ff9677ffb",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 540
+      },
+      {
+        "number": 67,
+        "candidate_heading_body_sha256": "72c9b7fae58d901992417e16bf5cdbc84bdfe7c85db7fef43f26be5de00b99e5",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 727
+      },
+      {
+        "number": 68,
+        "candidate_heading_body_sha256": "be2791d77576f3757c0e628c10d0801e071e80fcaa9a5e8aee0acd8f939e8d39",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 901
+      },
+      {
+        "number": 69,
+        "candidate_heading_body_sha256": "a5779e3ae72651e6bc259021ad544cc1dc6a2bc1c9de8201df4bb31409bac4e3",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 746
+      },
+      {
+        "number": 70,
+        "candidate_heading_body_sha256": "23d4bcc697596aa0a000da49f2ebe2aa830b7e5c00eef24f3c596d071ebb3824",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 889
+      },
+      {
+        "number": 71,
+        "candidate_heading_body_sha256": "01f0858114e2470c73fd514005b44a1bad1bfee256228bfce6b894b0f3cf4b7a",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 569
+      },
+      {
+        "number": 72,
+        "candidate_heading_body_sha256": "93fb32a6bb6d9fb04078ea23821f908f0ff9ca31067225c6057fc8309e2fa1e6",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 830
+      },
+      {
+        "number": 73,
+        "candidate_heading_body_sha256": "cdd9728b7052dfb2e026765067d399375686967072fb359638e2dd9ca05555c3",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 454
+      },
+      {
+        "number": 74,
+        "candidate_heading_body_sha256": "d3671f3f8c36e37bc720c4d6ea1f2f577859a40f4d8c1d81f2963ebcae410868",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 963
+      },
+      {
+        "number": 75,
+        "candidate_heading_body_sha256": "c2090f5b2d07be98d44690c145de253567d422acd5d584797b9b177803ffd109",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 518
+      },
+      {
+        "number": 76,
+        "candidate_heading_body_sha256": "04ab468742a04171f509359e58aa2f874c2033423a172117fcc121198ca42f38",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 548
+      },
+      {
+        "number": 77,
+        "candidate_heading_body_sha256": "7da94515229f05fa3394a430fd65770e271e67bde0169ec5796df2ec685db081",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 562
+      },
+      {
+        "number": 78,
+        "candidate_heading_body_sha256": "4b505a38cdbf9c90b647ec84e20c44eb6b92ebbc8a71ca97380da524236e1f0e",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 678
+      },
+      {
+        "number": 79,
+        "candidate_heading_body_sha256": "79104dee5c0ea278b75799570a2f18644ca27565284a7f2674aee5cd186afb56",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 516
+      },
+      {
+        "number": 80,
+        "candidate_heading_body_sha256": "8f610948478090e9a1e92b9eccdd91f21af448c01e97c4ed01a64cf23da00f7c",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 743
+      },
+      {
+        "number": 81,
+        "candidate_heading_body_sha256": "75e1dbbdd409d03fd3d94df3cb133b3f78bbdb345eb4c019b393c596ed3fb8f8",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 535
+      },
+      {
+        "number": 82,
+        "candidate_heading_body_sha256": "5dc9ac23fcfdd504c04b57ece7e3994c064776ba4f434f4e649fd3aca2e7a25c",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 331
+      },
+      {
+        "number": 83,
+        "candidate_heading_body_sha256": "f2a5aa97ee5482ffc431d228c662f8747c4e88a9151dfd30f2c7dbab9633508f",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 673
+      },
+      {
+        "number": 84,
+        "candidate_heading_body_sha256": "e0b0de0a6ef2cc8054590a59048dfa05e9409718e2510c994d6a8070537cf707",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 730
+      },
+      {
+        "number": 85,
+        "candidate_heading_body_sha256": "cffdb225672bc6ff7a79b8ad3d3c28e5652baa09490eb19e98ebd95bba04926f",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 763
+      },
+      {
+        "number": 86,
+        "candidate_heading_body_sha256": "75a9049c8f1d7f8010dcdb206efe8e2726ec79c21bced4d1d59870cd2ec1e88c",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 817
+      },
+      {
+        "number": 87,
+        "candidate_heading_body_sha256": "398d1386fe674de320fad8e957541cf81b3fbe2a1d74b6e41c1d214c7e98cfe6",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 807
+      },
+      {
+        "number": 88,
+        "candidate_heading_body_sha256": "4a4fa7d71af2a0c41771ef41cb5e47b0182c18c96bb3f8129a9afd492e627699",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 722
+      },
+      {
+        "number": 89,
+        "candidate_heading_body_sha256": "cb7047b95f25f997b3ff4b7e332bab147115d4a5e6f16557e1bc80905530af99",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 497
+      },
+      {
+        "number": 90,
+        "candidate_heading_body_sha256": "cbd3b9dfbd29565df9c31adf7fc898fcce56c1fb968cb3ea1a3ae5f2cdc1d311",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 498
+      },
+      {
+        "number": 91,
+        "candidate_heading_body_sha256": "59124af7a113fa833a4c2d9d32545fb6fe1c3af27de875ade0510949b5716b28",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 742
+      },
+      {
+        "number": 92,
+        "candidate_heading_body_sha256": "d7d7f8a473358d1b8ffdd4dadfb85cb218fe1f60acfe8022d3b47fddc17fbf36",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 445
+      },
+      {
+        "number": 93,
+        "candidate_heading_body_sha256": "a3305e1f29399fe6f1088356993e9ff9551c61f0fab04c9bbfe33ee643acdd16",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 392
+      },
+      {
+        "number": 94,
+        "candidate_heading_body_sha256": "17e833d697e3cac8626e8727653b6ae962d32d4db7ecec5b3bdd5b140ff6d545",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 486
+      },
+      {
+        "number": 95,
+        "candidate_heading_body_sha256": "9bb375ed64ddf35f648fdb65e8293296e5d3b163c6e48ee85a13e6cf720522e8",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 260
+      },
+      {
+        "number": 96,
+        "candidate_heading_body_sha256": "00a8b227a0d5ed15c2d96dcfc3de2ab278f8a90c165f2d901b6c458fc7d0b2d7",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 598
+      },
+      {
+        "number": 97,
+        "candidate_heading_body_sha256": "4afca8146c3f148e15111856009419ce85539c235baa2733dcc042ccabe78ff3",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 480
+      },
+      {
+        "number": 98,
+        "candidate_heading_body_sha256": "a543761d1a24790fd61ceca93e429a64264f9cf42263404e5ad32cb11605bb26",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 422
+      },
+      {
+        "number": 99,
+        "candidate_heading_body_sha256": "4603f380552a94caf9daa4b5f3da086148eb2abb459ab6602653b17bd0c4e230",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 183
+      },
+      {
+        "number": 100,
+        "candidate_heading_body_sha256": "52ed00b247db5222b5e08c9d92406d76fae81203db5d5f1d90a23f0315114a1d",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 525
+      },
+      {
+        "number": 101,
+        "candidate_heading_body_sha256": "69bbc73d993c19b2ace40b1ca9720bddbe5c348a87a01e703392e781f5c1328d",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 755
+      },
+      {
+        "number": 102,
+        "candidate_heading_body_sha256": "4688fff01d51f3f842df0168f47d4541209aaa9b92aa794c6b21ad5a132e8080",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 771
+      },
+      {
+        "number": 103,
+        "candidate_heading_body_sha256": "c79c599484319f172f590a4e8ec49ccc2e09375993ebe25a880d594c4d162637",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 613
+      },
+      {
+        "number": 104,
+        "candidate_heading_body_sha256": "58994c2ac78041511d41adf49535c6083f3ba99ec38d178b9e46a30bf28cf378",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 875
+      },
+      {
+        "number": 105,
+        "candidate_heading_body_sha256": "f3602f65d4fde290957476462c11ab95172804c2264c0af834a09601fcd240d5",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 689
+      },
+      {
+        "number": 106,
+        "candidate_heading_body_sha256": "e45fe5b957830d176476db5fc0d602a38f860aa87b4dd89dd3559138ed32b857",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 862
+      },
+      {
+        "number": 107,
+        "candidate_heading_body_sha256": "2380c025db660fcbbf0502702cefe04e4b12c6d57d0ec96d176a75d42f7f3725",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 903
+      },
+      {
+        "number": 108,
+        "candidate_heading_body_sha256": "3538caa6034e165c62e2aa3a754b6a4df4aa8cccc8fe355e502b360c2058b43b",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 607
+      },
+      {
+        "number": 109,
+        "candidate_heading_body_sha256": "b25ba0ae7da68fd19e8384873a66fd051ae1ca3c8b1054396a3256b2e2526f29",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 643
+      },
+      {
+        "number": 110,
+        "candidate_heading_body_sha256": "688a865a9cee938ff5c89235d3c53025fb05b48aa0e6da1d3249380568d7f54e",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 671
+      },
+      {
+        "number": 111,
+        "candidate_heading_body_sha256": "56aa32ab57f340ca8b669604a8a7cf4efdb7e6291b61e32d4b07f0b0b01b4651",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 553
+      },
+      {
+        "number": 112,
+        "candidate_heading_body_sha256": "b4a0ef9b5b4d3aaf8713170cd78bef3379ecf5888dab62221e366874ae320397",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 847
+      },
+      {
+        "number": 113,
+        "candidate_heading_body_sha256": "feaae680fac91ef56b30f0cc42a08ea0552bec4b9cd52f3d6e749e16c02acaec",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 473
+      },
+      {
+        "number": 114,
+        "candidate_heading_body_sha256": "08836db4f6bfdf75d158e11d0093a905407db72706edccb581e89534a9cb9d81",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 756
+      },
+      {
+        "number": 115,
+        "candidate_heading_body_sha256": "ed008ef352cb803f556e6fa541d36d211adde61be2ff7c324c0c9f3738065a85",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 473
+      },
+      {
+        "number": 116,
+        "candidate_heading_body_sha256": "d039be925eeefd83ac47fcfab276491b7af31f3f6f8b2785fd4394cbbbc4b59c",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 660
+      },
+      {
+        "number": 117,
+        "candidate_heading_body_sha256": "ae5bb448cd15224974de69a67900392190fff91c23400e1d53d351d4be4f506c",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 500
+      },
+      {
+        "number": 118,
+        "candidate_heading_body_sha256": "4ce505d47d3ca1ac4ff9ae93041bdac1b2a3c4e4c3186bc5a463cd462230f335",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 669
+      },
+      {
+        "number": 119,
+        "candidate_heading_body_sha256": "2a64d904eb7f889211b2e9298558d97524d4ede3231148372ce5c300670ae2ac",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 770
+      },
+      {
+        "number": 120,
+        "candidate_heading_body_sha256": "922ba39eb6fef9c954577a7bd7364e643a8edb79bebff6a46f1d59e4675d7024",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 1084
+      },
+      {
+        "number": 121,
+        "candidate_heading_body_sha256": "feff993db2b1c1ca0f80a9a757d1446aba0c7f239b3a26bcee50fc2717c322f6",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 665
+      },
+      {
+        "number": 122,
+        "candidate_heading_body_sha256": "8ce1271ddc547496eeed0fd6517bf580df05f55be271bcd64ecd6bf8bce00566",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 370
+      },
+      {
+        "number": 123,
+        "candidate_heading_body_sha256": "aee278349eb0747b71d96b59f6e32db1fdfc808a672189f7cb68de7d2cdbb333",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 957
+      },
+      {
+        "number": 124,
+        "candidate_heading_body_sha256": "a3561ebf34dc55cbaa4654dc8037417a58aa8a4833b17456de665f668811a5db",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 619
+      },
+      {
+        "number": 125,
+        "candidate_heading_body_sha256": "e5132199cb4f797ca4167c4bdc76d740bf7a7e87f223b2b15e681fc9fca3aa60",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 654
+      },
+      {
+        "number": 126,
+        "candidate_heading_body_sha256": "4382c64049f24bd34a91066b3be7f9a84826e0a0886823b0c3786f2f23c21a9d",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 624
+      },
+      {
+        "number": 127,
+        "candidate_heading_body_sha256": "542fc6782ae2dc19a8f632a86e2412dc3c4972e5f4fd450db40fc3866e114404",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 652
+      },
+      {
+        "number": 128,
+        "candidate_heading_body_sha256": "8729aa71c1034a98670991a106e117f20e852967954539e012d2ab82ccad6626",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 489
+      },
+      {
+        "number": 129,
+        "candidate_heading_body_sha256": "56b3df7b45e8a2873db3cc84d1c9c8782de799e2855569414279e7f2e096a160",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 838
+      },
+      {
+        "number": 130,
+        "candidate_heading_body_sha256": "e2ab52c4e766b76d8b2668bfff5bd3b54fcc7bf8e4dd3b4420982627dd2c432f",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 541
+      },
+      {
+        "number": 131,
+        "candidate_heading_body_sha256": "184725d28be3a6078ece1ffc03f70c33f107f274b84c369c00fe01f22727d8aa",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 681
+      },
+      {
+        "number": 132,
+        "candidate_heading_body_sha256": "7e263550877c615ce096e3d4a758c25e03b05c0c1cd4b82273b7973518a8f354",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 783
+      },
+      {
+        "number": 133,
+        "candidate_heading_body_sha256": "38e93122025875918c5420a20587784a75f9adc4f0082673e5107b10a22f35db",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 585
+      },
+      {
+        "number": 134,
+        "candidate_heading_body_sha256": "0f71e51f077209bbeca60e67ee6b3fb4bcad007feee3d8b6f912cf1ab7c27297",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 717
+      },
+      {
+        "number": 135,
+        "candidate_heading_body_sha256": "b50c1f59fe40ea8eb9eb368159967dbff29841fd56fc99017505f41c0e3e76b1",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 569
+      },
+      {
+        "number": 136,
+        "candidate_heading_body_sha256": "d058cafa833708ec6d3eaf3cfaf1a75fcbf0d02db64cc4cd460c01ce19722e4e",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 583
+      },
+      {
+        "number": 137,
+        "candidate_heading_body_sha256": "a72394e68d89c521614d185f14141f3c1f3eee1f12a32bc86cfcd1b062c74340",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 564
+      },
+      {
+        "number": 138,
+        "candidate_heading_body_sha256": "bfb9d2410c18a676da5a0d0b04d882f86b11510ae5e184a2d9cf7d5b23a40b22",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 832
+      },
+      {
+        "number": 139,
+        "candidate_heading_body_sha256": "dfac0388b75fa5d9d5ec67966bde36c22423bdcabb7808983a81aea20fd1ebae",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 980
+      },
+      {
+        "number": 140,
+        "candidate_heading_body_sha256": "be01f2500e81bd601c73f27913ce0590dfa0e8253f90f282a25c1cb77bb33e49",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 777
+      },
+      {
+        "number": 141,
+        "candidate_heading_body_sha256": "ad6601fef1fd63cdec9e00405bd62799cd603672d0394beea0d12f4da0dd0c6d",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 770
+      },
+      {
+        "number": 142,
+        "candidate_heading_body_sha256": "6e9633a2a549e367835c1d784de4710fdc4215487f1f68c35b4f530a48df65a0",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 969
+      },
+      {
+        "number": 143,
+        "candidate_heading_body_sha256": "46a008b53d91efa32fc340e7bb4f69f9f3fa5a9c0e283ce1795760c0e896f4ca",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 761
+      },
+      {
+        "number": 144,
+        "candidate_heading_body_sha256": "9ab5f364e5a985f4635896cc3a212e6d9c888aaee2bf21e230c290f3a20abbd3",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 751
+      },
+      {
+        "number": 145,
+        "candidate_heading_body_sha256": "f9cbf2c65036ec779bec80ec2e9a0b7c3d74a371fd49a935c103802e7f7ad764",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 662
+      },
+      {
+        "number": 146,
+        "candidate_heading_body_sha256": "8e1c32cedff3e88b0d5fd7bde09e3ec888e239c96ffd95b442280fd82391328b",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 585
+      },
+      {
+        "number": 147,
+        "candidate_heading_body_sha256": "d3449de4a943b710e76fc32d273e40f4a1725c2c5af54decb374f3efc46c3bac",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 859
+      },
+      {
+        "number": 148,
+        "candidate_heading_body_sha256": "ee2ec8200c860aae8eecca01c059a53db10b3dc382edf1142902abc2f07ba205",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 1085
+      },
+      {
+        "number": 149,
+        "candidate_heading_body_sha256": "0a58ab1a1620a410833fc42e91eaffdc0530902c89d4202ec8a943c9dde190ca",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 494
+      },
+      {
+        "number": 150,
+        "candidate_heading_body_sha256": "410452b935f7c54f2a43979c070fff303c41760c5cbe9309d42ca9e943a7b6ac",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 793
+      },
+      {
+        "number": 151,
+        "candidate_heading_body_sha256": "7968a08b4cceb0cbba05a62d5e76c920fc40d9386e3ea651d00831b72690d273",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 763
+      },
+      {
+        "number": 152,
+        "candidate_heading_body_sha256": "93c102b81f1931cfacf8223d7c893819fbf3198a6a6b78211af053b5ef014b84",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 821
+      },
+      {
+        "number": 153,
+        "candidate_heading_body_sha256": "38bc85b2b628a217211b2430c6033612c58e4899606c40ba98ac5ebb295e57e1",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 566
+      },
+      {
+        "number": 154,
+        "candidate_heading_body_sha256": "04d1858503a2d2093088243ff5e5ec950cf90beca38b9e9600802cc39098fee9",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 800
+      },
+      {
+        "number": 155,
+        "candidate_heading_body_sha256": "9af1e7f8efca17afe3b856987d98467bf4e26be787735d9715c9163303c4f8ca",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 981
+      },
+      {
+        "number": 156,
+        "candidate_heading_body_sha256": "620a09c23afec05c3d924238c8bf8e68e3a225da9c47149b387f21fbbe943c49",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 1019
+      },
+      {
+        "number": 157,
+        "candidate_heading_body_sha256": "ce2dfd54278671a0a9589ded42ae0c92fb8d9b5962c4317ea3562d0974b33589",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 406
+      },
+      {
+        "number": 158,
+        "candidate_heading_body_sha256": "10f04674b7c51277b3604baf217e4238b3dd80e5d80b21e038b0bf15f7e9f852",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 988
+      },
+      {
+        "number": 159,
+        "candidate_heading_body_sha256": "a9cac181946aa8c14bd128e027ed46553f36c01fd34a78bcf9274bc6826d1b89",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 654
+      },
+      {
+        "number": 160,
+        "candidate_heading_body_sha256": "75cca238d0addddc6a3de3be4efd875b16b717165fcec1127747ae6372e15c8e",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 409
+      },
+      {
+        "number": 161,
+        "candidate_heading_body_sha256": "9d5adb6844836c3f409b72d577a0a4132dfb77f7a5822d2e2733fb8d92120789",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 765
+      },
+      {
+        "number": 162,
+        "candidate_heading_body_sha256": "8fca92d9e555f45809a96418813b3ad309a8c3c7046e9ffdc7fb8c61de225e7d",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 766
+      },
+      {
+        "number": 163,
+        "candidate_heading_body_sha256": "853acda633ae0ef34f4583dc9224a901443360c2e779c4554d2e01b3c07b7276",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 710
+      },
+      {
+        "number": 164,
+        "candidate_heading_body_sha256": "45fc6a4591385ff70feb19c7afd5841aeea58be6e823c33e1fec7632b61f8df7",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 412
+      },
+      {
+        "number": 165,
+        "candidate_heading_body_sha256": "c62124ecda9038ffd5828e79d456cfc2604a019340ff860e9601382119bba0a6",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 863
+      },
+      {
+        "number": 166,
+        "candidate_heading_body_sha256": "157e4edfb17c86cf8533fa886c3918497868416123d8e012f3d3e8cc54302697",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 662
+      },
+      {
+        "number": 167,
+        "candidate_heading_body_sha256": "0b16e49f0e70ae92eb92a93dd5c4dfed550f915e7a485d75561990652f58fa20",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 541
+      },
+      {
+        "number": 168,
+        "candidate_heading_body_sha256": "310d01016da42267268c6dd8ebaa3706ac29df8ac6ae4e078d74ff74c2da95d3",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 664
+      },
+      {
+        "number": 169,
+        "candidate_heading_body_sha256": "690580837f48290e153b144f9213ce78bf0e29d7b74e343e19d7882e6051dce3",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 490
+      },
+      {
+        "number": 170,
+        "candidate_heading_body_sha256": "fdbc04f77b045aa4164b4b20899864170ba5453054a4823b54b8ce4b67374ab9",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 585
+      },
+      {
+        "number": 171,
+        "candidate_heading_body_sha256": "33e31e2950d0d2b339418e590eaf0f965f0cf6a107931f52d5d8bb68c6e69a38",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 632
+      },
+      {
+        "number": 172,
+        "candidate_heading_body_sha256": "5b619a59e3797e007bcc4974eb4dfb7741519d08a65f5d754dc5100127e5fc2b",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 851
+      },
+      {
+        "number": 173,
+        "candidate_heading_body_sha256": "9108fe87842a0d8830f3f8ad8ab412f7705f5142742b6c8a50582bd32cb84066",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 832
+      },
+      {
+        "number": 174,
+        "candidate_heading_body_sha256": "f3d32bdaedca7fa338398dc3b9af3b30cc137869708433e5aabbb17b28f4642b",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 800
+      },
+      {
+        "number": 175,
+        "candidate_heading_body_sha256": "a9c397db931afd743571994004f589b40bf76a70bbc4f3af10733ff1fb5879f3",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 779
+      },
+      {
+        "number": 176,
+        "candidate_heading_body_sha256": "7db664ce0c8238bcb0a38ee1ae36213ca79dd66348bf44236ecaecb623093a6a",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 687
+      },
+      {
+        "number": 177,
+        "candidate_heading_body_sha256": "2ae7a003e3cdf483545ac8d6abb40096bf8e1a479d547346d532508e91ca6360",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 716
+      },
+      {
+        "number": 178,
+        "candidate_heading_body_sha256": "ca4e4f912c1794fa80e08191652056f252c3b9fffa880ac1cde69576e3efc260",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 451
+      },
+      {
+        "number": 179,
+        "candidate_heading_body_sha256": "a0681f0a1b675142939b2350f78f4fddf3cf7fecaec3b9da844690d400b1a297",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 678
+      },
+      {
+        "number": 180,
+        "candidate_heading_body_sha256": "0cfb7efebe66e81163fd15c54236bffa4dab860613afdaee3c95bfa72a355b0b",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 415
+      },
+      {
+        "number": 181,
+        "candidate_heading_body_sha256": "9463e2773c7cc4ddc63b699fe7c8b8dbc0a85f5c2bffcbcd85aa64db5a215ead",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 396
+      },
+      {
+        "number": 182,
+        "candidate_heading_body_sha256": "fea4a3e8d462904faa133fb1ae4d4970da83b69e9d32cf49a963d9af5be87b8e",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 984
+      },
+      {
+        "number": 183,
+        "candidate_heading_body_sha256": "19e718ace887b654f5e21e0356c9c93ba48b43c1ab879a07f4552660b0777771",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 724
+      },
+      {
+        "number": 184,
+        "candidate_heading_body_sha256": "487b0daf3182152e4d77e6b2eb35931991a9cf013b78f6f230a761c079c97122",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 613
+      },
+      {
+        "number": 185,
+        "candidate_heading_body_sha256": "bce486c3ca6664794b2b65cfae1a8eca6c0baf5139ee8f553422fe852bd23285",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 515
+      },
+      {
+        "number": 186,
+        "candidate_heading_body_sha256": "549bf26e004f13d62f2339703196700198fefa9286b9f4bd95e3c422822142dd",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 670
+      },
+      {
+        "number": 187,
+        "candidate_heading_body_sha256": "907ba7659736dacbde27edb57ac3db9c76e4247e9c835b79637a6c1d094c15fc",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 754
+      },
+      {
+        "number": 188,
+        "candidate_heading_body_sha256": "bd36e1e29808f7d71652902f227dc526b2ec5e02fae0916779a3aad91723c81b",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 1011
+      },
+      {
+        "number": 189,
+        "candidate_heading_body_sha256": "bccbed2e125cdf7442c4885e50a908ce0bae51177f6bbefd68ceddec8fc7f0c2",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 566
+      },
+      {
+        "number": 190,
+        "candidate_heading_body_sha256": "e935b255d48903cd6630fb7cf4aa251eddc9e67777610a2d59d34ea1ff19c6f6",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 663
+      },
+      {
+        "number": 191,
+        "candidate_heading_body_sha256": "88618bd83172b6147985db91f9972a5345651f36b35cadc98993c0a6d9ef57e7",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 634
+      },
+      {
+        "number": 192,
+        "candidate_heading_body_sha256": "7293916b0d1ac7be7df177d2b7d6942752b5b3fe6935d9b3c5d6c859a67b4c5c",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 487
+      },
+      {
+        "number": 193,
+        "candidate_heading_body_sha256": "e3ba99df317275ceee74a00f6074c1b3fd2af21612c972715a4635b13dd883fc",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 346
+      },
+      {
+        "number": 194,
+        "candidate_heading_body_sha256": "3426476738841f1a622cd59674bc82e855aca6ed5994b9cae4c380511b616793",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 970
+      },
+      {
+        "number": 195,
+        "candidate_heading_body_sha256": "28735a7e9815425edd5b88cfeccd67560955fba0e0e66863e120b2178c49b553",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 368
+      },
+      {
+        "number": 196,
+        "candidate_heading_body_sha256": "573a66ca3403c3b56c9fb104bda35c8da8ffa6da147d1033d0ded69811362789",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 930
+      },
+      {
+        "number": 197,
+        "candidate_heading_body_sha256": "4b5c74b236454401a1d7ce18c8241c7118d19af8143904d6c94810830a8b9ea5",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 753
+      },
+      {
+        "number": 198,
+        "candidate_heading_body_sha256": "a0e47b57b51f3dcc0c8d53ca9252916068b630bcb661e083347a9a9e4b0e780f",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 969
+      },
+      {
+        "number": 199,
+        "candidate_heading_body_sha256": "b12699a2c917d6f7c1ad5f98a7f8d3ec30761a1949c89070b405d1fe380813ef",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 421
+      },
+      {
+        "number": 200,
+        "candidate_heading_body_sha256": "62d69113d9ef72d29e01e45eb5f3e648795df58f5e2ef42fd5af96392c1b45de",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 527
+      },
+      {
+        "number": 201,
+        "candidate_heading_body_sha256": "05e3aaca5b8a127794f8ed919dcc9221d770a1ac06ba9265099f8e5d971a0e4d",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 493
+      },
+      {
+        "number": 202,
+        "candidate_heading_body_sha256": "ca3f7f27d1620711965908c823e3d2502efa73ae4f7c585195c0ce754247e71a",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 521
+      },
+      {
+        "number": 203,
+        "candidate_heading_body_sha256": "5df5117d51a00009a42613c039e8321d9014e32f0cb7855ccef8b8bb5af02326",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 611
+      },
+      {
+        "number": 204,
+        "candidate_heading_body_sha256": "1cffa2223929816fbbd5856645c543a5ab7c5ac6e734bc664fd6722c75c9ee38",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 414
+      },
+      {
+        "number": 205,
+        "candidate_heading_body_sha256": "37eadb97769ee500b247809e8b17fae4cb16d714bb84969c0874453cfa2ea317",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 1420
+      },
+      {
+        "number": 206,
+        "candidate_heading_body_sha256": "731f8bdcdce0778afdbe33585516c3195f694c1a4d6ccf6671093d91ccf2ebf7",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 708
+      },
+      {
+        "number": 207,
+        "candidate_heading_body_sha256": "4015fba780414121abd9bffc1fdc4092a1a880a9c3cab0b94c93e7279185c1f6",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 803
+      },
+      {
+        "number": 208,
+        "candidate_heading_body_sha256": "725104576fe29383a1c3d71fed88ecb97daa9cd5b221d28b11231295e27a3fc6",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 544
+      },
+      {
+        "number": 209,
+        "candidate_heading_body_sha256": "2975ab137d8740b7160378b921bebbe611c1c67ef5c69503077ec39adc96d65a",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 710
+      },
+      {
+        "number": 210,
+        "candidate_heading_body_sha256": "0783d8d4e61df04f98f78ce793c8fb07310364cf68aeb2af9dd120a7d890a3ee",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 745
+      },
+      {
+        "number": 211,
+        "candidate_heading_body_sha256": "dbf33d681d4a588551f4d4d66df51bc1c5014fb2f9937d82899e07c3bc3f7f98",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 562
+      },
+      {
+        "number": 212,
+        "candidate_heading_body_sha256": "4ac886f4fdcb66cd663bd7998ece88729befcb3b327b3e3b466867c83c8eb045",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 576
+      },
+      {
+        "number": 213,
+        "candidate_heading_body_sha256": "f92109cfec5d8a3c1dc2ef9ae8b2a2955ffe97cac3d2f48871d13708327da7c8",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 981
+      },
+      {
+        "number": 214,
+        "candidate_heading_body_sha256": "ed6e1383e41be577866ae17ed6195d4aaebd92fc3a6af976264075c5e197d46b",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 537
+      },
+      {
+        "number": 215,
+        "candidate_heading_body_sha256": "2fa6c9f0543aea26e8f97c1e59477b6c45aa4abc48c96439f66c0fe5c717da41",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 837
+      },
+      {
+        "number": 216,
+        "candidate_heading_body_sha256": "1d37f6ca9cf596eee445116aa356d6940ff67f0cfc41c3976a2d600384c764bf",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 711
+      },
+      {
+        "number": 217,
+        "candidate_heading_body_sha256": "8e9e2142c47501fdada8613b85c1e110ec48c6d7cb5728f35d2856cf59f49f47",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 524
+      },
+      {
+        "number": 218,
+        "candidate_heading_body_sha256": "e1baf3e0069137c407453e905d2bca4ade0763763392ebbce8b3ba5f77b29627",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 995
+      },
+      {
+        "number": 219,
+        "candidate_heading_body_sha256": "a221bed84242fb1979216a6c8892ff2579182e710a108fbabd8954e65a7d9ebb",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 673
+      },
+      {
+        "number": 220,
+        "candidate_heading_body_sha256": "9a4b38e4a19133e35d69525b08beac8479374b9498a2626a37e4a7290cac5044",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 425
+      },
+      {
+        "number": 221,
+        "candidate_heading_body_sha256": "ae82707be5c5845dccc018dda11bc20ff1af479b3bf53dde7e173c8c181134e0",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 612
+      },
+      {
+        "number": 222,
+        "candidate_heading_body_sha256": "f2c9b68825bd482c2abb45d197cd2489d45d19923c8fda2298a4f91f12a305ce",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 555
+      },
+      {
+        "number": 223,
+        "candidate_heading_body_sha256": "dd3978fa65f3a67340f4477ea3121cd06d98d83bc4cc6df7b151f9fa8144d7f7",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 434
+      },
+      {
+        "number": 224,
+        "candidate_heading_body_sha256": "44aba79fdb00b7e0a9b4aa2625ca7f652ce5ad1910cc8dbb3ac882d73f27b117",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 747
+      },
+      {
+        "number": 225,
+        "candidate_heading_body_sha256": "8e4924cac47918b9483b7e8b7d2607c0bbf8c4ee2bda4967a60764c7ab5a1a50",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 524
+      },
+      {
+        "number": 226,
+        "candidate_heading_body_sha256": "4783f4a4827838a777b75e3e338ecfe6b71c3117df0d12b587f89e4240c5e994",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 675
+      },
+      {
+        "number": 227,
+        "candidate_heading_body_sha256": "b8b316efd36c13f81f3d901de41c3c83b7cd08c74843b8c4ef645d7493cd9e68",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 858
+      },
+      {
+        "number": 228,
+        "candidate_heading_body_sha256": "ecc3b5ded378a0dc3bad56550edaa835615097204641596b07dead2305356f1f",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 591
+      },
+      {
+        "number": 229,
+        "candidate_heading_body_sha256": "524afecc964c0500ffd2c7657e22303f193fc528666dd4ea96cf227e26292a34",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 707
+      },
+      {
+        "number": 230,
+        "candidate_heading_body_sha256": "3f3209e4f6114df66f5b00c3d9b77a696bb3d5ce7c45eb92b67474205aeb4589",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 745
+      },
+      {
+        "number": 231,
+        "candidate_heading_body_sha256": "ca9113fecd084df94cf02ade8a2e986e19511cc7a10caa62c44186eec3618c7f",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 739
+      },
+      {
+        "number": 232,
+        "candidate_heading_body_sha256": "0b70e8cb947ae510e57ec2f386681f332e20fc6363ae9692c67a68ae7f069dff",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 846
+      },
+      {
+        "number": 233,
+        "candidate_heading_body_sha256": "d36be57ca65bba0a43e7aa93174b6dd4817934965f2dfb3b078d99e0cb7c3a39",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 732
+      },
+      {
+        "number": 234,
+        "candidate_heading_body_sha256": "b5a0f440e8ef26f6b20f47189b312146f7ee45fb56e14dc1627ca11c413055c4",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 458
+      },
+      {
+        "number": 235,
+        "candidate_heading_body_sha256": "af9c7a325cdcd1f785ff3f1302ae4273e7c5f4b30776674fa7af18fcdcd5c95b",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 755
+      },
+      {
+        "number": 236,
+        "candidate_heading_body_sha256": "4b296e703d5c5e7b86c660747698e96994e5ffe89962658c55926e91e2935a76",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 757
+      },
+      {
+        "number": 237,
+        "candidate_heading_body_sha256": "297d706bb50d5cfcc6b0c945241d16e481487172ebe275ca06b356ebc70f2666",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 1034
+      },
+      {
+        "number": 238,
+        "candidate_heading_body_sha256": "0ab57ddbf3b55a6cde8070929df5ab7ae7a95be0f7fd3699f3add72445ecab94",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 634
+      },
+      {
+        "number": 239,
+        "candidate_heading_body_sha256": "e0c8398df862a311c6eb75ac92d5591f292d3d808fe689faa0181a0560d90b14",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 352
+      },
+      {
+        "number": 240,
+        "candidate_heading_body_sha256": "fdf25084db8b5151e2bf6c9dcaa224797907b28a0cffc82386ffce3349eeb4c4",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 540
+      },
+      {
+        "number": 241,
+        "candidate_heading_body_sha256": "1820d9c0b2e9559d2d484c1fb773f9857c8513f6638900f9a5c60fb4d97730c2",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 555
+      },
+      {
+        "number": 242,
+        "candidate_heading_body_sha256": "02ba358a62f240b2b3acb9ab93d1e4eb2b7813594a32e4e673eea5591e3565a3",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 844
+      },
+      {
+        "number": 243,
+        "candidate_heading_body_sha256": "dfc2d8aa2306bc1b4dcf39e208ea8eef86dd7114857506de168b9a92da5462b6",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 683
+      },
+      {
+        "number": 244,
+        "candidate_heading_body_sha256": "a7fbe4d4cc3568475630eefdf4f6248da06f4f35c0b6c1320c877c45bfe65f11",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 1031
+      },
+      {
+        "number": 245,
+        "candidate_heading_body_sha256": "ba8f45e11f76135613e39c1639595a9a7ca585bee082869294177f9d8e914068",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 531
+      },
+      {
+        "number": 246,
+        "candidate_heading_body_sha256": "ddf4af402d3a9166ee92b238b1e3d8224915f0c867351fa831cfa7468066f14b",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 482
+      },
+      {
+        "number": 247,
+        "candidate_heading_body_sha256": "a116346c17572a5356b3a4f727bd0959e522d6192053a80e2a630674050f1fb6",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 500
+      },
+      {
+        "number": 248,
+        "candidate_heading_body_sha256": "c9d31476375e3a3e53e9f2d9ef69462b1a7ff73e3316180c5a518f01269b1c7a",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 569
+      },
+      {
+        "number": 249,
+        "candidate_heading_body_sha256": "debd82e6dab1c9187455d5b85e51361f79822c7f9306d1a604a26f922e92a69f",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 512
+      },
+      {
+        "number": 250,
+        "candidate_heading_body_sha256": "6590e51089f8962543033bee1b600a0e149762ab3b783fe73d646504ef126d96",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 412
+      },
+      {
+        "number": 251,
+        "candidate_heading_body_sha256": "12f55d0e5b383fb7b9b9b5ecf558c2f4a1aa47b9e05f8856310a5a244247eede",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 134
+      },
+      {
+        "number": 252,
+        "candidate_heading_body_sha256": "c13b34df2b10ac8aea841d3fe65f0ab862c937c23c322cba2b28b34cc25e9968",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 1017
+      },
+      {
+        "number": 253,
+        "candidate_heading_body_sha256": "97b4dbb446551c8327feb871887d260181a8df9a4f4dc2acdd172263ffe2d170",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 717
+      },
+      {
+        "number": 254,
+        "candidate_heading_body_sha256": "aed66fa4f139c34b594c0c2e81b00f13944dedb713f381e3d3c4065cc7c20f17",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 667
+      },
+      {
+        "number": 255,
+        "candidate_heading_body_sha256": "a2e7fcbb19819fbb3e2a56b671154dc886e5009cad59aa7a3cc8b98a24693d69",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 714
+      },
+      {
+        "number": 256,
+        "candidate_heading_body_sha256": "40c2c00b130b861d49d349a66d256c3ecddfdb5b867d6bfa45b1e60b8c6acb6e",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 767
+      },
+      {
+        "number": 257,
+        "candidate_heading_body_sha256": "3ff9c5a156977003b675a81477c4a44ae97c791c2d41721b2f422b514e5ec1d0",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 934
+      },
+      {
+        "number": 258,
+        "candidate_heading_body_sha256": "a58c18cecab08cf16161b5c59fc4b3d0edd62a699f7511e96ce2a1f44f026b3f",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 605
+      },
+      {
+        "number": 259,
+        "candidate_heading_body_sha256": "dff7e77a3eacb158be07525819a4d7c8f982209e5c87bf7cbee214660801b903",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 467
+      },
+      {
+        "number": 260,
+        "candidate_heading_body_sha256": "e98e2c60f80f46cac789f7b5d8fa79bda56fa1996cf6e467c86d439ace917dcc",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 613
+      },
+      {
+        "number": 261,
+        "candidate_heading_body_sha256": "856e0001416ad8222a57e84f9730c067f05284c2373bc4c3d05e24eebe5dcc64",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 475
+      },
+      {
+        "number": 262,
+        "candidate_heading_body_sha256": "dcd16530523607b0f1dcff43dcb3ecda57a663caa2805772194d4eb366123f5f",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 624
+      },
+      {
+        "number": 263,
+        "candidate_heading_body_sha256": "21b912699cb20a22a6df44a767abd39aa66be496b6073c08f2b8a0481bdbcecc",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 631
+      },
+      {
+        "number": 264,
+        "candidate_heading_body_sha256": "f7910d1fae6d846f860df122cb7123230581e511ee5f8ccaa909103b2bdfaf6f",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 597
+      },
+      {
+        "number": 265,
+        "candidate_heading_body_sha256": "defb2070517507e7aaad23eebd19acf45f161f8dac63b97f48e7195b1de5d21b",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 712
+      },
+      {
+        "number": 266,
+        "candidate_heading_body_sha256": "e1ec92153523cf179826140a685fcc59ec8b954256cf8dd630cba9b245ad8e0c",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 461
+      },
+      {
+        "number": 267,
+        "candidate_heading_body_sha256": "288de0106308ffd78f29bc87c413d7bae2526290c7a095707076ffaf0053cd88",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 447
+      },
+      {
+        "number": 268,
+        "candidate_heading_body_sha256": "b93347431700b2a3a5dfbfe45fd9e81739333958c1590dfade3f0ed29be5d464",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 624
+      },
+      {
+        "number": 269,
+        "candidate_heading_body_sha256": "4090a67b6f402686663f8e812c45d05b5106cb64efbcdf438a973cb38b83d82d",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 674
+      },
+      {
+        "number": 270,
+        "candidate_heading_body_sha256": "3ef1d35b64999c311eed9f910df041f133148ea51d7f3df05d09a5090bfa6a31",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 556
+      },
+      {
+        "number": 271,
+        "candidate_heading_body_sha256": "f10958fed2e84b98a723c68fe5ff43a32144e326bed35cc4c61f17bb2ef827d0",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 484
+      },
+      {
+        "number": 272,
+        "candidate_heading_body_sha256": "c8eb6330998d733baf42a18f719608990c7103a72eef1f23660a432c738f211c",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 587
+      },
+      {
+        "number": 273,
+        "candidate_heading_body_sha256": "735fa4f6d24aa370b413825f0f34a5c4b3c18c516d83847bf6a96493294460c8",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 885
+      },
+      {
+        "number": 274,
+        "candidate_heading_body_sha256": "82bda28aee18d28eecb1f7b984cdefd696618a003cb90a430899521df505b13d",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 452
+      },
+      {
+        "number": 275,
+        "candidate_heading_body_sha256": "31f339f5f06e6af41ca8977c3d86002c12b5e4e2dc4e808a6de655bf07d3693b",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 732
+      },
+      {
+        "number": 276,
+        "candidate_heading_body_sha256": "3e5aec69e5be6fea77a73c0652cd77e90ab2c36189efdb2d1e2a59ed601bc00c",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 694
+      },
+      {
+        "number": 277,
+        "candidate_heading_body_sha256": "c36a9ae69cb90a3d587e9e7a0841174025b8372c425fc0b10a2f713d96d5dc0d",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 1572
+      },
+      {
+        "number": 278,
+        "candidate_heading_body_sha256": "0c8351efb7788633a5fc44881eb247be5c43b417e715a693d975c50053685d09",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 552
+      },
+      {
+        "number": 279,
+        "candidate_heading_body_sha256": "ee8bb378f8cfd8bd6a151f08048a9600eaeef928555bc13afa7f14d86dda743a",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 423
+      },
+      {
+        "number": 280,
+        "candidate_heading_body_sha256": "e1bd9c8bfa533817832ad6b3f769bd64046dd363d7349d4d675774716b4e18a3",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 585
+      },
+      {
+        "number": 281,
+        "candidate_heading_body_sha256": "69ea911e8cfaf7b2fa881f9a9388c83fd5268c1c83956271fe220f75c0e728b1",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 532
+      },
+      {
+        "number": 282,
+        "candidate_heading_body_sha256": "77f09ab6713f52aa5e16e602e0d607ce2d09fa4bbc74ee49e358b187bebab5b3",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 667
+      },
+      {
+        "number": 283,
+        "candidate_heading_body_sha256": "cd0f2ae55dc722ef5b58e9726be0b3b18879d7f06eb177c63054f16057909ccd",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 618
+      },
+      {
+        "number": 284,
+        "candidate_heading_body_sha256": "3a22ff551108c5ddfd148ce03fd63f7164371b03150677bd7907c6606bc5bbf3",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 495
+      },
+      {
+        "number": 285,
+        "candidate_heading_body_sha256": "527589a655658cba9426182d7e766a25c4571b9e36218098de0ef09f90e023e5",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 408
+      },
+      {
+        "number": 286,
+        "candidate_heading_body_sha256": "3f189bfa61378c4d10ee7dce1372695840d98f6d407d3409bacb0dcccab057d5",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 551
+      },
+      {
+        "number": 287,
+        "candidate_heading_body_sha256": "c1910c5b802b5108acb1d05e1f1a9bbc4f9c5d2affe2e343043696a8aeb8f255",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 539
+      },
+      {
+        "number": 288,
+        "candidate_heading_body_sha256": "6a0b9d13f4c2a3f1f5e15406b3d74889b7d0ca3f8aa047d83b858f1764451108",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 583
+      },
+      {
+        "number": 289,
+        "candidate_heading_body_sha256": "22b4a1d7566479a03c1da95a0bd31128598ea9287f4b794355cf7b186ef23227",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 550
+      },
+      {
+        "number": 290,
+        "candidate_heading_body_sha256": "ad76c63d902481d74b77a9ef4a2b805669cabe4ecd8ee6ded5c15803049f6d3a",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 448
+      },
+      {
+        "number": 291,
+        "candidate_heading_body_sha256": "6cf7ffb40999bacc619ea44d2fc51a75b6eb8e4408d285009e93f6e077874ddb",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 507
+      },
+      {
+        "number": 292,
+        "candidate_heading_body_sha256": "48db9d34fd683ea9c9e4b352e3bc7d2fd4a3a39f4ed8695a2fdc3e7d4a36ca7b",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 524
+      },
+      {
+        "number": 293,
+        "candidate_heading_body_sha256": "ff7ff9b99d443dc72f08fcae1e9cc0f0c3c595f992db220678e1f2907e90278d",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 608
+      },
+      {
+        "number": 294,
+        "candidate_heading_body_sha256": "224d3d4ae48b5fdb5b2b0f8dd40449427c95df86e954f103d384f406648b57c0",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 663
+      },
+      {
+        "number": 295,
+        "candidate_heading_body_sha256": "bb139e25e23d4217a320d7a05e2f7ec6630509979f6d2091169cee8de1675268",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 649
+      },
+      {
+        "number": 296,
+        "candidate_heading_body_sha256": "93584b051ac8907d436989a65870127a4687541e236d5642dee2535492ee71a0",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 495
+      },
+      {
+        "number": 297,
+        "candidate_heading_body_sha256": "02498e8f47901b29010a02a4db5c0b43a32cf037e311b7d60e592b418c24ee54",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 503
+      },
+      {
+        "number": 298,
+        "candidate_heading_body_sha256": "aa1e0fa88928e9d39e6f5fed6341e5591835946802ff2996462c9a700587e01a",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 793
+      },
+      {
+        "number": 299,
+        "candidate_heading_body_sha256": "3a99ea671443137b2a5294b5df958a83f4e58937f5594a8987993ace8f9be84d",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 584
+      },
+      {
+        "number": 300,
+        "candidate_heading_body_sha256": "6cb2beb8f415e807ce10473cd9d848094cbda2aec4210726c25238f5a0a4d0e2",
+        "raw_epub_heading_match": true,
+        "raw_epub_body_match": true,
+        "raw_epub_match": true,
+        "raw_pdf_match": true,
+        "candidate_chars": 770
+      }
+    ]
+  }
+}
