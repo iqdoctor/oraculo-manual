@@ -34,8 +34,8 @@ def test_readme_has_exact_acknowledgement_and_discoverable_links() -> None:
     readme = README.read_text(encoding="utf-8")
     assert "## Acknowledgements" in readme
     assert (
-        "This repository was inspired by AvantPrince <https://x.com/AvantPrince_> "
-        "post <https://x.com/AvantPrince_/status/2129696378725040449>."
+        "Inspired by [AvantPrince_](https://x.com/AvantPrince_)’s "
+        "[post](https://x.com/AvantPrince_/status/2129696378725040449)."
     ) in readme
 
 

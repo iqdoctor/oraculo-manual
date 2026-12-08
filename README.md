@@ -52,4 +52,4 @@ See [source notes and validation](docs/sources/SOURCES.md) for hashes, normaliza
 
 ## Acknowledgements
 
-This repository was inspired by AvantPrince <https://x.com/AvantPrince_> post <https://x.com/AvantPrince_/status/2129696378725040449>.
+Inspired by [AvantPrince_](https://x.com/AvantPrince_)’s [post](https://x.com/AvantPrince_/status/2129696378725040449).
