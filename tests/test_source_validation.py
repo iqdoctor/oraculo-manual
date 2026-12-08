@@ -16,9 +16,10 @@ import pytest
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from scripts.extract_validate import (
     EPUB_SHA256, EPUB_URL, PDF_SHA256, PDF_URL, compare, normalize,
-    parse_epub, parse_pdf, stream_comparison, validate_numbering,
+    parse_epub, parse_pdf, sha256, stream_comparison, validate_numbering,
 )
 from scripts.sanitize_pdf import sanitize
+from scripts.sanitize_epub import validate_derived_epub
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -26,12 +27,16 @@ ROOT = Path(__file__).resolve().parents[1]
 @pytest.fixture(scope="session")
 def source_files(tmp_path_factory: pytest.TempPathFactory) -> tuple[Path, Path]:
     temp = tmp_path_factory.mktemp("pinned-global-grey-sources")
-    pdf = Path(os.environ["ORACULO_PDF"]) if os.environ.get("ORACULO_PDF") else temp / "source.pdf"
-    epub = Path(os.environ["ORACULO_EPUB"]) if os.environ.get("ORACULO_EPUB") else temp / "source.epub"
-    if not os.environ.get("ORACULO_PDF"):
+    pdf_override = os.environ.get("ORACULO_PDF")
+    epub_override = os.environ.get("ORACULO_EPUB")
+    pdf = Path(pdf_override) if pdf_override else temp / "source.pdf"
+    epub = Path(epub_override) if epub_override else temp / "source.epub"
+    if not pdf_override:
         urlretrieve(PDF_URL, pdf)
-    if not os.environ.get("ORACULO_EPUB"):
+    if not epub_override:
         urlretrieve(EPUB_URL, epub)
+    assert sha256(pdf) == PDF_SHA256, f"PDF source hash mismatch: {pdf}"
+    assert sha256(epub) == EPUB_SHA256, f"EPUB source hash mismatch: {epub}"
     return pdf, epub
 
 
@@ -243,3 +248,36 @@ def test_distributed_sanitized_pdf_has_no_visible_globalgrey_text() -> None:
     assert len(first_page.images) == 1  # retained title-page raster condition
     assert sum(len(page.images) for page in derivative.pages) == 1
     assert all(not page.images for page in derivative.pages[1:])
+
+
+def test_tracked_sanitized_epub_matches_pinned_sources(source_files: tuple[Path, Path]) -> None:
+    source_pdf, source_epub = source_files
+    derivative = ROOT / "docs" / "sources" / "art-of-worldly-wisdom-joseph-jacobs-1892.epub"
+    proof = validate_derived_epub(source_pdf, source_epub, derivative)
+    assert proof["status"] == "passed"
+    assert proof["raw_sources"]["baseline_record_matches"] == 300
+    assert proof["raw_sources"]["baseline_pdf_stream_chars"] == proof["raw_sources"]["baseline_epub_stream_chars"] == 195304
+    assert proof["raw_sources"]["baseline_streams_equal"] is True
+    assert proof["candidate"]["records"] == 300
+    assert proof["candidate"]["matches_raw_epub"] is True
+    assert proof["candidate"]["matches_raw_pdf"] is True
+    assert proof["candidate"]["matches_complete_stream"] is True
+    assert len(proof["entries"]) == 300
+    assert all(entry["raw_epub_match"] and entry["raw_pdf_match"] for entry in proof["entries"])
+    assert proof["branding_audit"]["removed_branding_members"]
+
+
+def test_tracked_sanitized_pdf_matches_retained_pinned_source_pages(
+    source_files: tuple[Path, Path],
+) -> None:
+    source_pdf, _ = source_files
+    original = PdfReader(source_pdf)
+    derivative = PdfReader(ROOT / "docs" / "sources" / "art-of-worldly-wisdom-joseph-jacobs-1892.pdf")
+    retained_source_pages = [
+        page for index, page in enumerate(original.pages) if index not in (0, 2)
+    ]
+    assert len(retained_source_pages) == len(derivative.pages) == 67
+    for clean_page, source_page in zip(derivative.pages, retained_source_pages):
+        clean_text = normalize(clean_page.extract_text() or "")
+        source_text = normalize(source_page.extract_text() or "")
+        assert clean_text == source_text
