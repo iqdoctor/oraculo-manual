@@ -81,6 +81,20 @@ def _index_lines(content: str) -> list[str]:
     return lines[2:]
 
 
+def _maxim_records(path: Path) -> list[tuple[str, str]]:
+    lines = path.read_text(encoding="utf-8").splitlines()
+    assert len(lines) == 899  # 600 source lines plus 299 separators
+    records = []
+    for index in range(300):
+        start = index * 3
+        heading, body = lines[start:start + 2]
+        assert heading and body
+        records.append((heading, body))
+        if index < 299:
+            assert lines[start + 2] == ""
+    return records
+
+
 def _expected_topic_lines() -> list[str]:
     grouped: dict[str, list[int]] = defaultdict(list)
     for number, topic in CONTEXT_CUES.items():
@@ -90,15 +104,13 @@ def _expected_topic_lines() -> list[str]:
 
 def test_skill_data_matches_pinned_epub_source(source_epub: Path) -> None:
     entries = parse_epub(source_epub)
-    lines = (DEFAULT_SKILL / "maxims.txt").read_text(encoding="utf-8").splitlines()
+    records = _maxim_records(DEFAULT_SKILL / "maxims.txt")
     assert len(entries) == 300
-    assert len(lines) == 600
-    assert all(lines)
     for i, entry in enumerate(entries):
-        assert lines[2 * i] == f'{entry["number"]}. {entry["heading"]}'
-        assert lines[2 * i + 1] == entry["body"]
-        assert "\n" not in lines[2 * i + 1]
-        assert "\r" not in lines[2 * i + 1]
+        heading, body = records[i]
+        assert heading == f'{entry["number"]}. {entry["heading"]}'
+        assert body == entry["body"]
+        assert "\n" not in body and "\r" not in body
 
 
 def test_maxim_216_preserves_both_source_paragraphs(source_epub: Path) -> None:
@@ -115,14 +127,15 @@ def test_maxim_216_preserves_both_source_paragraphs(source_epub: Path) -> None:
         if value and value != "THE END":
             body_paragraphs.append(value)
     assert len(body_paragraphs) == 2
-    stored = (DEFAULT_SKILL / "maxims.txt").read_text(encoding="utf-8").splitlines()
-    assert stored[2 * (216 - 1) + 1] == " ".join(body_paragraphs)
+    stored = _maxim_records(DEFAULT_SKILL / "maxims.txt")
+    assert stored[216 - 1][1] == " ".join(body_paragraphs)
 
 
 def test_in_skill_index_is_exactly_300_title_only_records() -> None:
     content = (DEFAULT_SKILL / "SKILL.md").read_text(encoding="utf-8")
     index = _index_lines(content)
-    maxims = (DEFAULT_SKILL / "maxims.txt").read_text(encoding="utf-8").splitlines()
+    maxims = _maxim_records(DEFAULT_SKILL / "maxims.txt")
+    bodies = {body for _, body in maxims}
     assert len(index) == 300
     numbers = []
     for i, line in enumerate(index, 1):
@@ -131,8 +144,8 @@ def test_in_skill_index_is_exactly_300_title_only_records() -> None:
         number, title = match.groups()
         numbers.append(int(number))
         assert int(number) == i
-        assert title == maxims[(i - 1) * 2].split(". ", 1)[1]
-        assert line not in maxims[1::2]
+        assert title == maxims[i - 1][0].split(". ", 1)[1]
+        assert line not in bodies
     assert numbers == list(range(1, 301)) and len(set(numbers)) == 300
 
 
@@ -164,10 +177,11 @@ def test_cues_are_explicit_numbered_assignments() -> None:
 
 
 def test_rg_number_and_exact_title_return_two_line_record() -> None:
-    lines = (DEFAULT_SKILL / "maxims.txt").read_text(encoding="utf-8").splitlines()
+    records = _maxim_records(DEFAULT_SKILL / "maxims.txt")
     for number in (1, 42, 216, 300):
-        header = lines[2 * (number - 1)]
-        for pattern in (rf"^{number}\.", "^" + re.escape(header)):
+        header, body = records[number - 1]
+        exact_title = header.split(". ", 1)[1]
+        for pattern in (rf"^{number}\.", rf"^\d+\. {re.escape(exact_title)}"):
             output = subprocess.run(
                 ["rg", "-n", "-A1", pattern, str(DEFAULT_SKILL / "maxims.txt")],
                 check=True,
@@ -176,7 +190,30 @@ def test_rg_number_and_exact_title_return_two_line_record() -> None:
             ).stdout.splitlines()
             assert len(output) == 2
             assert output[0].endswith(header)
-            assert output[1].endswith(lines[2 * (number - 1) + 1])
+            assert output[1].endswith(body)
+
+
+def test_rg_topic_number_alternation_returns_selected_two_line_records() -> None:
+    numbers = (1, 6, 21, 38, 61, 102, 139, 196, 199, 242, 281, 285)
+    pattern = r"^(1|6|21|38|61|102|139|196|199|242|281|285)\."
+    output = subprocess.run(
+        ["rg", "-n", "-A1", pattern, str(DEFAULT_SKILL / "maxims.txt")],
+        check=True,
+        text=True,
+        capture_output=True,
+    ).stdout.splitlines()
+    groups: list[list[str]] = [[]]
+    for line in output:
+        if line == "--":
+            groups.append([])
+        else:
+            groups[-1].append(line)
+    records = _maxim_records(DEFAULT_SKILL / "maxims.txt")
+    assert len(groups) == len(numbers)
+    for group, number in zip(groups, numbers):
+        assert len(group) == 2
+        assert group[0].endswith(records[number - 1][0])
+        assert group[1].endswith(records[number - 1][1])
 
 
 def test_skill_frontmatter_ui_name_instructions_and_package_boundary() -> None:
@@ -190,6 +227,9 @@ def test_skill_frontmatter_ui_name_instructions_and_package_boundary() -> None:
     assert 'display_name: "Oráculo Manual"' in ui
     assert "index.md" not in content and "maxims.md" not in content
     assert "maxims.txt" in content and "rg -n -A1" in content
+    assert r"^\d+\. Born to Command\." in content
+    assert r"^(1|6|21|38|61|102|139|196|199|242|281|285)\." in content
+    assert "blank separator line between adjacent records" in content
     assert "topics metadata" in content
     assert not list(DEFAULT_SKILL.rglob("*.pdf"))
     assert not list(DEFAULT_SKILL.rglob("*.epub"))
@@ -268,11 +308,9 @@ def test_generator_success_writes_one_exact_data_file_and_in_skill_index(
     generate(source_epub, source_pdf)
 
     entries = parse_epub(source_epub)
-    lines = (destination / "maxims.txt").read_text(encoding="utf-8").splitlines()
-    assert len(lines) == 600
+    records = _maxim_records(destination / "maxims.txt")
     for index, entry in enumerate(entries):
-        assert lines[index * 2] == f'{entry["number"]}. {entry["heading"]}'
-        assert lines[index * 2 + 1] == entry["body"]
+        assert records[index] == (f'{entry["number"]}. {entry["heading"]}', entry["body"])
     content = (destination / "SKILL.md").read_text(encoding="utf-8")
     assert _index_lines(content) == [
         f'{entry["number"]}. {entry["heading"]}' for entry in entries

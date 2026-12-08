@@ -32,14 +32,15 @@ npx skills add iqdoctor/oraculo-manual --skill oraculo-manual --global --agent c
 
 Installation makes the skill available locally; it does not by itself prove public listing or search discovery on skills.sh. See [the observed installation and listing checks](docs/standards/SKILLS-SH-VERIFICATION.md) for the recorded results and their limits.
 
-Inside `skills/oraculo-manual/SKILL.md`, the **Maxim Index** lists the 300 source titles without bodies or editorial cues. The topic map is separate navigation metadata. The complete English text is in [`maxims.txt`](skills/oraculo-manual/maxims.txt), as 300 two-line records: an exact numbered source heading followed by that maxim’s complete body on one line. Search by number or exact source title from the repository root:
+Inside `skills/oraculo-manual/SKILL.md`, the **Maxim Index** lists the 300 source titles without bodies or editorial cues. The topic map is separate navigation metadata. The complete English text is in [`maxims.txt`](skills/oraculo-manual/maxims.txt), as 300 two-line records: an exact numbered source heading followed by that maxim’s complete body on one line, with one blank line between records. Search by number, exact title, or topic IDs from the repository root:
 
 ```sh
 rg -n -A1 '^130\.' skills/oraculo-manual/maxims.txt
-rg -n -A1 '^42\. Born to Command\.' skills/oraculo-manual/maxims.txt
+rg -n -A1 '^\d+\. Born to Command\.' skills/oraculo-manual/maxims.txt
+rg -n -A1 '^(1|6|21|38|61|102|139|196|199|242|281|285)\.' skills/oraculo-manual/maxims.txt
 ```
 
-Only Unicode NFC and documented whitespace folding are applied to fit each record into two lines: spaces, tabs, line breaks, and nonbreaking spaces collapse to one ASCII space, and record boundaries are trimmed. Wording, capitalization, punctuation, and hyphens are not changed. The raw PDF and EPUB are compared before generation; the installable skill contains no source binaries or repository documentation.
+`maxims.txt` remains the canonical format rather than a second Markdown corpus. It preserves numbered source headings as literal text for direct `rg` lookup. GitHub Flavored Markdown treats lines beginning with `N.` as ordered-list markers, which can auto-number or otherwise render headings as list items instead of literal source lines ([GFM list-item rules](https://github.github.com/gfm/#list-items)). Blank separators improve visual grouping while adding no markup to the source records. Only Unicode NFC and documented whitespace folding are applied to fit each record into two lines: spaces, tabs, line breaks, and nonbreaking spaces collapse to one ASCII space, and record boundaries are trimmed. Wording, capitalization, punctuation, and hyphens are not changed. The raw PDF and EPUB are compared before generation; the installable skill contains no source binaries or repository documentation.
 
 Skills CLI documentation says anonymous telemetry is enabled by default for ranking and includes skill name, files, and timestamp. To opt out for an invocation, set `DISABLE_TELEMETRY=1` before running the CLI.
 

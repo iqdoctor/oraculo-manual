@@ -40,9 +40,10 @@ Use the topics metadata for thematic discovery. The title-only **Maxim Index** b
 Examples (run from this skill directory):
 
 - By number: `rg -n -A1 '^42\.' maxims.txt`
-- By exact title: `rg -n -A1 '^42\. Born to Command\.' maxims.txt`
+- By exact title (generic number): `rg -n -A1 '^\d+\. Born to Command\.' maxims.txt`
+- By topic IDs (Fortune, success, and adversity): `rg -n -A1 '^(1|6|21|38|61|102|139|196|199|242|281|285)\.' maxims.txt`
 
-Each `maxims.txt` record is one exact source heading line and its complete English body on one line. The extraction applies only Unicode NFC and documented whitespace folding (spaces, tabs, line breaks, and nonbreaking spaces collapse to one ASCII space; record boundaries are trimmed); wording, case, punctuation, and hyphens are not changed. The 300 records are generated only after the pinned Global Grey PDF/EPUB comparator proves every heading and body matches. The branded source binaries are not included in this skill.
+Each `maxims.txt` record is one exact source heading line and its complete English body on one line, followed by one blank separator line between adjacent records. The separator is not part of a maxim; `rg -A1` still returns only the heading and body. The extraction applies only Unicode NFC and documented whitespace folding (spaces, tabs, line breaks, and nonbreaking spaces collapse to one ASCII space; record boundaries are trimmed); wording, case, punctuation, and hyphens are not changed. The 300 records are generated only after the pinned Global Grey PDF/EPUB comparator proves every heading and body matches. The branded source binaries are not included in this skill.
 
 <!-- BEGIN GENERATED MAXIM INDEX -->
 ## Maxim Index

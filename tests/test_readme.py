@@ -45,8 +45,11 @@ def test_readme_documents_current_skill_layout_install_and_rg_lookup() -> None:
     assert "`oraculo-manual`" in readme and "**Oráculo Manual**" in readme
     assert "npx skills add iqdoctor/oraculo-manual --skill oraculo-manual --global --agent codex --yes" in readme
     assert "rg -n -A1 '^130\\.' skills/oraculo-manual/maxims.txt" in readme
-    assert "rg -n -A1 '^42\\. Born to Command\\.' skills/oraculo-manual/maxims.txt" in readme
+    assert r"rg -n -A1 '^\d+\. Born to Command\.' skills/oraculo-manual/maxims.txt" in readme
+    assert r"rg -n -A1 '^(1|6|21|38|61|102|139|196|199|242|281|285)\.' skills/oraculo-manual/maxims.txt" in readme
     assert "300 two-line records" in readme
+    assert "one blank line between records" in readme
+    assert "GitHub Flavored Markdown treats lines beginning with `N.` as ordered-list markers" in readme
     assert "DISABLE_TELEMETRY=1" in readme
     assert "does not by itself prove public listing or search discovery" in readme
 

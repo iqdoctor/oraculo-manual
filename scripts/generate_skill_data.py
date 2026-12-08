@@ -90,8 +90,8 @@ def _record_data(entries: list[dict]) -> str:
         body = entry["body"]
         if not heading or not body or any(ch in heading + body for ch in "\r\n"):
             raise ValueError(f"Maxim {entry['number']} is not a complete two-line record")
-        records.extend((f'{entry["number"]}. {heading}', body))
-    return "\n".join(records) + "\n"
+        records.append(f'{entry["number"]}. {heading}\n{body}')
+    return "\n\n".join(records) + "\n"
 
 
 def _stage_output(path: Path, content: str) -> Path:

@@ -115,7 +115,9 @@ def test_offline_pdf_parser_repairs_wrap_and_excludes_layout(monkeypatch: pytest
 
 
 def test_offline_epub_fixture_keeps_source_boundaries_and_multipart_216(tmp_path: Path) -> None:
-    maxims = (ROOT / "skills" / "oraculo-manual" / "maxims.txt").read_text(encoding="utf-8").splitlines()
+    maxims_path = ROOT / "skills" / "oraculo-manual" / "maxims.txt"
+    maxim_lines = maxims_path.read_text(encoding="utf-8").splitlines()
+    maxims = [line for line in maxim_lines if line]
     body = maxims[2 * (216 - 1) + 1]
     sentences = re.split(r"(?<=[.!?]) ", body)
     split = len(sentences) // 2
