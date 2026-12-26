@@ -1,0 +1,9 @@
+{
+  "name": "oraculo-manual",
+  "version": "0.1.0",
+  "description": "Access the exact English maxims of Baltasar Gracian in The Art of Worldly Wisdom (1647), by number or title, or thematic navigation.",
+  "author": {
+    "name": "Valeriy Pavlovich"
+  },
+  "skills": "./skills"
+}
